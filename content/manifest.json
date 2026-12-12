@@ -185,6 +185,11 @@
         "md": "content/mtsb/mtsb.md",
         "html": "content/mtsb/mtsb.html",
         "docx": "content/mtsb/mtsb.docx"
+      },
+      "summary": {
+        "md": "content/mtsb/souhrn.md",
+        "html": "content/mtsb/mtsb-souhrn.html",
+        "docx": "content/mtsb/mtsb-souhrn.docx"
       }
     },
     {
@@ -280,7 +285,8 @@
         "md": "content/bunecny-cyklus/bunecny-cyklus.md",
         "html": "content/bunecny-cyklus/bunecny-cyklus.html",
         "docx": "content/bunecny-cyklus/bunecny-cyklus.docx"
-      }
+      },
+      "summary": null
     }
   ]
 }

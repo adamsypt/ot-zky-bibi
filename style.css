@@ -28,6 +28,13 @@ button { font: inherit; cursor: pointer; }
 .chap.active { background: var(--accent); color: #fff; }
 .chap small { opacity: .7; white-space: nowrap; }
 .link-btn { background: none; border: none; color: var(--muted); font-size: .8rem; text-decoration: underline; padding: 0; }
+.downloads { margin-top: 6px; }
+.dl-group { margin-bottom: 12px; }
+.dl-head { font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 4px 0; }
+.dl-group:first-child .dl-head { color: var(--accent); font-weight: 700; }
+.downloads a { display: block; font-size: .85rem; padding: 3px 6px; border-radius: 6px; text-decoration: none; color: var(--text); }
+.downloads a:hover { background: rgba(0,0,0,.05); }
+.dl-group:first-child { background: #fff8ea; border: 1px solid var(--warn); border-radius: 10px; padding: 8px 10px; }
 
 main { flex: 1; padding: 20px; min-width: 0; }
 .tabs { display: flex; gap: 6px; margin-bottom: 16px; }

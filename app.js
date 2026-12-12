@@ -86,12 +86,22 @@
 
   function renderDownloads() {
     const d = SUBJECT.downloads || {};
+    const s = SUBJECT.summary || null;
     const link = (href, label) => href ? `<a href="${href}" download>${label}</a>` : "";
-    $("#downloads").innerHTML = [
+    let html = "";
+    if (s) {
+      html += `<div class="dl-group"><div class="dl-head">⭐ Tematický souhrn (zkrácený)</div>` + [
+        link(s.docx, "📄 Word (.docx)"),
+        link(s.html, "🌐 Web (.html)"),
+        link(s.md, "📝 Markdown (.md)"),
+      ].filter(Boolean).join("") + `</div>`;
+    }
+    html += `<div class="dl-group"><div class="dl-head">Úplná verze (po otázkách)</div>` + [
       link(d.docx, "📄 Word (.docx)"),
       link(d.html, "🌐 Web (.html)"),
       link(d.md, "📝 Markdown (.md)"),
-    ].filter(Boolean).join("");
+    ].filter(Boolean).join("") + `</div>`;
+    $("#downloads").innerHTML = html;
   }
 
   async function renderSidebar() {
