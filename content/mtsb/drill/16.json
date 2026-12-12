@@ -1,0 +1,29 @@
+{
+  "short": "Exprese na úrovni DNA vs. RNA, miRNA",
+  "cards": [
+    {"q": "Co cílí manipulace na úrovni DNA (gene editing)?", "a": "Přímo genomickou sekvenci v jádře → trvalé a dědičné změny (knockout, knock-in)."},
+    {"q": "Jaké jsou hlavní programovatelné nukleázy pro DSB?", "a": "ZFNs, TALENs a CRISPR-Cas9. Cas9 (HNH + RuvC) je naváděna sgRNA k cíli u PAM (NGG)."},
+    {"q": "Jaký je rozdíl NHEJ a HR opravy?", "a": "NHEJ chybové → indely, frameshift, knockout. HR s donorní DNA → přesný knock-in / oprava mutace."},
+    {"q": "Jak fungují base editory a prime editory (bez DSB)?", "a": "Base editor: nCas9 + deamináza → C→T. Prime editor: nCas9 + reverzní transkriptáza + pegRNA → přesné inzerce/delece/substituce."},
+    {"q": "K čemu slouží dCas9 (CRISPRa/CRISPRi, epigenetika)?", "a": "Mrtvá Cas9 cílí bez štěpení: aktivátory (VP64, CRISPRa), represory (KRAB, CRISPRi), epigenetické efektory (DNMT3A, Tet1, p300) – reguluje expresi bez změny sekvence."},
+    {"q": "Co cílí manipulace na úrovni RNA?", "a": "Nezasahuje DNA; reguluje množství nebo translaci již hotové mRNA v cytosolu (posttranskripčně)."},
+    {"q": "Jak funguje siRNA a shRNA (RNAi)?", "a": "siRNA (21–23 bp, 100% komplementární) → degradace mRNA v komplexu RISC. shRNA je vektorová vlásenka zpracovaná Dicerem na siRNA (dlouhodobější knockdown)."},
+    {"q": "K čemu slouží Cas13 a antisense oligonukleotidy (ASO)?", "a": "Cas13 cílí RNA (degradace mRNA, nebo editace A→I s deaminázou). ASO jednovláknově blokují translaci nebo indukují degradaci RNázou H."},
+    {"q": "Co je miRNA a jak se tvoří?", "a": "Endogenní nekódující RNA 21–23 nt. pri-miRNA → Drosha/DGCR8 → pre-miRNA (vlásenka) → export Exportinem-5 → Dicer → duplex."},
+    {"q": "Čím se mechanismus miRNA liší od siRNA?", "a": "miRNA se váže nedokonale komplementárně na 3'UTR (seed 2.–8. nt) → represe translace a deadenylace/degradace (ne přímé štěpení). Jedna miRNA reguluje až stovky mRNA."},
+    {"q": "Za co byla NC 2024 v souvislosti s miRNA?", "a": "Victor Ambros a Gary Ruvkun – objev microRNA a její role v posttranskripční regulaci."},
+    {"q": "🗣 Kdy zvolit knockout (DNA) a kdy knockdown (RNA)?", "a": "• Knockout (CRISPR): trvalá ztráta funkce; nelze u esenciálních genů (smrt buňky).\n• Knockdown (siRNA/shRNA) nebo CRISPRi (dCas9-KRAB): dočasný, odstupňovaný, reverzibilní → vhodný pro esenciální geny.\n• Knockdown nikdy není 100%; knockout je úplný a dědičný.\n• Volba podle potřeby trvalosti a tolerance buňky."},
+    {"q": "🗣 Jak snížit off-target efekty CRISPR?", "a": "• Vysoce specifické varianty (eSpCas9, HypaCas9).\n• Doručení jako krátce žijící RNP (Cas9 protein + sgRNA).\n• Base/prime editing bez DSB.\n• Párové nickázy (dva přilehlé zásahy nutné ke štěpení)."}
+  ],
+  "quiz": [
+    {"q": "Manipulace na úrovni RNA (RNAi) vede k:", "options": ["Trvalé změně genomu", "Dočasnému knockdownu mRNA", "Knock-in genu", "Metylaci DNA"], "answer": 1, "explain": "RNAi degraduje/tlumí mRNA, nezasahuje DNA."},
+    {"q": "siRNA se na cílovou mRNA váže:", "options": ["Nedokonale (3'UTR)", "Dokonale (100%) → degradace", "Vůbec", "Jen v jádře"], "answer": 1, "explain": "100% komplementarita → štěpení v RISC."},
+    {"q": "miRNA se typicky váže v oblasti:", "options": ["5' čepičky", "3' UTR (seed sekvence)", "Intronu", "Promotoru"], "answer": 1, "explain": "Nedokonale na 3'UTR přes seed 2.–8. nt."},
+    {"q": "pre-miRNA z pri-miRNA vytvoří komplex:", "options": ["Dicer", "Drosha/DGCR8", "RISC", "Argonaute"], "answer": 1, "explain": "V jádře Drosha/DGCR8; Dicer štěpí až v cytosolu."},
+    {"q": "Pro esenciální gen (ztráta = smrt) zvolíš:", "options": ["Trvalý knockout CRISPR", "Knockdown siRNA/CRISPRi", "Knock-in", "Base editing na stop kodon"], "answer": 1, "explain": "Dočasný reverzibilní útlum."},
+    {"q": "Base editor mění bázi:", "options": ["Vytvořením DSB", "Deaminázou bez DSB (C→T)", "Reverzní transkripcí celého genu", "Metylací"], "answer": 1, "explain": "nCas9 + deamináza, bez dvouřetězcového zlomu."},
+    {"q": "Cas13 cílí na:", "options": ["DNA", "RNA", "Protein", "Lipidy"], "answer": 1, "explain": "Cas13 je RNA-cílící nukleáza."},
+    {"q": "Jedna miRNA může regulovat:", "options": ["Jen 1 mRNA", "Až stovky různých mRNA", "Jen DNA", "Pouze histony"], "answer": 1, "explain": "Nedokonalá komplementarita → pleiotropní regulace."}
+  ],
+  "issues": []
+}

@@ -113,23 +113,23 @@
         {
           "num": "16",
           "title": "Ovlivnění genové exprese na úrovni genu (DNA manipulace) a na úrovni RNA (porovnání, použití), miRNA (microRNA)",
-          "short": "Ovlivnění genové exprese na úrovni genu (DNA manipulace) a na úrovni RNA (porovnání, použití), miRNA (microRNA)",
+          "short": "Exprese na úrovni DNA vs. RNA, miRNA",
           "file": "content/mtsb/kapitoly/16-ovlivneni-genove-exprese-na-urovni-genu-dna-manipu.md",
-          "drill": null
+          "drill": "content/mtsb/drill/16.json"
         },
         {
           "num": "17",
           "title": "Editace genu (techniky, kterými editujeme genem, princip + typy reparací, Fok1 nukleáza)",
-          "short": "Editace genu (techniky, kterými editujeme genem, princip + typy reparací, Fok1 nukleáza)",
+          "short": "Editace genu, reparace, FokI",
           "file": "content/mtsb/kapitoly/17-editace-genu-techniky-kterymi-editujeme-genem-prin.md",
-          "drill": null
+          "drill": "content/mtsb/drill/17.json"
         },
         {
           "num": "18",
           "title": "Crispr/Cas9 systém (z čeho vychází objev + princip)",
-          "short": "Crispr/Cas9 systém (z čeho vychází objev + princip)",
+          "short": "CRISPR/Cas9: původ a princip",
           "file": "content/mtsb/kapitoly/18-crispr-cas9-system-z-ceho-vychazi-objev-princip.md",
-          "drill": null
+          "drill": "content/mtsb/drill/18.json"
         },
         {
           "num": "19",

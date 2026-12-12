@@ -1,0 +1,28 @@
+{
+  "short": "CRISPR/Cas9: původ a princip",
+  "cards": [
+    {"q": "Co je CRISPR v přírodě?", "a": "Adaptivní (získaný) imunitní systém prokaryot (bakterií a archeí) chránící před opakovanou infekcí fágů a plazmidů."},
+    {"q": "Co znamená zkratka CRISPR?", "a": "Clustered Regularly-Interspaced Short Palindromic Repeats – nakupené pravidelně rozmístěné krátké palindromické repetice."},
+    {"q": "Kdo a kdy poprvé zaznamenal CRISPR repetice?", "a": "Yoshizumi Ishino (1987) v genomu E. coli; název CRISPR se použil 2002."},
+    {"q": "Co prokázali Horvath a Barrangou (2007)?", "a": "Experimentálně, že CRISPR funguje jako bakteriální imunitní systém."},
+    {"q": "Co udělali Charpentier a Doudna (2012)?", "a": "Zjednodušili dvoudílnou RNA na sgRNA a navrhli programovatelné využití Cas9 jako molekulárních nůžek (NC za chemii 2020, s M. Jínkem)."},
+    {"q": "Co se děje ve fázi adaptace?", "a": "Enzymy Cas1–Cas2 vyříznou ústřižek cizí DNA a začlení ho jako nový spacer do CRISPR lokusu mezi repetice."},
+    {"q": "Co se děje ve fázi exprese?", "a": "Transkripcí lokusu vzniká pre-crRNA, která je spolu s tracrRNA zpracována na zralé crRNA."},
+    {"q": "Co se děje ve fázi interference?", "a": "crRNA+tracrRNA vytvoří komplex s Cas9, navedou ji na komplementární cizí DNA a rozštěpí ji."},
+    {"q": "Jaké jsou tři složky laboratorního CRISPR systému?", "a": "Cas9 (HNH + RuvC), sgRNA (20-nt naváděcí + lešení z tracrRNA) a PAM motiv (NGG) v cílové DNA."},
+    {"q": "Co dělá Cas9 v blízkosti PAM?", "a": "Rozezná cíl a vytvoří dvouřetězcový zlom (DSB) těsně u PAM motivu (u SpCas9 NGG)."},
+    {"q": "🗣 Popiš přirozený mechanismus CRISPR imunity ve 3 fázích.", "a": "• Adaptace: Cas1–Cas2 uloží kus fágové DNA jako spacer do lokusu (paměť).\n• Exprese: lokus se přepíše na pre-crRNA → zralé crRNA + tracrRNA.\n• Interference: crRNA navede Cas9 na odpovídající fágovou DNA a rozštěpí ji.\n• Při novém napadení stejným fágem je bakterie chráněná."},
+    {"q": "🗣 Proč byla sgRNA klíčovým krokem k editaci genomu?", "a": "• Přirozeně systém potřebuje dvě RNA (crRNA + tracrRNA).\n• Charpentier a Doudna je spojili do jediné syntetické sgRNA.\n• Cílení se pak mění jen 20-nt sekvencí v sgRNA.\n• Cas9 se stala univerzální programovatelnou nukleázou → snadná editace."}
+  ],
+  "quiz": [
+    {"q": "CRISPR je v přírodě:", "options": ["Replikační enzym", "Adaptivní imunitní systém prokaryot", "Ribozom", "Transkripční faktor"], "answer": 1, "explain": "Chrání bakterie/archea před fágy a plazmidy."},
+    {"q": "Nové spacery do lokusu zařazují enzymy:", "options": ["Cas1–Cas2", "Cas9", "Dicer", "Drosha"], "answer": 0, "explain": "Fáze adaptace: Cas1–Cas2 ukládají spacer."},
+    {"q": "sgRNA vznikla fúzí:", "options": ["crRNA a tracrRNA", "DNA a RNA", "dvou Cas9", "HNH a RuvC"], "answer": 0, "explain": "Chimerická fúze crRNA (naváděcí) a tracrRNA (lešení)."},
+    {"q": "Cas9 vytvoří zlom pouze:", "options": ["Kdekoli", "V blízkosti PAM motivu", "Jen v G1", "Bez gRNA"], "answer": 1, "explain": "PAM (NGG) je nutný pro rozpoznání a štěpení."},
+    {"q": "Programovatelné využití Cas9 (2012) navrhli:", "options": ["Ishino", "Horvath a Barrangou", "Charpentier a Doudna", "Ambros a Ruvkun"], "answer": 2, "explain": "Charpentier a Doudna (NC 2020)."},
+    {"q": "Doménu HNH a RuvC nese:", "options": ["sgRNA", "Cas9", "tracrRNA", "FokI"], "answer": 1, "explain": "Cas9 má dvě štěpné domény HNH a RuvC."},
+    {"q": "Ve fázi interference crRNA:", "options": ["Ukládá spacer", "Navede Cas9 na cizí DNA", "Replikuje genom", "Translatuje protein"], "answer": 1, "explain": "crRNA+tracrRNA navádějí Cas9 ke štěpení."},
+    {"q": "Naváděcí sekvence v crRNA/sgRNA má délku:", "options": ["3 nt", "20 nt", "200 nt", "2000 nt"], "answer": 1, "explain": "20-nt spacer komplementární k cíli."}
+  ],
+  "issues": []
+}

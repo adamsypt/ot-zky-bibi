@@ -1,0 +1,28 @@
+{
+  "short": "Editace genu, reparace, FokI",
+  "cards": [
+    {"q": "Jaký je základní princip klasické editace genomu?", "a": "1) Programovatelná nukleáza vytvoří cílený dvouřetězcový zlom (DSB), 2) buňka ho opraví (NHEJ → knockout, nebo HR → vložení/oprava)."},
+    {"q": "Jak rozpoznává cíl ZFN a kolik bp modul čte?", "a": "Doménami zinkových prstů; každý modul rozpoznává 3 bp. Štěpí FokI. 1. generace, pracná konstrukce proteinu pro každý cíl."},
+    {"q": "Jak rozpoznává cíl TALEN a kolik bp modul čte?", "a": "Moduly TAL efektorů z Xanthomonas; každý modul rozpoznává přesně 1 bp. Štěpí FokI. Vyšší specifita a nižší toxicita než ZFN."},
+    {"q": "Jaké domény má Cas9 a co rozpoznává cíl?", "a": "HNH (štěpí komplementární vlákno) a RuvC (nekomplementární). Cíl určuje 20-nt sgRNA u PAM (NGG)."},
+    {"q": "Odkud je FokI a jaká je jeho klíčová vlastnost?", "a": "Z Flavobacterium okeanokoites. Štěpná doména funguje jako monomer, ale sama DNA neštěpí – potřebuje dimerizaci dvou domén FokI."},
+    {"q": "Proč se ZFN/TALEN vnášejí jako pár (Left + Right)?", "a": "Dvě FokI domény musí dimerizovat na protilehlých vláknech přes spacer (12–13 bp TALEN, 5–6 bp ZFN), aby vznikl DSB."},
+    {"q": "Proč je dimerizace FokI bezpečnostní pojistka?", "a": "Když se jeden monomer naváže nespecificky (off-target), ke štěpení nedojde, protože chybí druhý monomer páru."},
+    {"q": "Jak funguje NHEJ oprava?", "a": "Dominantní, chybová dráha spojující konce bez šablony → indely → frameshift → předčasný stop → genový knockout."},
+    {"q": "Jak funguje HDR/HR oprava?", "a": "Přesná dráha v S/G2 fázi, vyžaduje donorní DNA s homologními rameny → knock-in nebo korekce bodové mutace."},
+    {"q": "Jaké jsou editační přístupy bez DSB?", "a": "Base editory (nCas9 + deamináza, C→T/A→G), prime editory (nCas9 + RT + pegRNA), dCas9 modulátory (CRISPRa/i, epigenetika)."},
+    {"q": "🗣 Proč CRISPR-Cas9 vytlačil ZFN a TALENs?", "a": "• U ZFN/TALEN byla specifita kódována v proteinu → pro každý cíl nový proteinový pár s FokI (náročné, drahé).\n• U CRISPR je Cas9 univerzální a specifitu určuje jen 20-nt sekvence v sgRNA.\n• Změna cíle = syntéza nové gRNA (hodiny, levně).\n• Zjednodušilo to editaci o řády."},
+    {"q": "🗣 Porovnej NHEJ a HDR z hlediska použití.", "a": "• NHEJ: aktivní v celém cyklu, chybová, nepotřebuje šablonu → vhodná pro knockout (frameshift).\n• HDR: jen S/G2, přesná, vyžaduje donorní DNA → knock-in a oprava mutací.\n• NHEJ je dominantní a účinnější; HDR je vzácnější, ale přesná.\n• Pro přesnou opravu se HDR podporuje a NHEJ potlačuje."}
+  ],
+  "quiz": [
+    {"q": "Každý modul zinkového prstu (ZFN) rozpoznává:", "options": ["1 bp", "3 bp", "20 bp", "celý gen"], "answer": 1, "explain": "ZFN modul = 3 bp; TALEN modul = 1 bp."},
+    {"q": "Štěpný modul ZFN i TALEN tvoří:", "options": ["Cas9", "FokI", "Drosha", "RISC"], "answer": 1, "explain": "Obě technologie používají FokI nukleázu."},
+    {"q": "FokI ke štěpení DNA vyžaduje:", "options": ["Monomer", "Dimerizaci dvou domén", "PAM motiv", "sgRNA"], "answer": 1, "explain": "Monomer sám neštěpí → nutná dimerizace (pojistka)."},
+    {"q": "HDR oprava vyžaduje:", "options": ["Nic navíc", "Donorní DNA šablonu", "Jen Cas9", "RNázu H"], "answer": 1, "explain": "Homologní rameno slouží jako matrice pro přesnou opravu."},
+    {"q": "NHEJ typicky vede k:", "options": ["Přesnému knock-in", "Indelům a knockoutu", "Metylaci", "Reverzní transkripci"], "answer": 1, "explain": "Chybové spojení → frameshift a knockout."},
+    {"q": "Cíl u CRISPR se mění:", "options": ["Novým proteinovým párem", "Syntézou nové 20-nt gRNA", "Jinou FokI doménou", "Změnou PAM v buňce"], "answer": 1, "explain": "Univerzální Cas9 + nová naváděcí sekvence."},
+    {"q": "HDR probíhá hlavně ve fázi:", "options": ["G1", "S/G2", "M", "G0"], "answer": 1, "explain": "HR vyžaduje sesterskou chromatidu / je aktivní v S/G2."},
+    {"q": "TALEN rozpoznávací modul pochází z bakterie:", "options": ["Flavobacterium", "Xanthomonas", "E. coli", "Streptococcus"], "answer": 1, "explain": "TAL efektory z Xanthomonas (1 bp/modul)."}
+  ],
+  "issues": []
+}
