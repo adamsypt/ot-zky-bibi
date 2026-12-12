@@ -1,0 +1,28 @@
+{
+  "short": "Kultivace a 2D vs. 3D kultury",
+  "cards": [
+    {"q": "Z čeho se odvozují základní kultivační média?", "a": "Z Earlových solí (EBSS). DMEM pro adherentní linie, RPMI-1640 pro suspenzní hematopoetické, Ham's F-12/IMDM/α-MEM pro bohaté/bezsérové."},
+    {"q": "Co obsahuje 'minimální přídavek' (ITS) a proč?", "a": "Inzulín (příjem glukózy), transferin (transport železa), selen (kofaktor redox enzymů)."},
+    {"q": "Proč se přidává sérum (FBS/FCS) a v jaké koncentraci?", "a": "5–20 % jako nedefinovaný zdroj růstových faktorů, hormonů, lipidů a proteinů."},
+    {"q": "Jaké fáze má růstová křivka buněk?", "a": "Lag (adaptace), log/exponenciální (dělení), stacionární (konfluence) a fáze odumírání."},
+    {"q": "Jaké jsou kroky pasážování?", "a": "Konfluence → odstranit médium, promýt PBS → trypsin + EDTA → inaktivace sérem → stočit a vysadit ~20 % konfluence."},
+    {"q": "Jak buňky interagují s ECM a proč je to důležité?", "a": "Přes integrinové receptory; ECM dodává mechanické i chemické signály nutné pro diferenciaci a produkci organově specifických enzymů."},
+    {"q": "Jaký je morfologický dopad 2D kultivace?", "a": "Buňky se zplošťují a ztrácejí apikálně-bazální polaritu → změny exprese genů a metabolických enzymů."},
+    {"q": "Jaké jsou výhody a limity 2D kultur?", "a": "Výhody: reprodukovatelnost, nenáročnost, nízká cena, snadná vizualizace. Limity: nízká fyziologická relevance (HepG2 až 50× nižší CYP450)."},
+    {"q": "Jak se připravují sféroidy?", "a": "Metodou visuté kapky (hanging drop) nebo na površích bránících adhezi → kulovité agregáty se zónováním (proliferující/quiescentní/nekrotické jádro)."},
+    {"q": "Co jsou PDO a iPSC organoidy?", "a": "PDO = organoidy z biopsií pacientů; iPSC = z indukovaných pluripotentních kmenových buněk. V Matrigelu s niche faktory → mini-orgány."},
+    {"q": "🗣 Proč léčivo účinné v 2D může selhat ve 3D/in vivo?", "a": "• V 2D jsou všechny buňky rovnoměrně vystaveny vysoké koncentraci látky i O2.\n• Ve 3D sféroidu/nádoru existují difúzní bariéry a gradienty.\n• Léčivo nemusí proniknout do nekrotického jádra ani působit na quiescentní buňky.\n• Proto 3D modely lépe předpovídají skutečnou účinnost."},
+    {"q": "🗣 Jaký je klinický přínos Patient-Derived Organoids (PDO)?", "a": "• Z biopsie pacienta vyrostou 'mini-nádory' zachovávající vlastnosti původní tkáně.\n• Lze na nich otestovat panel chemoterapeutik.\n• Umožní vybrat nejúčinnější léčbu na míru (personalizovaná onkologie).\n• Pacient se vyhne neúčinné a zatěžující léčbě."}
+  ],
+  "quiz": [
+    {"q": "Standardní médium pro adherentní linie je:", "options": ["RPMI-1640", "DMEM", "PBS", "Matrigel"], "answer": 1, "explain": "DMEM; RPMI-1640 je pro suspenzní buňky."},
+    {"q": "Složky ITS přídavku jsou:", "options": ["Inzulín, transferin, selen", "Trypsin, EDTA, sérum", "Glukóza, HEPES, CO2", "Kolagen, laminin, elastin"], "answer": 0, "explain": "Inzulín, transferin, selen."},
+    {"q": "Buňky interagují s ECM přes:", "options": ["Kadheriny", "Integrinové receptory", "Trypsin", "Telomerázu"], "answer": 1, "explain": "Integriny přenášejí signály z ECM."},
+    {"q": "Nekrotické jádro sféroidu vzniká u průměru nad:", "options": ["20 µm", "200 µm", "2 mm", "2 cm"], "answer": 1, "explain": ">200 µm už difúze O2 nestačí doprostřed."},
+    {"q": "2D kultury mají hlavní limit:", "options": ["Příliš vysokou cenu", "Nízkou fyziologickou relevanci", "Nemožnost vizualizace", "Nemožnost pasážování"], "answer": 1, "explain": "Ztráta polarity a změny exprese vs. in vivo."},
+    {"q": "PDO znamená:", "options": ["Patient-Derived Organoids", "Primary DNA Origin", "Protein Design Output", "Phospho-DNA Operator"], "answer": 0, "explain": "Organoidy odvozené z biopsie pacienta."},
+    {"q": "Hydrogel Matrigel ve 3D kulturách slouží jako:", "options": ["Antibiotikum", "Náhrada ECM (matrice)", "Pufr pH", "Trypsin"], "answer": 1, "explain": "Poskytuje matrici a signály pro samoorganizaci."},
+    {"q": "Trypsin se při pasážování inaktivuje:", "options": ["Přidáním séra", "Zahřátím na 95 °C", "EDTA", "UV světlem"], "answer": 0, "explain": "Sérum obsahuje inhibitory proteáz."}
+  ],
+  "issues": []
+}

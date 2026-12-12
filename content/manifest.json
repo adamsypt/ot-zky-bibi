@@ -50,23 +50,23 @@
         {
           "num": "07",
           "title": "Chemiluminiscence/ bioluminiscence. Princip, použití",
-          "short": "Chemiluminiscence/ bioluminiscence. Princip, použití",
+          "short": "Chemi- a bioluminiscence",
           "file": "content/mtsb/kapitoly/07-chemiluminiscence-bioluminiscence-princip-pouziti.md",
-          "drill": null
+          "drill": "content/mtsb/drill/07.json"
         },
         {
           "num": "08",
           "title": "Buněčné kultury (typy – dle životnosti, typu buněk), použití, kultivace",
-          "short": "Buněčné kultury (typy – dle životnosti, typu buněk), použití, kultivace",
+          "short": "Buněčné kultury: typy a kultivace",
           "file": "content/mtsb/kapitoly/08-bunecne-kultury-typy-dle-zivotnosti-typu-bunek-pou.md",
-          "drill": null
+          "drill": "content/mtsb/drill/08.json"
         },
         {
           "num": "09",
           "title": "Buněčné kultury (kultivace, typy kultur dle morfologie kultury – 2 D/ 3 D)",
-          "short": "Buněčné kultury (kultivace, typy kultur dle morfologie kultury – 2 D/ 3 D)",
+          "short": "Kultivace a 2D vs. 3D kultury",
           "file": "content/mtsb/kapitoly/09-bunecne-kultury-kultivace-typy-kultur-dle-morfolog.md",
-          "drill": null
+          "drill": "content/mtsb/drill/09.json"
         },
         {
           "num": "10",

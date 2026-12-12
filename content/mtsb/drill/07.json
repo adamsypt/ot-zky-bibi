@@ -1,0 +1,28 @@
+{
+  "short": "Chemi- a bioluminiscence",
+  "cards": [
+    {"q": "Co je chemiluminiscence?", "a": "Emise světla vyvolaná exotermickou chemickou reakcí: produkt přejde do excitovaného stavu a vrátí se za vyzáření fotonu, obvykle bez tepla ('studené světlo')."},
+    {"q": "Co je bioluminiscence?", "a": "Enzymaticky katalyzovaná chemiluminiscence probíhající v živých organismech."},
+    {"q": "Čím se liší budící energie bioluminiscence od fluorescence?", "a": "Bioluminiscence čerpá energii přímo z chemické vazby (enzymatická reakce), nepotřebuje vnější foton – na rozdíl od fluorescence."},
+    {"q": "Jaké složky potřebuje bioluminiscenční reakce?", "a": "Luciferin (substrát), luciferáza (enzym), O2, a podle organismu kofaktory ATP, NADPH nebo Ca²⁺. Vysoký kvantový výtěžek (>90 %)."},
+    {"q": "Jak funguje fotoprotein Aequorin?", "a": "Má navázaný coelenterazin; po vazbě Ca²⁺ se rozpadá na coelenteramid + CO2 a modré světlo (465 nm), jehož energie se v medúze přenese na GFP (zelená)."},
+    {"q": "Jak funguje reportérová esej (gene reporter assay)?", "a": "Gen pro luciferázu pod promotorem studovaného genu; přidá se luciferin → luminiscence je úměrná transkripční aktivaci promotoru (často kotransfekce s TF)."},
+    {"q": "Jak funguje RealTime-Glo MT assay?", "a": "Pro-furimazin proniká do živých buněk, redukuje se (NADH/NADPH) na furimazin, ten vyjde ven a NanoLuc luciferáza dá světlo. Nelytické, až 72 h, detekuje <10 buněk."},
+    {"q": "Jak probíhá chemiluminiscenční detekce na Western blotu?", "a": "Sekundární protilátka s HRP (křenová peroxidáza) + luminol a H2O2 → HRP oxiduje luminol → světlo na film/CCD."},
+    {"q": "Co je BRET a jeho výhoda?", "a": "Obdoba FRET, kde donor je luciferáza; po přidání substrátu přenáší energii na akceptor (YFP). Nevyžaduje osvícení → žádná autofluorescence ani photobleaching."},
+    {"q": "Jak funguje luminolový test v kriminalistice?", "a": "Chemiluminiscence luminolu s H2O2 katalyzovaná Fe²⁺ z hemoglobinu → detekce stop krve."},
+    {"q": "🗣 Proč je chemi-/bioluminiscence citlivější než fluorescence?", "a": "• Nepotřebuje vnější excitační světlo.\n• Nevzniká autofluorescence biologického materiálu ani rozptýlené světlo.\n• Pozadí (noise) je prakticky nulové → nižší limit detekce.\n• Nevýhoda: potřeba substrátu (luciferin) a často slabší signál v čase."},
+    {"q": "🗣 Porovnej RealTime-Glo a klasický MTT/resazurin test.", "a": "• MTT: lytický end-point – vyžaduje lýzi buněk a solubilizaci formazanu v DMSO.\n• RealTime-Glo: netoxický pro-substrát, buňky zůstávají živé.\n• RealTime-Glo umožní kinetické sledování na stejných buňkách až 72 h.\n• Lepší pro sledování vývoje cytotoxicity v čase."}
+  ],
+  "quiz": [
+    {"q": "Bioluminiscence je:", "options": ["Fluorescence po excitaci fotonem", "Enzymaticky katalyzovaná chemiluminiscence", "Teplotní záření", "Fosforescence"], "answer": 1, "explain": "Enzym (luciferáza) katalyzuje reakci produkující světlo."},
+    {"q": "Enzym katalyzující bioluminiscenci je:", "options": ["Luciferáza", "Peroxidáza", "Polymeráza", "Kináza"], "answer": 0, "explain": "Luciferáza oxiduje luciferin za účasti O2."},
+    {"q": "Fotoprotein Aequorin emituje světlo po vazbě:", "options": ["ATP", "Ca²⁺", "NADH", "O2 samotného"], "answer": 1, "explain": "Ca²⁺ spustí reakci → modré světlo, přenos na GFP."},
+    {"q": "V reportérové eseji je intenzita luminiscence úměrná:", "options": ["Počtu mrtvých buněk", "Transkripční aktivaci promotoru", "pH média", "Velikosti buněk"], "answer": 1, "explain": "Luciferáza pod promotorem → signál = aktivita promotoru."},
+    {"q": "BRET se od FRET liší tím, že donor je:", "options": ["Kvantová tečka", "Luciferáza (bioluminiscence)", "GFP", "Lanthanoid"], "answer": 1, "explain": "Donor je luciferáza → nevyžaduje osvícení."},
+    {"q": "Chemiluminiscenční Western blot využívá enzym:", "options": ["Luciferázu", "HRP (křenová peroxidáza) + luminol", "Taq polymerázu", "Trypsin"], "answer": 1, "explain": "HRP oxiduje luminol → světlo."},
+    {"q": "Hlavní výhoda luminiscence oproti fluorescenci je:", "options": ["Nepotřebuje substrát", "Prakticky nulové pozadí (žádná autofluorescence)", "Vyšší photobleaching", "Potřeba silné excitace"], "answer": 1, "explain": "Bez excitačního světla není autofluorescence."},
+    {"q": "RealTime-Glo MT je oproti MTT:", "options": ["Lytický end-point", "Nelytický, kontinuální až 72 h", "Méně citlivý", "Bez enzymu"], "answer": 1, "explain": "Netoxický pro-substrát → sledování stejných buněk v čase."}
+  ],
+  "issues": ["V podkladu je u IC uvedeno 'IC20 ... 50% inhibice' – nejspíš má být IC50."]
+}

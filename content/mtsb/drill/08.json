@@ -1,0 +1,31 @@
+{
+  "short": "Buněčné kultury: typy a kultivace",
+  "cards": [
+    {"q": "Podle jakých dvou kritérií dělíme buněčné kultury?", "a": "Podle životnosti / růstového potenciálu a podle způsobu kultivace / rozprostření v prostoru."},
+    {"q": "Čím jsou typické primární kultury (primokultury)?", "a": "Izolované přímo z tkáně, heterogenní, geneticky nemodifikované, vysoká fyziologická relevance, ale omezená životnost (často v G0)."},
+    {"q": "Co je Hayflickův limit?", "a": "Po ~40–50 pasážích diploidní buňky (kvůli zkracování telomer / chybějící telomeráze) podlehnou senescenci a zaniknou."},
+    {"q": "Jak se buňky imortalizují (např. SV40)?", "a": "Transformace virovými onkogeny/mutageny. SV40 Large T antigen inaktivuje p53 a Rb a indukuje telomerázu → neomezené dělení."},
+    {"q": "Co je linie HeLa?", "a": "První lidská imortalizovaná linie (cervikální karcinom Henrietty Lacksové, 1951)."},
+    {"q": "Proč je pro metabolismus léčiv lepší HepaRG než HepG2?", "a": "HepG2 má až 50× nižší expresi cytochromů P450 než in vivo; HepaRG si uchovává vysokou diferenciaci, CYP450 i jaderné receptory."},
+    {"q": "Jaký je rozdíl mezi adherentní a suspenzní kulturou?", "a": "Adherentní rostou přichycené v monovrstvě (potřebují nabitý povrch/ECM); suspenzní se volně vznášejí (buňky hematopoetického původu, HL-60)."},
+    {"q": "Jaké zóny má nádorový sféroid?", "a": "Periferní proliferující zónu, mezilehlou quiescentní zónu a vnitřní nekrotické jádro (>200 µm, nedostatek O2/živin)."},
+    {"q": "Co jsou organoidy a z čeho se tvoří?", "a": "Organově specifické 3D struktury ze samoorganizace dospělých/iPSC buněk (PDO) v hydrogelu (Matrigel) – mini-guts, mini-livers, mini-brains."},
+    {"q": "Jaké je základní médium a doplňky pro kultivaci?", "a": "Média z Earlových solí (DMEM adherentní, RPMI-1640 suspenzní) + 10 % FBS (růstové faktory), L-glutamin, antibiotika."},
+    {"q": "Jak se udržuje pH kultury a jak se kontroluje?", "a": "Systém H2CO3/CO2 (5 % CO2, 37 °C) nebo HEPES; indikátor fenolová červeň (zakyselení žloutne, alkalizace fialoví)."},
+    {"q": "Jak probíhá pasážování (role trypsinu a EDTA)?", "a": "Promytí PBS → trypsin štěpí adhezní proteiny + EDTA vychytává Ca²⁺ (kadheriny) → inaktivace sérem → stočení a vysazení v nižší hustotě."},
+    {"q": "Proč jsou mykoplazmata nejrizikovější kontaminant?", "a": "Bezbuněčné bakterie bez stěny, neviditelné světelným mikroskopem; vyčerpávají živiny a mění metabolismus. Detekce Hoechst 33258 nebo PCR."},
+    {"q": "🗣 Porovnej primární kultury, buněčné kmeny a imortalizované linie.", "a": "• Primokultury: přímo z tkáně, nejvěrnější, ale omezená životnost a variabilita.\n• Diploidní kmeny: normální karyotyp, dělí se do Hayflickova limitu, pak senescence.\n• Imortalizované linie: nádorové nebo transformované (SV40 → p53/Rb + telomeráza), nesmrtelné, reprodukovatelné, ale geneticky změněné.\n• Volba podle poměru věrnost vs. dostupnost/stabilita."},
+    {"q": "🗣 Jmenuj hlavní oblasti použití buněčných kultur.", "a": "• Základní výzkum (cyklus, signalizace, kancerogeneze).\n• Screening toxicity a farmakologie (cytotoxicita, metabolismus, IC50).\n• Biotechnologie: protilátky, rekombinantní proteiny, vakcíny (dětská obrna).\n• Klinická genetika (karyotyp, prenatální diagnostika).\n• Regenerativní medicína (keratinocyty na popáleniny, bioreaktory jater)."}
+  ],
+  "quiz": [
+    {"q": "Hayflickův limit se týká:", "options": ["Imortalizovaných linií", "Normálních diploidních buněk", "Nádorových buněk", "Bakterií"], "answer": 1, "explain": "Diploidní buňky se dělí jen ~40–50× (telomery)."},
+    {"q": "SV40 Large T antigen imortalizuje buňku inaktivací:", "options": ["p53 a Rb", "Trypsinu", "Telomerázy", "Kadherinů"], "answer": 0, "explain": "Inaktivace p53/Rb + indukce telomerázy → nesmrtelnost."},
+    {"q": "HeLa je:", "options": ["Suspenzní linie z krve", "První lidská imortalizovaná linie (cervix)", "Primární hepatocyty", "Organoid"], "answer": 1, "explain": "Z cervikálního karcinomu H. Lacksové (1951)."},
+    {"q": "Pro studium metabolismu léčiv je nejvhodnější:", "options": ["HepG2", "HepaRG", "HeLa", "HL-60"], "answer": 1, "explain": "HepaRG si drží vysoké CYP450; HepG2 má ~50× nižší."},
+    {"q": "EDTA se při pasážování přidává proto, aby:", "options": ["Dodal živiny", "Vychytal Ca²⁺ (funkce kadherinů)", "Zvýšil pH", "Zabil buňky"], "answer": 1, "explain": "Chelatace Ca²⁺ naruší adhezní spoje; trypsin štěpí proteiny."},
+    {"q": "Nekrotické jádro vzniká ve sféroidu kvůli:", "options": ["Trypsinu", "Nedostatečné difúzi O2/živin", "Vysokému pH", "Mykoplazmatům"], "answer": 1, "explain": "U sféroidů >200 µm střed neza­sobí kyslík."},
+    {"q": "Indikátor pH v médiu je:", "options": ["Fenolová červeň", "Hoechst", "Luminol", "EtBr"], "answer": 0, "explain": "Fenolová červeň: žloutne při zakyselení."},
+    {"q": "Mykoplazmata se detekují mj.:", "options": ["Běžným světelným mikroskopem", "Barvením Hoechst 33258 nebo PCR", "Fenolovou červení", "SDS-PAGE"], "answer": 1, "explain": "Jsou neviditelná ve světelném mikroskopu."}
+  ],
+  "issues": []
+}
