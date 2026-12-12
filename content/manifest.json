@@ -215,65 +215,65 @@
         {
           "num": "04",
           "title": "Duplikace chromozomů a chromatinu v S fázi",
-          "short": "Duplikace chromozomů a chromatinu v S fázi",
+          "short": "Duplikace DNA a chromatinu (S fáze)",
           "file": "content/bunecny-cyklus/kapitoly/04-duplikace-chromozomu-a-chromatinu-v-s-fazi.md",
-          "drill": null
+          "drill": "content/bunecny-cyklus/drill/04.json"
         },
         {
           "num": "05",
           "title": "Časná mitóza — vstup do M fáze, kondenzace a koheze",
-          "short": "Časná mitóza — vstup do M fáze, kondenzace a koheze",
+          "short": "Časná mitóza, koheze a kondenzace",
           "file": "content/bunecny-cyklus/kapitoly/05-casna-mitoza-vstup-do-m-faze-kondenzace-a-koheze.md",
-          "drill": null
+          "drill": "content/bunecny-cyklus/drill/05.json"
         },
         {
           "num": "06",
           "title": "Sestavení mitotického vřeténka a kongrese chromozomů",
-          "short": "Sestavení mitotického vřeténka a kongrese chromozomů",
+          "short": "Mitotické vřeténko a kongrese",
           "file": "content/bunecny-cyklus/kapitoly/06-sestaveni-mitotickeho-vretenka-a-kongrese-chromozo.md",
-          "drill": null
+          "drill": "content/bunecny-cyklus/drill/06.json"
         },
         {
           "num": "07",
           "title": "Dokončení mitózy — kontrolní bod vřeténka, anafáze a telofáze",
-          "short": "Dokončení mitózy — kontrolní bod vřeténka, anafáze a telofáze",
+          "short": "SAC, anafáze a telofáze",
           "file": "content/bunecny-cyklus/kapitoly/07-dokonceni-mitozy-kontrolni-bod-vretenka-anafaze-a-.md",
-          "drill": null
+          "drill": "content/bunecny-cyklus/drill/07.json"
         },
         {
           "num": "08",
           "title": "Cytokineze — rozdělení buňky",
-          "short": "Cytokineze — rozdělení buňky",
+          "short": "Cytokineze",
           "file": "content/bunecny-cyklus/kapitoly/08-cytokineze-rozdeleni-bunky.md",
-          "drill": null
+          "drill": "content/bunecny-cyklus/drill/08.json"
         },
         {
           "num": "09",
           "title": "Meióza a kondenzace chromatinu spermií",
-          "short": "Meióza a kondenzace chromatinu spermií",
+          "short": "Meióza a chromatin spermií",
           "file": "content/bunecny-cyklus/kapitoly/09-meioza-a-kondenzace-chromatinu-spermii.md",
-          "drill": null
+          "drill": "content/bunecny-cyklus/drill/09.json"
         },
         {
           "num": "10",
           "title": "Kontrola buněčné proliferace a růstu",
-          "short": "Kontrola buněčné proliferace a růstu",
+          "short": "Kontrola proliferace a růstu",
           "file": "content/bunecny-cyklus/kapitoly/10-kontrola-bunecne-proliferace-a-rustu.md",
-          "drill": null
+          "drill": "content/bunecny-cyklus/drill/10.json"
         },
         {
           "num": "11",
           "title": "Buněčná smrt — nekróza, apoptóza a mitotická katastrofa",
-          "short": "Buněčná smrt — nekróza, apoptóza a mitotická katastrofa",
+          "short": "Buněčná smrt: apoptóza a MC",
           "file": "content/bunecny-cyklus/kapitoly/11-bunecna-smrt-nekroza-apoptoza-a-mitoticka-katastro.md",
-          "drill": null
+          "drill": "content/bunecny-cyklus/drill/11.json"
         },
         {
           "num": "12",
           "title": "Regulovaná nekróza, autofagie a lyzozomální dráhy",
-          "short": "Regulovaná nekróza, autofagie a lyzozomální dráhy",
+          "short": "Regulovaná nekróza a autofagie",
           "file": "content/bunecny-cyklus/kapitoly/12-regulovana-nekroza-autofagie-a-lyzozomalni-drahy.md",
-          "drill": null
+          "drill": "content/bunecny-cyklus/drill/12.json"
         }
       ],
       "downloads": {

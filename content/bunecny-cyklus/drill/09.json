@@ -1,0 +1,25 @@
+{
+  "short": "Meióza a chromatin spermií",
+  "cards": [
+    {"q": "Jak probíhá dvoustupňová segregace v meióze?", "a": "Po jediné S fázi: profáze I (synaptonemální komplex, crossing-over, chiazmata) + meióza I (redukční, homology) a meióza II (ekvační, sesterské chromatidy) → 4 haploidní gamety."},
+    {"q": "Čím je zvláštní orientace kinetochorů v meióze I?", "a": "Oba sesterské kinetochory míří ke STEJNÉMU pólu (chybí napětí mezi nimi) → segregují se homology, ne chromatidy."},
+    {"q": "Co chrání sesterské kinetochory v meióze I před předčasným uvolněním?", "a": "Unikátní perikinetochorický prstenec (CPC a MCAK) obepínající oba sesterské kinetochory."},
+    {"q": "Který nekanonický aktivátor CDK je nezbytný pro meiotickou profázi I?", "a": "RingoA/Spy1 (u Xenopus XRINGO při zrání oocytů)."},
+    {"q": "Který koaktivátor APC/C působí specificky v meióze?", "a": "Ama1."},
+    {"q": "Jak se při vývoji spermií vymění histony za protaminy?", "a": "Histony se nejprve odstraní tranzitními jadernými proteiny, pak na DNA nasednou protaminy (arginin-bohatá doména) a složí DNA do toroidů."},
+    {"q": "Co jsou toroidy a kolik DNA pojmou?", "a": "Prstencové kompaktní struktury tvaru O; jedno jádro spermie má až 50 000 toroidů, každý ~50 kb DNA."},
+    {"q": "Jaký má kondenzace chromatinu spermií funkční význam?", "a": "(1) Zmenší hlavičku → lepší hydrodynamika; (2) sníží poškození DNA; (3) výměna histonů smaže epigenetické značky."},
+    {"q": "Jak souvisí poměr Prm1/Prm2 s fertilitou?", "a": "Nevyvážený poměr protaminů je u člověka spojen se subfertilitou až infertilitou. Prm2 vzniká jako delší prekurzor, který se musí N-koncově odštěpit."},
+    {"q": "🗣 Porovnej meiózu I a mitózu z hlediska segregace a koheze.", "a": "• Mitóza: sesterské kinetochory bi-orientované (opačné póly), separáza štěpí veškerý kohezin → chromatidy.\n• Meióza I: sesterské kinetochory ke stejnému pólu → segregace homologů; centromerický kohezin chráněn Shugoshinem.\n• Meióza I štěpí jen kohezin na ramenech; centromerický vydrží do meiózy II.\n• Výsledek: redukce ploidie (meióza I) vs. zachování (mitóza)."}
+  ],
+  "quiz": [
+    {"q": "Kolik haploidních gamet vznikne meiózou z jedné buňky?", "options": ["2", "4", "8", "1"], "answer": 1, "explain": "Dvě dělení po jedné S fázi → 4 haploidní buňky."},
+    {"q": "V meióze I se segregují:", "options": ["Sesterské chromatidy", "Homologní chromozomy", "Centrozomy", "Jadérka"], "answer": 1, "explain": "Meióza I je redukční – rozchod homologů."},
+    {"q": "Kinetochory sesterských chromatid v meióze I směřují:", "options": ["K opačným pólům", "Ke stejnému pólu", "Náhodně", "K ekvátoru"], "answer": 1, "explain": "Monopolární orientace → segregace homologů, ne chromatid."},
+    {"q": "Protaminy skládají DNA spermie do struktur zvaných:", "options": ["Nukleozomy", "Toroidy", "Smyčky", "Chiazmata"], "answer": 1, "explain": "Prstencové toroidy (~50 kb každý)."},
+    {"q": "Meiotickou profázi I u savců řídí nekanonický aktivátor CDK:", "options": ["Cyklin B", "RingoA/Spy1", "Wee1", "Cdc25"], "answer": 1, "explain": "RingoA/Spy1 je pro meiotickou profázi I nezbytný."},
+    {"q": "Výměna histonů za protaminy mj. způsobí:", "options": ["Zvětšení hlavičky", "Smazání epigenetických značek", "Více poškození DNA", "Ztrátu DNA"], "answer": 1, "explain": "Odstranění histonů smaže jejich epigenetické modifikace."},
+    {"q": "Nevyvážený poměr Prm1/Prm2 je spojen s:", "options": ["Vyšší fertilitou", "Subfertilitou/infertilitou", "Rychlejším pohybem", "Více toroidy"], "answer": 1, "explain": "Nevyvážený poměr protaminů → porucha plodnosti."}
+  ],
+  "issues": ["Zdrojová kapitola upozorňuje, že meiotická specifika byla doplněna z jiných přednášek (01, 02, 03, 07), ne z prezentace o meióze."]
+}

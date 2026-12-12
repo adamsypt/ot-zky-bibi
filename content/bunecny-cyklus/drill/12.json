@@ -1,0 +1,28 @@
+{
+  "short": "Regulovaná nekróza a autofagie",
+  "cards": [
+    {"q": "Co jsou lyzozomy a co je LMP?", "a": "Kyselé organely (V-ATPáza) s >600 hydrolázami. LMP = permeabilizace lyzozomální membrány → únik katepsinů do cytoplazmy."},
+    {"q": "Jak funguje lyzozomálně dependentní smrt (LDCD)?", "a": "LMP (detergenty, ROS, toxiny, p53) uvolní katepsiny, které štěpí Bid, Bax, p53, cyklin D → apoptóza nebo nekróza ('smrt tisíci řezy')."},
+    {"q": "Jaké jsou tři hlavní dráhy autofagie?", "a": "Makroautofagie (dvoumembránový autofagozom → fúze s lyzozomem), mikroautofagie (přímé vchlípení membrány) a CMA (chaperonem zprostředkovaná)."},
+    {"q": "Co iniciuje tvorbu autofagozomu?", "a": "Komplex PI3K třídy III s Beclin-1 (Atg6) z prekurzoru PAS/fagoforu."},
+    {"q": "Které dva konjugační systémy prodlužují autofagozom?", "a": "Atg12–Atg5–Atg16L1 a Atg8/LC3 konjugovaný na fosfatidylethanolamin (LC3-PE), za účasti proteázy Atg4."},
+    {"q": "Jaký je vztah autofagie a apoptózy?", "a": "Navzájem se inhibují (autofagie obvykle chrání, kaspázy štěpí Atg proteiny), ale nadměrná autofagie může vést ke smrti (ADCD)."},
+    {"q": "Jak probíhá pyroptóza?", "a": "Senzory (NLRP3…) sestaví inflamasom → kaspáza-1 štěpí pro-IL-1β/IL-18 a gasdermin D; GSDMD-NT tvoří póry → osmotická lýza a silný zánět."},
+    {"q": "Jak probíhá nekroptóza?", "a": "Při inhibici kaspázy-8: ligandy (TNF…) → RIPK1+RIPK3 (nekrozom) → fosforylace MLKL → oligomerizace a permeabilizace membrány → uvolnění DAMPs (ATP, HMGB1)."},
+    {"q": "Co je parthanatos?", "a": "Kaspázově nezávislá smrt z těžkého poškození DNA: hyperaktivace PARP-1 vyčerpá NAD+/ATP, PAR polymery → uvolnění AIF z mitochondrie → fragmentace DNA."},
+    {"q": "Jak probíhá ferroptóza a co před ní chrání?", "a": "Na železe závislá peroxidace lipidů (Fenton, LOX). Chrání systém Xc- → GSH → GPX4 (redukuje lipoperoxidy). Inhibice GPX4 nebo deplece cystinu → ferroptóza."},
+    {"q": "Co je NETóza?", "a": "Neutrofily uvolní extracelulární pasti (NETs) z dekondenzovaného chromatinu + antimikrobiální enzymy; klíčový enzym PAD4 (citrulinace histonů). Suicidální (lytická) vs. vitální (nelytická)."},
+    {"q": "🗣 Porovnej pyroptózu, nekroptózu a ferroptózu.", "a": "• Pyroptóza: inflamasom → kaspáza-1 → GSDMD póry; silně zánětlivá (IL-1β).\n• Nekroptóza: RIPK1/3 → MLKL póry; záloha při blokádě apoptózy, uvolní DAMPs.\n• Ferroptóza: železo-dependentní peroxidace lipidů, selhání GPX4; bez pórových proteinů, zánik mitochondriálních krist.\n• Společné: lytická smrt s propustnou membránou, na rozdíl od 'čisté' apoptózy."}
+  ],
+  "quiz": [
+    {"q": "Permeabilizace lyzozomu uvolní do cytoplazmy:", "options": ["Katepsiny", "Cytochrom c", "Gasdermin", "MLKL"], "answer": 0, "explain": "LMP → únik katepsinů → LDCD."},
+    {"q": "Autofagozom iniciuje komplex PI3K III s:", "options": ["Beclin-1 (Atg6)", "Caspázou-1", "RIPK3", "GPX4"], "answer": 0, "explain": "Beclin-1/Atg6 s PI3K III zahajuje tvorbu autofagozomu."},
+    {"q": "Póry při pyroptóze tvoří:", "options": ["MLKL", "GSDMD-NT", "Bax", "Perforin"], "answer": 1, "explain": "Kaspáza-1 štěpí gasdermin D; GSDMD-NT dělá póry."},
+    {"q": "Nekroptóza je exekvována pseudokinázou:", "options": ["MLKL", "RIPK1", "PARP-1", "GPX4"], "answer": 0, "explain": "Nekrozom (RIPK1/3) fosforyluje MLKL, ta permeabilizuje membránu."},
+    {"q": "Parthanatos je poháněn hyperaktivací:", "options": ["Kaspázy-3", "PARP-1", "GPX4", "Kaspázy-1"], "answer": 1, "explain": "PARP-1 vyčerpá NAD+/ATP → AIF do jádra, bez kaspáz."},
+    {"q": "Před ferroptózou buňku chrání selenoenzym:", "options": ["GPX4", "PAD4", "MPO", "VDAC"], "answer": 0, "explain": "GPX4 redukuje lipidové peroxidy; jeho inhibice spustí ferroptózu."},
+    {"q": "Citrulinaci histonů při NETóze provádí:", "options": ["PAD4", "Kaspáza-1", "Atg4", "RIPK3"], "answer": 0, "explain": "PAD4 citruluje histony → dekondenzace chromatinu, NETs."},
+    {"q": "Nekroptóza se obvykle spouští, když je zablokována:", "options": ["Kaspáza-8", "PARP-1", "V-ATPáza", "GPX4"], "answer": 0, "explain": "Nekroptóza je záložní dráha při inhibici kaspázy-8."}
+  ],
+  "issues": []
+}

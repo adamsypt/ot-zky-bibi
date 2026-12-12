@@ -1,0 +1,31 @@
+{
+  "short": "Kontrola proliferace a růstu",
+  "cards": [
+    {"q": "Kde leží rozhodující kontrolní bod proliferace?", "a": "V pozdní G1 fázi: Start u kvasinek, restrikční bod (R-bod) u živočichů."},
+    {"q": "Co dělají komplexy SBF a MBF u pučících kvasinek?", "a": "Indukují expresi ~200 genů pro vstup do S fáze (včetně cyklinů Cln1,2 a Clb5,6)."},
+    {"q": "Jak se odblokuje SBF v G1 (role Whi5 a Cln3)?", "a": "V časné G1 SBF blokuje represor Whi5. Nahromadění Cln3–Cdk1 (reaguje na živiny) fosforyluje Whi5, uvolní ho → transkripce se spustí."},
+    {"q": "Proč je degradace Sic1 ultrasenzitivní přepínač?", "a": "SCF^Cdc4 má jen jedno nízkoafinitní místo pro fosfopeptid → nutná fosforylace více míst najednou. Vzniká ostrá odpověď (Hillův koef. 6) místo pozvolné."},
+    {"q": "Jak párovací feromon zastaví kvasinku v G1 (Far1)?", "a": "Feromon → G-protein → MAPK kaskáda (Ste5, Fus3). Fus3 fosforyluje Far1 (Thr306), který blokuje Cln–Cdk1 → zástava pro párování (shmoo)."},
+    {"q": "Co ukazuje experiment se sérovou deprivací o R-bodu?", "a": "Jen buňky mladší ~3,5 h od mitózy reagují na odebrání séra zástavou; po překročení R-bodu buňka dokončí cyklus nezávisle na mitogenech."},
+    {"q": "Jak funguje osa Rb–E2F?", "a": "V klidu pRB váže a potlačuje E2F1–3. Mitogeny → Cyklin D–CDK4/6 částečně fosforyluje pRB → uvolní E2F → exprese cyklinu E/A → Cyklin E–CDK2 plně fosforyluje pRB (kladná zpětná vazba)."},
+    {"q": "Co dělá Cyklin A–CDK2 s E2F v S fázi?", "a": "Fosforyluje E2F, čímž transkripci G1/S genů vypne."},
+    {"q": "Jak mitogeny stimulují vstup do cyklu?", "a": "RTK → Ras–MAPK a PI3K–Akt; Myc stimuluje cyklin D, E2F a potlačuje CKI; PI3K–Akt stabilizuje cyklin D."},
+    {"q": "Jak působí antimitogen TGFβ?", "a": "Indukuje inhibitory p21^CIP1 a p15^INK4b a potlačuje MYC → zástava proliferace."},
+    {"q": "Co dělá p53 při poškození DNA v G1?", "a": "Stabilizovaný p53 indukuje p21 → inhibice CDK → zástava v G1."},
+    {"q": "Co reguluje dráha TOR (mTOR)?", "a": "Buněčný růst: živiny (aminokyseliny) a růstové faktory (PI3K–Akt) aktivují TOR → stimuluje translaci a biogenezi ribozomů (fosforylace S6K a 4E-BP1)."},
+    {"q": "🗣 Vysvětli, jak mitogen vede k překročení restrikčního bodu.", "a": "• Mitogen aktivuje RTK → Ras–MAPK a PI3K–Akt, indukce Myc.\n• Vzroste cyklin D → Cyklin D–CDK4/6 částečně fosforyluje pRB.\n• Uvolní se E2F → exprese cyklinu E → Cyklin E–CDK2.\n• Kladná zpětná vazba (plná fosforylace pRB, degradace p27) učiní rozhodnutí nevratným → buňka už mitogen nepotřebuje."},
+    {"q": "🗣 Jak je koordinován buněčný růst s dělením?", "a": "• Růst (hmota) a dělení jsou oddělené, ale koordinované procesy.\n• Rychlost růstu určuje hlavně syntéza proteinů (dráha TOR).\n• Živiny a růstové faktory aktivují TOR → translace, ribozomy.\n• Velikost buňky zůstává úměrná ploidii; buňka se obvykle nerozdělí, dokud nedosáhne dostatečné hmoty."}
+  ],
+  "quiz": [
+    {"q": "Restrikční bod se nachází v:", "options": ["Časné S fázi", "Pozdní G1", "G2/M", "Metafázi"], "answer": 1, "explain": "R-bod je v pozdní G1 (obdoba Start u kvasinek)."},
+    {"q": "Represor, který v časné G1 blokuje SBF, je:", "options": ["Whi5", "Sic1", "Far1", "p21"], "answer": 0, "explain": "Whi5 blokuje SBF, dokud ho Cln3–Cdk1 nefosforyluje."},
+    {"q": "Ultrasenzitivní degradaci Sic1 zajišťuje:", "options": ["Jediná fosforylace", "Multimístná fosforylace + SCF^Cdc4", "APC/C", "Geminin"], "answer": 1, "explain": "Nutných více fosfomíst → ostrý přepínač (Hill 6)."},
+    {"q": "Mitogeny indukují nejprve který cyklin-CDK?", "options": ["Cyklin B–CDK1", "Cyklin D–CDK4/6", "Cyklin A–CDK1", "Clb5–Cdk1"], "answer": 1, "explain": "Cyklin D–CDK4/6 začne fosforylovat pRB."},
+    {"q": "pRB v klidovém stavu potlačuje transkripční faktor:", "options": ["E2F", "Myc", "p53", "NF-κB"], "answer": 0, "explain": "pRB váže E2F1–3 a drží G1/S geny vypnuté."},
+    {"q": "Antimitogen TGFβ indukuje inhibitory:", "options": ["Geminin", "p21 a p15", "Cyklin E", "Cdc25"], "answer": 1, "explain": "TGFβ zvyšuje p21^CIP1 a p15^INK4b."},
+    {"q": "Dráha TOR reguluje především:", "options": ["Segregaci chromozomů", "Buněčný růst (translaci)", "Apoptózu", "Kohezi"], "answer": 1, "explain": "mTOR stimuluje syntézu proteinů a ribozomy."},
+    {"q": "Párovací feromon zastaví kvasinku přes inhibitor:", "options": ["Sic1", "Far1", "Whi5", "Rum1"], "answer": 1, "explain": "Fus3 fosforyluje Far1, který blokuje Cln–Cdk1."},
+    {"q": "p53 při poškození DNA zastaví cyklus indukcí:", "options": ["Cyklinu D", "p21", "E2F", "Mycu"], "answer": 1, "explain": "p53 → p21 → inhibice CDK → zástava v G1."}
+  ],
+  "issues": []
+}

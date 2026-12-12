@@ -1,0 +1,28 @@
+{
+  "short": "Cytokineze",
+  "cards": [
+    {"q": "Na čem závisí cytokineze u živočichů a hub?", "a": "Na souhře kontrakce aktomyozinového prstence, přidávání nové plazmatické membrány a finální abscisi."},
+    {"q": "Z čeho se skládá kontraktilní prstenec?", "a": "Svazky aktinových filament (formíny, profilin) a bipolární filamenta nesvalového myozinu II."},
+    {"q": "Jak se aktivuje myozin II v prstenci?", "a": "Fosforylací regulačního lehkého řetězce (RMLC) → sestavení bipolárních filament a ATP-dependentní motorika."},
+    {"q": "Jakou roli má GTPáza RhoA v cytokinezi?", "a": "Aktivní RhoA·GTP v místě brázdy spouští (1) polymerizaci aktinu přes formin a (2) aktivuje ROCK/citron kinázu, které fosforylují RMLC → kontrakce."},
+    {"q": "Který GEF a GAP regulují RhoA při dělení?", "a": "GEF: Ect2 (savci) / Pebble (Drosophila). GAP: MgcRacGAP/CYK-4."},
+    {"q": "Co je centralspindlin a kde působí?", "a": "Komplex kinezinu MKLP1/ZEN-4 + MgcRacGAP/CYK-4; po poklesu Cdk1 se přesune do midzóny, stabilizuje překryv MT a rekrutuje Ect2 pro aktivaci RhoA na ekvátoru."},
+    {"q": "Jak je určena rovina dělení?", "a": "Signály z midzóny vřeténka (centralspindlin, PRC-1, KIF4) a CPC určí polohu ekvatoriálního kortexu, kde se lokálně aktivuje RhoA."},
+    {"q": "Co provádí finální abscisi mezibuněčného můstku?", "a": "Filamenta komplexu ESCRT-III (CHMP4C/Shrb, regulované Aurorou B) přestřihnou membránu u midbody (Flemmingova tělíska)."},
+    {"q": "Kdy začíná příprava cytokineze u S. cerevisiae?", "a": "Už v pozdní G1 – tvorbou septinového prstence v krčku pupenu."},
+    {"q": "Jak určuje polohu dělení S. pombe?", "a": "Podle polohy jádra v časné mitóze (uzly s forminem Cdc12 a myozinem II); centrifugace v interfázi posune prstenec, ve střední mitóze už ne."},
+    {"q": "Jak se dělí buňky vyšších rostlin?", "a": "Nemají kontraktilní prstenec; rovina je dána přeskupením kortikálních MT před mitózou a staví se nová buněčná stěna fragmoplastem."},
+    {"q": "🗣 Vysvětli, jak buňka umístí dělicí brázdu přesně mezi oddělená jádra.", "a": "• Po anafázi klesne Cdk1 → defosforylovaný centralspindlin jde do midzóny vřeténka.\n• Tam s PRC-1/KIF4 stabilizuje antiparalelní překryv MT a rekrutuje Ect2 (RhoGEF).\n• Ect2 lokálně aktivuje RhoA na ekvatoriálním kortexu mezi jádry.\n• RhoA spustí sestavení a kontrakci aktomyozinového prstence přesně v ekvátoru → správné rozdělení."}
+  ],
+  "quiz": [
+    {"q": "Motorem kontraktilního prstence je:", "options": ["Dynein", "Nesvalový myozin II", "Kinezin-5", "Separáza"], "answer": 1, "explain": "Bipolární filamenta myozinu II táhnou aktin."},
+    {"q": "Centrální GTPáza řídící dělicí brázdu je:", "options": ["Ran", "RhoA", "Tem1", "Ras"], "answer": 1, "explain": "Aktivní RhoA·GTP spouští aktin i kontrakci."},
+    {"q": "RhoGEF aktivující RhoA při cytokinezi savců je:", "options": ["Ect2", "Cdc25", "Lte1", "Bub2"], "answer": 0, "explain": "Ect2 (Pebble u Drosophily) je GEF pro RhoA."},
+    {"q": "Finální abscisi můstku provádí komplex:", "options": ["ESCRT-III", "APC/C", "SCF", "CPC"], "answer": 0, "explain": "ESCRT-III (CHMP4C) přestřihne membránu u midbody."},
+    {"q": "Rovinu dělení určuje poloha jádra v časné mitóze u:", "options": ["S. cerevisiae", "S. pombe", "člověka", "rostlin"], "answer": 1, "explain": "U S. pombe poloha jádra definuje uzly s Cdc12/myozinem."},
+    {"q": "Vyšší rostliny se dělí:", "options": ["Kontraktilním prstencem", "Stavbou nové stěny fragmoplastem", "Septinovým prstencem", "Abscisí ESCRT"], "answer": 1, "explain": "Nemají prstenec; staví buněčnou stěnu fragmoplastem."},
+    {"q": "Signál pro polohu brázdy pochází z:", "options": ["Jaderného obalu", "Midzóny vřeténka (centralspindlin)", "Centromery", "Golgi"], "answer": 1, "explain": "Centralspindlin v midzóně lokalizuje aktivaci RhoA."},
+    {"q": "Myozin II se aktivuje fosforylací:", "options": ["Těžkého řetězce", "Regulačního lehkého řetězce (RMLC)", "Aktinu", "RhoA"], "answer": 1, "explain": "Fosforylace RMLC (ROCK/citron K) zapne motoriku."}
+  ],
+  "issues": []
+}

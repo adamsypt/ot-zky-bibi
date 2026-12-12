@@ -1,0 +1,31 @@
+{
+  "short": "Duplikace DNA a chromatinu (S fáze)",
+  "cards": [
+    {"q": "V jakém směru a jak probíhá syntéza DNA?", "a": "Semikonzervativně vždy 5'→3'. Vedoucí řetězec plynule, opožďující se diskontinuálně po Okazakiho fragmentech (nové primery)."},
+    {"q": "Který protein stabilizuje jednořetězcovou DNA (ssDNA) při replikaci?", "a": "RPA."},
+    {"q": "Co zakládá RNA primer a které polymerázy syntetizují DNA?", "a": "Primáza zakládá primer; DNA polymerázy α, δ, ε."},
+    {"q": "Proč mají časná embrya žab a octomilek extrémně krátkou S fázi?", "a": "Aktivují mnohem více replikačních počátků (otevřený euchromatin, vysoká koncentrace iniciačních proteinů)."},
+    {"q": "Co se sestavuje při licencování počátků v G1 (pre-RC)?", "a": "Komplex ORC (Orc1–6) s Cdc6 a Cdt1 za spotřeby ATP naloží na DNA neaktivní dvojitý hexamer helikázy Mcm2–7."},
+    {"q": "Jak CDK brání rereplikaci (nové licenci) v S/G2/M?", "a": "Inhibuje ORC, spouští degradaci Cdc6 a export Cdt1 a Mcm2–7 z jádra. U Metazoa navíc geminin blokuje Cdt1."},
+    {"q": "Co dělá inhibitor geminin?", "a": "Váže a blokuje Cdt1 v S, G2 a M fázi → brání opakovanému licencování a rereplikaci."},
+    {"q": "Které dvě kinázy aktivují pre-RC na počátku replikace (pre-IC)?", "a": "S-CDK a DDK (Cdc7–Dbf4)."},
+    {"q": "K čemu slouží dormantní (nadbytečné) počátky replikace?", "a": "Při zastavení replikačních vidlic umožní dokončit replikaci úseku a chrání buňku před zlomy DNA."},
+    {"q": "Proč se barvení na Mcm (např. Mcm5) používá v diagnostice?", "a": "Mcm2–7 jsou při výstupu z cyklu down-regulovány → marker proliferace (např. cervikální léze LSIL/HSIL)."},
+    {"q": "Čím jsou typické histonové mRNA a co je stabilizuje?", "a": "Nemají introny ani poly(A) konec; 3' štěpení zajišťuje SLBP + U7 snRNP. SLBP mRNA dramaticky stabilizuje (poločas 10 min → 1 h v S fázi)."},
+    {"q": "Jak se při replikaci dělí původní histony H3–H4?", "a": "Tetramery H3–H4 se neuvolňují úplně a rozdělí se náhodně na oba dceřiné řetězce; dimery H2A–H2B se uvolní do okolí."},
+    {"q": "Které chaperony ukládají nové histony za vidlicí?", "a": "CAF-1 (s Asf1) ukládá nové tetramery H3–H4; NAP-1 ukládá dimery H2A–H2B."},
+    {"q": "Jak se u kvasinek udržuje umlčený heterochromatin telomer?", "a": "Komplex Sir (Rap1, Sir1, Sir3, Sir4, deacetyláza Sir2) polymeruje po deacetylovaném chromatinu a brání fúzi konců. U živočichů to dělá HP1."},
+    {"q": "🗣 Vysvětli, jak buňka zajistí, že se DNA replikuje právě jednou za cyklus.", "a": "• Oddělení licencování (G1, nízká CDK) a iniciace (S, vysoká CDK).\n• Pre-RC (ORC+Cdc6+Cdt1+Mcm2–7) se smí sestavit jen při nízké CDK.\n• Vysoká CDK v S/G2/M blokuje nové pre-RC (inhibice ORC, degradace Cdc6, export Cdt1/Mcm).\n• U Metazoa navíc geminin blokuje Cdt1 → žádné relicencování, žádná rereplikace."}
+  ],
+  "quiz": [
+    {"q": "Jednořetězcovou DNA při replikaci stabilizuje:", "options": ["RPA", "ORC", "SLBP", "CAF-1"], "answer": 0, "explain": "RPA chrání a stabilizuje ssDNA."},
+    {"q": "Opožďující se řetězec se syntetizuje:", "options": ["Plynule", "Po Okazakiho fragmentech", "Ve směru 3'→5'", "Bez primeru"], "answer": 1, "explain": "Diskontinuálně po Okazakiho fragmentech, každý s novým primerem."},
+    {"q": "Licencování počátků (pre-RC) nakládá na DNA:", "options": ["RNA polymerázu", "Helikázu Mcm2–7", "Separázu", "Kondenzin"], "answer": 1, "explain": "ORC+Cdc6+Cdt1 naloží neaktivní hexamer Mcm2–7."},
+    {"q": "Rereplikaci u mnohobuněčných brání blokováním Cdt1 protein:", "options": ["Geminin", "Securin", "Shugoshin", "Cyklin E"], "answer": 0, "explain": "Geminin váže a blokuje Cdt1 v S/G2/M."},
+    {"q": "Iniciaci replikace v S fázi spouští S-CDK spolu s kinázou:", "options": ["Wee1", "Cdc7–Dbf4 (DDK)", "Aurora B", "Plk1"], "answer": 1, "explain": "DDK (Cdc7–Dbf4) a S-CDK aktivují pre-RC."},
+    {"q": "Histonové mRNA se od běžných liší tím, že:", "options": ["Mají dlouhý poly(A)", "Nemají poly(A) ani introny", "Jsou dvouřetězcové", "Nekódují protein"], "answer": 1, "explain": "Postrádají poly(A) i introny; 3' konec řeší SLBP+U7 snRNP."},
+    {"q": "Nové tetramery H3–H4 ukládá za vidlicí chaperon:", "options": ["NAP-1", "CAF-1 (s Asf1)", "RPA", "Sir2"], "answer": 1, "explain": "CAF-1 s Asf1; NAP-1 ukládá H2A–H2B."},
+    {"q": "Umlčený heterochromatin telomer u kvasinek udržuje komplex:", "options": ["Sir", "ORC", "KMN", "APC/C"], "answer": 0, "explain": "Komplex Sir (Sir2 deacetyláza aj.) drží deacetylovaný chromatin."}
+  ],
+  "issues": []
+}

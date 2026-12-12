@@ -1,0 +1,30 @@
+{
+  "short": "Časná mitóza, koheze a kondenzace",
+  "cards": [
+    {"q": "Co spouští vstup do mitózy?", "a": "Bistabilní aktivace Cyklin B1–Cdk1, po níž následuje NEBD, odstranění propletení DNA, kondenzace a částečné uvolnění koheze z ramen."},
+    {"q": "Kde se nachází cyklin A a cyklin B1 před mitózou?", "a": "Cyklin A je jaderný už od S fáze (degradace v prometafázi); cyklin B1 se hromadí v cytoplazmě v G2 a na počátku mitózy vstupuje do jádra."},
+    {"q": "Jaký fenotyp dává u S. pombe mutace wee1ts nebo cdk1-F15?", "a": "Předčasný vstup do mitózy → malé buňky (nelze fosforylovat inhibičně na Tyr15)."},
+    {"q": "Jaký fenotyp dává mutace cdc25ts u S. pombe?", "a": "Buňky nevstoupí do mitózy, ale rostou dál → extrémně dlouhé buňky."},
+    {"q": "Jak probíhá rozpad jaderného obalu (NEBD)?", "a": "Cdk1 fosforyluje nukleoporiny, laminy a INM proteiny; dynein na MT trhá obal → depolymerizace laminy, membrány se vtáhnou do mitotického ER."},
+    {"q": "Co odstraňuje topologické propletení (katenaci) sesterských DNA?", "a": "Topoizomeráza II (od S fáze do časné mitózy)."},
+    {"q": "Z čeho se skládá kohezinový prstenec?", "a": "Smc1, Smc3 (coiled-coil s ATPázovými hlavami), kleizin Scc1 (Rad21) uzavírající kruh a Scc3 (SA1/SA2)."},
+    {"q": "Kdy se nakládá kohezin a kdy vzniká funkční koheze?", "a": "Kohezin se nakládá už v G1; funkční koheze se ustaví až při průchodu replikační vidlice v S fázi."},
+    {"q": "Jaký je rozdíl mezi kondenzinem I a II?", "a": "Kondenzin II je trvale jaderný, kondenzuje už v profázi; kondenzin I je cytoplazmatický, k DNA se dostane až po NEBD v prometafázi."},
+    {"q": "Jak Aurora B podporuje kondenzaci chromozomů?", "a": "Fosforyluje histon H3 na Ser10 a Ser28."},
+    {"q": "Jak probíhá profázová dráha rezoluce (uvolnění kohezinu z ramen)?", "a": "Plk1 (fosforyluje Scc3) a Aurora B uvolní většinu kohezinu z ramen v profázi/prometafázi; inaktivace obou uvolnění zcela zablokuje."},
+    {"q": "Co chrání centromerický kohezin před předčasným odstraněním?", "a": "Shugoshin (Sgo1) blokuje fosforylaci Plk1 → centromerický kohezin je rozštěpen až separázou na počátku anafáze."},
+    {"q": "🗣 Vysvětli, proč je vstup do mitózy přepínačový a kde leží bod rozhodnutí.", "a": "• Nakumulovaný Cyklin B1–Cdk1 je držen neaktivní fosforylací Thr14/Tyr15 (Wee1, Myt1).\n• Cdc25 fosfáty odstraní a aktivuje Cdk1.\n• Cdk1 inhibuje Wee1 a aktivuje Cdc25 → kladná zpětná vazba, bistabilní přepnutí.\n• Genetika S. pombe (wee1 vs cdc25) ukazuje tuto rovnováhu na velikosti buňky při dělení."},
+    {"q": "🗣 Jak je zajištěno, že se sesterské chromatidy rozejdou až v anafázi?", "a": "• Koheze (kohezin) je ustavena v S fázi a drží chromatidy pohromadě.\n• Z ramen se uvolní už v profázi (Plk1, Aurora B).\n• Centromerický kohezin chrání Shugoshin.\n• Teprve separáza na počátku anafáze rozštěpí Scc1 → rozchod."}
+  ],
+  "quiz": [
+    {"q": "Vstup do mitózy spouští aktivace:", "options": ["Cyklin E–Cdk2", "Cyklin B1–Cdk1", "Cyklin D–Cdk4", "APC/C^Cdh1"], "answer": 1, "explain": "Bistabilní aktivace Cyklin B1–Cdk1."},
+    {"q": "Mutace wee1ts u S. pombe vede k:", "options": ["Dlouhým buňkám", "Předčasné mitóze a malým buňkám", "Zástavě v G1", "Apoptóze"], "answer": 1, "explain": "Ztráta inhibitoru → předčasná mitóza, malé buňky."},
+    {"q": "Katenaci (propletení) sesterských DNA odstraňuje:", "options": ["Topoizomeráza II", "Separáza", "Helikáza", "Kondenzin"], "answer": 0, "explain": "Topoizomeráza II rozplétá sesterské molekuly DNA."},
+    {"q": "Kruh kohezinu uzavírá kleizinová podjednotka:", "options": ["Smc1", "Scc1 (Rad21)", "Scc3", "Sgo1"], "answer": 1, "explain": "Kleizin Scc1/Rad21 uzavírá prstenec mezi hlavami Smc."},
+    {"q": "Funkční koheze sesterských chromatid se ustavuje v:", "options": ["G1", "S fázi (při replikaci)", "Metafázi", "Anafázi"], "answer": 1, "explain": "Kohezin se nakládá v G1, koheze vzniká při replikaci v S."},
+    {"q": "Centromerický kohezin před profázovou dráhou chrání:", "options": ["Shugoshin (Sgo1)", "Geminin", "Cdc25", "INCENP"], "answer": 0, "explain": "Sgo1 blokuje fosforylaci Plk1 na centromerách."},
+    {"q": "Aurora B podporuje kondenzaci fosforylací:", "options": ["RPA", "Histonu H3 (Ser10/28)", "Laminu", "Scc1"], "answer": 1, "explain": "Fosfo-H3 Ser10/Ser28 podporuje kondenzaci."},
+    {"q": "Kondenzaci už v profázi (před NEBD) zahajuje:", "options": ["Kondenzin I", "Kondenzin II", "Kohezin", "Separáza"], "answer": 1, "explain": "Kondenzin II je jaderný; kondenzin I působí až po NEBD."}
+  ],
+  "issues": []
+}

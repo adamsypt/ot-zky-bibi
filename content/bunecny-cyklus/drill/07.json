@@ -1,0 +1,29 @@
+{
+  "short": "SAC, anafáze a telofáze",
+  "cards": [
+    {"q": "Co umlkne a co se spustí po dosažení bi-orientace všech chromozomů?", "a": "Umlkne SAC (kontrolní bod vřeténka) a aktivuje se APC/C^Cdc20 → proteolýza a defosforylace vedoucí k separaci chromatid."},
+    {"q": "V jakém pořadí APC/C^Cdc20 degraduje své substráty?", "a": "Nejdřív Emi1, po NEBD cyklin A; sekurin a cyklin B1 až po splnění SAC v metafázi."},
+    {"q": "Jaké dva parametry monitoruje SAC?", "a": "Fyzický úpon MT ke kinetochoru (Mad2 na nepřipojených) a napětí na kinetochoru (Aurora B)."},
+    {"q": "Co dokazuje pokus s benomylem u mutanta mad2?", "a": "Divoký typ se v mitóze zpozdí a přežije; mad2 mutant pokračuje v dělení bez vřeténka a hyne → SAC je nutný pro přežití při poškození vřeténka."},
+    {"q": "Jakou roli má Mad2 v SAC?", "a": "Váže Mad1 na nepřipojeném kinetochoru i Cdc20; konformační přepnutí blokuje APC/C."},
+    {"q": "Jak je udržována separáza neaktivní před anafází?", "a": "Vazbou inhibitoru sekurinu (u obratlovců navíc inhibiční fosforylací Cdk1–cyklin B1)."},
+    {"q": "Co aktivuje separázu a co separáza udělá?", "a": "APC/C^Cdc20 degraduje sekurin a cyklin B1 → aktivní, defosforylovaná separáza štěpí Scc1 kohezinu na centromerách → rozchod chromatid."},
+    {"q": "Co dokazuje, že sekurin není jediný nutný substrát APC/C?", "a": "Dvojitý mutant securinΔ cdc20Δ (i umělé rozštěpení Scc1-TEV u cdc20Δ) se stále zastaví v anafázi."},
+    {"q": "K čemu slouží fosfatáza Cdc14 u pučících kvasinek?", "a": "Defosforyluje Cdh1 (aktivuje APC/C^Cdh1) a stabilizuje Sic1 → definitivně vypne mitotické CDK a umožní licencování pre-RC."},
+    {"q": "Co spouští plnou aktivaci Cdc14 (dráha MEN)?", "a": "Správná poloha vřeténka v krčku pupenu: GTPáza Tem1 (GAP Bub2–Bfa1, GEF Lte1) → kináza Cdc15 → Dbf2–Mob1."},
+    {"q": "Jaký je rozdíl mezi anafází A a anafází B?", "a": "A: chromatidy k pólům zkracováním kinetochorových MT (+ flux). B: póly se vzdalují prodlužováním interpolárních MT (kinezin-5) a tahem astrálních MT."},
+    {"q": "Jak se v telofázi znovu složí jaderný obal?", "a": "Defosforylace CDK substrátů; ER tubuly se přichytí na chromatin, přestaví na pláty; NUP107–160, ELYS a Ran-GTP tvoří prepóry, obal se uzavře, import laminů obnoví laminu."},
+    {"q": "🗣 Vysvětli princip kontrolního bodu sestavení vřeténka (SAC).", "a": "• Nepřipojený kinetochor rekrutuje Mad1–Mad2 a generuje difuzibilní inhibitor (MCC).\n• MCC blokuje APC/C^Cdc20 → sekurin a cyklin B1 nejsou degradovány → anafáze nezačne.\n• Jediný nepřipojený kinetochor stačí zablokovat celou buňku.\n• Po bi-orientaci a napětí signál zmizí → APC/C se aktivuje → separáza → anafáze."}
+  ],
+  "quiz": [
+    {"q": "SAC blokuje aktivitu komplexu:", "options": ["SCF", "APC/C^Cdc20", "ORC", "CPC"], "answer": 1, "explain": "Nepřipojený kinetochor inhibuje APC/C^Cdc20."},
+    {"q": "Na nepřipojené kinetochory se v SAC váže:", "options": ["Mad2", "Separáza", "Cdc14", "Geminin"], "answer": 0, "explain": "Mad1–Mad2; Mad2 pak blokuje Cdc20."},
+    {"q": "Separázu před anafází drží neaktivní:", "options": ["Shugoshin", "Sekurin", "Emi1", "Sic1"], "answer": 1, "explain": "Inhibitor sekurin (u obratlovců i fosforylace Cdk1)."},
+    {"q": "Separáza při anafázi štěpí:", "options": ["Cyklin B", "Scc1 (kohezin)", "Ndc80", "Laminy"], "answer": 1, "explain": "Rozštěpení Scc1 otevře kohezinový prstenec → rozchod chromatid."},
+    {"q": "Mutant mad2 ošetřený benomylem:", "options": ["Přežije v zástavě", "Dělí se bez vřeténka a hyne", "Zastaví se v G1", "Nereplikuje DNA"], "answer": 1, "explain": "Bez funkčního SAC pokračuje v dělení i bez vřeténka → smrt."},
+    {"q": "V anafázi A se chromatidy pohybují k pólům díky:", "options": ["Prodlužování interpolárních MT", "Zkracování kinetochorových MT", "Kontrakci aktinu", "Rozpadu laminy"], "answer": 1, "explain": "Depolymerizace kinetochorových MT + flux."},
+    {"q": "Fosfatáza Cdc14 (kvasinky) nakonec vede k:", "options": ["Aktivaci mitotických CDK", "Vypnutí mitotických CDK (přes Cdh1 a Sic1)", "Zahájení replikace", "Rozpadu kohezinu"], "answer": 1, "explain": "Aktivuje APC/C^Cdh1 a stabilizuje Sic1 → CDK off."},
+    {"q": "Dráha MEN se spouští podle:", "options": ["Hladiny ATP", "Polohy vřeténka v krčku pupenu", "pH", "Počtu kohezinů"], "answer": 1, "explain": "Tem1 se aktivuje při správné poloze vřeténka v pupenu."}
+  ],
+  "issues": []
+}

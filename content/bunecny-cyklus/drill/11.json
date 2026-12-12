@@ -1,0 +1,30 @@
+{
+  "short": "Buněčná smrt: apoptóza a MC",
+  "cards": [
+    {"q": "Jak se dělí buněčná smrt na nejvyšší úrovni?", "a": "Na neregulovanou (náhodná nekróza z extrémního poškození) a geneticky řízenou regulovanou buněčnou smrt (RCD)."},
+    {"q": "Jaká je lineární apoptotická dráha u C. elegans?", "a": "Proapoptotický EGL-1 inhibuje antiapoptotický CED-9 (Bcl-2) → uvolní adaptér CED-4 (Apaf-1) → aktivuje kaspázu CED-3."},
+    {"q": "Jak funguje vnější (receptorová) dráha apoptózy?", "a": "Ligand smrti (FasL, TNF, TRAIL) → trimerizace receptoru → domény smrti váží FADD/TRADD → prokaspáza-8 v komplexu DISC → aktivní kaspáza-8."},
+    {"q": "Co dělá kaspáza-8 po aktivaci?", "a": "Buď přímo štěpí efektorové kaspázy-3/-7, nebo štěpí Bid na tBid a zesílí signál přes mitochondriální dráhu."},
+    {"q": "Jak granzym B a perforin zabíjejí cílovou buňku?", "a": "Perforin tvoří póry; granzym B vstoupí (přes Man-6-P/IGFII receptor) a přímo štěpí kaspázy i Bid."},
+    {"q": "Na jaké skupiny se dělí rodina Bcl-2?", "a": "Antiapoptotické (Bcl-2, Bcl-XL, Bcl-W), proapoptotické efektory (Bax, Bak) a senzory BH3-only (Bim, Bad, Bid, Puma, Noxa)."},
+    {"q": "Co se stane při MOMP (aktivace Bax/Bak)?", "a": "Otevřou se póry ve vnější mito. membráně, klesne ΔΨm, uvolní se cytochrom c, Smac/DIABLO, HtrA2/Omi, AIF a EndoG."},
+    {"q": "Co je apoptosom a co aktivuje?", "a": "Heptamer cytochromu c + Apaf-1 + ATP/dATP; aktivuje iniciační kaspázu-9."},
+    {"q": "Jak IAP proteiny (XIAP) a Smac/DIABLO regulují kaspázy?", "a": "XIAP blokuje kaspázy-3/-7 (BIR2) a kaspázu-9 (BIR3); mitochondriální Smac/DIABLO tento blok ruší."},
+    {"q": "Jak vzniká charakteristický DNA žebříček při apoptóze?", "a": "Kaspáza-3 štěpí ICAD → uvolní nukleázu CAD (DFF40), která štěpí linkerovou DNA na násobky ~180 bp."},
+    {"q": "Jmenuj metody detekce apoptózy.", "a": "Sub-G1 populace (cytometrie), TUNEL (značení 3'-OH zlomů), Annexin V + PI (externalizace fosfatidylserinu), testy aktivity kaspáz (Z-DEVD pro -3/-7)."},
+    {"q": "Co je mitotická katastrofa (MC)?", "a": "Smrt při selhání mitózy; obří mnohojaderné buňky / mikrojádra. Může být samostatná smrt, forma apoptózy/nekrózy, i únik nádoru (polyploidizace)."},
+    {"q": "Co je PIDDozom a kdy vzniká?", "a": "Při selhání cytokineze (tetraploidie, 2 zralé centrioly s PIDD1): PIDD1+RAIDD+kaspáza-2 → štěpí MDM2 → stabilizuje p53 → zástava přes p21."},
+    {"q": "🗣 Porovnej vnější a vnitřní dráhu apoptózy.", "a": "• Vnější: ligand smrti → receptor → DISC → kaspáza-8; sbíhá se u efektorových kaspáz.\n• Vnitřní: stres/hypoxie → Bax/Bak → MOMP → cytochrom c → apoptosom → kaspáza-9.\n• Propojení: kaspáza-8 štěpí Bid na tBid → zesílí vnitřní dráhu.\n• Obě končí aktivací efektorových kaspáz-3/-7."}
+  ],
+  "quiz": [
+    {"q": "Receptorovou (vnější) dráhu spouští:", "options": ["Ligand smrti (FasL/TNF)", "Cytochrom c", "Bax", "ROS"], "answer": 0, "explain": "Vazba ligandu smrti na receptor → DISC → kaspáza-8."},
+    {"q": "Apoptosom aktivuje kaspázu:", "options": ["-8", "-9", "-1", "-3 přímo"], "answer": 1, "explain": "Cytochrom c + Apaf-1 → apoptosom → kaspáza-9."},
+    {"q": "MOMP (póry v mitochondrii) otevírají proapoptotické efektory:", "options": ["Bcl-2 a Bcl-XL", "Bax a Bak", "XIAP", "Survivin"], "answer": 1, "explain": "Bax/Bak tvoří póry → únik cytochromu c."},
+    {"q": "Blok kaspáz proteinem XIAP ruší:", "options": ["Smac/DIABLO", "FLIP", "14-3-3", "ICAD"], "answer": 0, "explain": "Mitochondriální Smac/DIABLO uvolní kaspázy z inhibice IAP."},
+    {"q": "DNA žebříček (~180 bp) tvoří nukleáza:", "options": ["CAD (po štěpení ICAD)", "PARP-1", "Topo II sama", "Primáza"], "answer": 0, "explain": "Kaspáza-3 uvolní CAD štěpením ICAD."},
+    {"q": "Časně apoptotické buňky externalizují na povrch:", "options": ["Fosfatidylserin (Annexin V+)", "DNA", "Cytochrom c", "Kaspázu-3"], "answer": 0, "explain": "PS na vnějším listu = signál 'sněz mě', Annexin V+/PI-."},
+    {"q": "Kaspáza-8 zesiluje mitochondriální dráhu štěpením:", "options": ["Bid na tBid", "Apaf-1", "XIAP", "ICAD"], "answer": 0, "explain": "tBid aktivuje Bax/Bak → MOMP."},
+    {"q": "PIDDozom po selhání cytokineze vede ke:", "options": ["Degradaci p53", "Stabilizaci p53 a zástavě (p21)", "Rereplikaci", "Aktivaci TOR"], "answer": 1, "explain": "Kaspáza-2 štěpí MDM2 → p53 → p21 → zástava."}
+  ],
+  "issues": []
+}

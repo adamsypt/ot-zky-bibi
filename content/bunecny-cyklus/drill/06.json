@@ -1,0 +1,28 @@
+{
+  "short": "Mitotické vřeténko a kongrese",
+  "cards": [
+    {"q": "Jak je uspořádané mitotické vřeténko?", "a": "Bipolární aparát z MT: minus konce v pólech, plus konce ven. Tři třídy: kinetochorové, interpolární (antiparalelní překryv v midzóně) a astrální (ke kortexu)."},
+    {"q": "Co umožňuje nukleaci mikrotubulů v centrozomu?", "a": "Pericentriolární matrix (PCM) s prstenci γ-TuRC; v profázi centrozom maturuje."},
+    {"q": "Které motory rozcházejí centrozomy do dvou pólů?", "a": "Kinezin-5 (Eg5) a kinezin-4/10 proti kinezinu-14; kortikální dyneiny na astrálních MT táhnou póly."},
+    {"q": "Kterou variantu histonu obsahuje centromerický nukleozom kinetochoru?", "a": "CenH3 = CENP-A."},
+    {"q": "Kolik mikrotubulů váže kvasinkový vs. živočišný kinetochor?", "a": "Kvasinkový 1 MT (na jednom nukleozomu); živočišný 20–40 MT (na mnoha nukleozomech)."},
+    {"q": "Co tvoří vnější kinetochor (síť KMN)?", "a": "KNL-1, komplex Mis12 a komplex HEC1/Ndc80 (Ndc80, Nuf2, Spc24, Spc25). U kvasinek navíc prstenec Dam1."},
+    {"q": "K čemu slouží gradient Ran-GTP kolem chromozomů?", "a": "Stabilizuje mikrotubuly nukleované rozpustným γ-TuRC → sebeorganizace vřeténka kolem DNA."},
+    {"q": "Z čeho se skládá CPC (Chromosomal Passenger Complex)?", "a": "Kináza Aurora B, lešení INCENP, Borealin (Dasra) a Survivin (člen IAP)."},
+    {"q": "Jak CPC opravuje chybné úpony chromozomů?", "a": "Bez napětí Aurora B z vnitřní centromery dosáhne na vnější kinetochor a fosforyluje HEC1/Ndc80 → oslabí vazbu na MT a uvolní chybný (syntelický/merotelický) spoj."},
+    {"q": "Proč se po dosažení bi-orientace úpon stabilizuje?", "a": "Napětí oddálí kinetochor z dosahu Aurory B → Ndc80 zůstane nefosforylovaný a úpon drží."},
+    {"q": "Jak probíhá kongrese chromozomů do metafázní destičky?", "a": "Kinetochor přepíná mezi depolymerizací (zvyšuje napětí) a polymerizací; polární ejekční síly a flux vedou chromozom do rovnováhy v ekvátoru."},
+    {"q": "🗣 Vysvětli, jak Aurora B/CPC funguje jako korektor chyb připojení.", "a": "• Správné (amfitelické) připojení vytvoří napětí → kinetochor se natáhne pryč od vnitřní centromery.\n• Chybné připojení (syntelické/merotelické) nevytvoří napětí → Aurora B dosáhne na Ndc80 a fosforyluje ho.\n• Fosforylace oslabí afinitu kinetochoru k MT → spoj se uvolní a zkouší se znovu.\n• Opakuje se, dokud nevznikne bi-orientace s napětím → úpon se stabilizuje."}
+  ],
+  "quiz": [
+    {"q": "Minus konce mikrotubulů vřeténka jsou zakotveny:", "options": ["Na kinetochorech", "V pólech vřeténka", "V kortexu", "V midzóně"], "answer": 1, "explain": "Minus konce v pólech, plus konce směřují ven."},
+    {"q": "Centromerickou variantu histonu H3 na kinetochoru značíme:", "options": ["CENP-A (CenH3)", "H2A.Z", "HP1", "Sir2"], "answer": 0, "explain": "CENP-A/CenH3 definuje centromeru a kinetochor."},
+    {"q": "Komplex Ndc80/HEC1 je součástí:", "options": ["Kohezinu", "Sítě KMN (vnější kinetochor)", "APC/C", "ORC"], "answer": 1, "explain": "KMN = KNL-1, Mis12, Ndc80 – vazba na MT."},
+    {"q": "Kinázová složka CPC je:", "options": ["Plk1", "Aurora B", "Wee1", "Cdc7"], "answer": 1, "explain": "CPC = Aurora B + INCENP + Borealin + Survivin."},
+    {"q": "Chybné úpony bez napětí CPC opravuje fosforylací:", "options": ["Scc1", "Ndc80/HEC1", "Laminu", "RPA"], "answer": 1, "explain": "Fosforylace Ndc80 oslabí vazbu na MT a uvolní chybu."},
+    {"q": "Sebeorganizaci MT kolem chromozomů podporuje gradient:", "options": ["Ca2+", "Ran-GTP", "cAMP", "ATP"], "answer": 1, "explain": "Ran-GTP kolem DNA stabilizuje nově nukleované MT."},
+    {"q": "Živočišný kinetochor váže přibližně:", "options": ["1 MT", "20–40 MT", "100 MT", "žádný MT"], "answer": 1, "explain": "20–40 MT; kvasinkový jen 1."},
+    {"q": "Antiparalelní MT ve vřeténku zasíťuje a odtlačuje:", "options": ["Dynein", "Kinezin-5 (Eg5)", "Separáza", "Topoizomeráza II"], "answer": 1, "explain": "Tetramerní kinezin-5 (Eg5) posouvá antiparalelní MT."}
+  ],
+  "issues": []
+}
