@@ -1,0 +1,26 @@
+{
+  "short": "CRISPR: použití v praxi a vize",
+  "cards": [
+    {"q": "Jaké monogenní choroby jsou cílem CRISPR terapie?", "a": "Duchennova svalová dystrofie (dystrofin), Huntingtonova choroba (CAG triplety v HTT), srpkovitá anémie (Glu→Val na 6. pozici β-hemoglobinu), tyrosinemie, Angelmanův syndrom."},
+    {"q": "Jaký je rozdíl ex vivo a in vivo terapie CRISPR?", "a": "Ex vivo: odběr buněk pacienta, oprava v laboratoři, autologní transplantace zpět. In vivo: přímé doručení komponent do tkání (LNP nebo AAV)."},
+    {"q": "Jak lze CRISPR využít proti infekcím?", "a": "Zacílení virulentních faktorů, genů rezistence na antibiotika, eliminace latentních virových genomů (herpesviry, EBV)."},
+    {"q": "Co je příklad využití CRISPR v xenotransplantaci?", "a": "Rozsáhlá úprava prasečí DNA (např. 62 modifikací) pro orgány vhodné k transplantaci lidem bez odvržení a bez endogenních retrovirů."},
+    {"q": "Kam směřuje vývoj pro snížení rizika DSB?", "a": "K base editingu (nCas9 + deamináza), prime editingu (nCas9 + RT + pegRNA) a epigenetické editaci (dCas9 + CRISPRi/a) bez změny sekvence."},
+    {"q": "Jaká je hlavní etická kontroverze CRISPR (germline editing)?", "a": "Úprava lidské zárodečné linie: případ He Jiankuiho (editace CCR5 u embryí dvojčat pro rezistenci k HIV) → globální registry WHO a přísná regulace."},
+    {"q": "Co jsou gene drives?", "a": "Cílené šíření genetických modifikací v divokých populacích (např. sterilizace komárů přenášejících malárii)."},
+    {"q": "🗣 Shrň klíčový dilematický okruh: DSB vs. editory bez zlomů.", "a": "• Aktivní nukleázy (Cas9) tvoří DSB → NHEJ účinný pro knockout, ale HDR (přesná oprava) bývá neefektivní.\n• DSB nese riziko chromozomálních reorganizací a off-target.\n• Řešení: base editory (C→T) a prime editory (libovolné přesné změny) bez DSB.\n• Trend k bezpečnější a přesnější editaci."},
+    {"q": "🗣 Shrň dilema trvalý zásah do DNA vs. dočasná/epigenetická regulace.", "a": "• Přímá editace DNA = trvalé dědičné změny.\n• Pro esenciální geny a bezpečnější terapii je lepší neměnit sekvenci.\n• dCas9: CRISPRi/a reverzibilně řídí transkripci, epigenetická editace (DNMT3A, Tet1, p300) mění značky.\n• Vratné, přenáší se do dceřiných buněk, bez rizika DSB."},
+    {"q": "🗣 Jak forma doručení ovlivňuje specifitu (shrnutí k diskuzi)?", "a": "• Plasmid → dlouhodobá over-exprese Cas9 → více off-target.\n• RNP (protein + sgRNA) elektroporací/LNP → okamžitý účinek, rychlá degradace → vyšší přesnost.\n• Volba formy je stejně důležitá jako volba varianty Cas9.\n• Pro terapii se preferuje RNP nebo LNP."}
+  ],
+  "quiz": [
+    {"q": "Srpkovitá anémie je způsobena záměnou:", "options": ["Valinu za glutamát", "Kyseliny glutamové za valin (6. pozice β-hemoglobinu)", "Delecí celého genu", "CAG tripletů"], "answer": 1, "explain": "Bodová mutace Glu→Val na 6. pozici β-řetězce."},
+    {"q": "Huntingtonova choroba je způsobena:", "options": ["Zmnožením CAG tripletů v HTT", "Mutací dystrofinu", "Záměnou v hemoglobinu", "Ztrátou CCR5"], "answer": 0, "explain": "Patologické zmnožení CAG v genu pro huntingtin."},
+    {"q": "Ex vivo terapie znamená:", "options": ["Přímé doručení do tkáně", "Úpravu buněk v laboratoři a transplantaci zpět", "Úpravu embrya", "Gene drive"], "answer": 1, "explain": "Buňky se opraví mimo tělo a vrátí pacientovi."},
+    {"q": "Případ He Jiankuiho se týkal editace:", "options": ["Dystrofinu", "Receptoru CCR5 u embryí", "Hemoglobinu", "HTT"], "answer": 1, "explain": "Editace CCR5 pro rezistenci k HIV → etická kontroverze."},
+    {"q": "Gene drive se používá např. k:", "options": ["Léčbě anémie", "Šíření sterilizace v populaci komárů", "Výrobě inzulínu", "CRISPR imagingu"], "answer": 1, "explain": "Cílené šíření modifikace v divoké populaci."},
+    {"q": "K editaci bez DSB patří:", "options": ["Aktivní Cas9", "Base a prime editing", "ZFN", "FokI dimerizace"], "answer": 1, "explain": "Base/prime editory pracují bez dvouřetězcového zlomu."},
+    {"q": "Xenotransplantace s CRISPR upravuje genom:", "options": ["Člověka", "Prasete (desítky modifikací)", "Bakterie", "Kvasinky"], "answer": 1, "explain": "Např. 62 úprav prasečí DNA pro bezpečné orgány."},
+    {"q": "Germline editing znamená úpravu:", "options": ["Somatických buněk", "Zárodečné linie (dědičnou)", "RNA", "Pouze in vitro linií"], "answer": 1, "explain": "Zásah do dědičného genomu → etická regulace WHO."}
+  ],
+  "issues": []
+}

@@ -1,0 +1,25 @@
+{
+  "short": "CRISPR: složky a vnesení do buňky",
+  "cards": [
+    {"q": "Co je Cas9 a jaké má domény?", "a": "Dual-RNA-guided dsDNA endonukleáza se dvěma štěpnými doménami: HNH (štěpí vlákno komplementární k gRNA) a RuvC (nekomplementární vlákno)."},
+    {"q": "Co obsahuje crRNA a co dělá tracrRNA?", "a": "crRNA nese 20-nt naváděcí spacer komplementární k cíli. tracrRNA se páruje s crRNA a tvoří strukturu pro vazbu a aktivaci Cas9."},
+    {"q": "Co je sgRNA?", "a": "Umělá chimerická molekula vzniklá fúzí crRNA a tracrRNA do jednoho řetězce (laboratorní zjednodušení)."},
+    {"q": "Co je PAM a proč je nutný?", "a": "Protospacer-Adjacent Motif (u SpCas9 NGG) v cílové DNA; bez něj Cas9 cíl nerozpozná ani neštěpí."},
+    {"q": "Jaké jsou tři molekulární formy doručení CRISPR?", "a": "Plasmidová DNA (Cas9 + sgRNA z jednoho vektoru), mRNA + sgRNA, nebo hotový RNP komplex (Cas9 protein + sgRNA smíchané in vitro)."},
+    {"q": "Které techniky doručení CRISPR do buňky znáš?", "a": "Elektroporace/nukleofekce (ideální pro RNP/mRNA), lipofekce/LNP, virální vektory (lentivirus, AAV), zlaté nanočástice a exozomy."},
+    {"q": "Proč se pro AAV in vivo volí menší orthology Cas9?", "a": "AAV má kapacitu jen ~4,5 kb → používá se kompaktnější SaCas9 (ze Staphylococcus aureus)."},
+    {"q": "🗣 Porovnej doručení CRISPR jako plasmid vs. RNP.", "a": "• Plasmid: Cas9 se exprimuje dlouhodobě → vyšší účinnost, ale více off-target zlomů.\n• RNP (Cas9 protein + sgRNA): okamžitý účinek, rychlé odbourání proteinu.\n• RNP výrazně zvyšuje specifitu a snižuje off-target.\n• RNP se obvykle dodává elektroporací."},
+    {"q": "🗣 Jak zvolit doručovací techniku podle typu buňky?", "a": "• Standardní linie: lipofekce/LNP plasmidu nebo mRNA.\n• Těžko transfekovatelné (primokultury, T-lymfocyty, kmenové): nukleofekce RNP nebo lentivirus.\n• Nedělící se buňky a in vivo tkáně: AAV (s menším SaCas9).\n• Pro nejvyšší specifitu: RNP elektroporací."}
+  ],
+  "quiz": [
+    {"q": "HNH doména Cas9 štěpí:", "options": ["Vlákno komplementární k gRNA", "Nekomplementární vlákno", "RNA", "PAM"], "answer": 0, "explain": "HNH komplementární, RuvC nekomplementární vlákno."},
+    {"q": "RNP komplex je:", "options": ["Plasmid s Cas9", "Hotový protein Cas9 + sgRNA", "Jen mRNA", "Virus"], "answer": 1, "explain": "Rekombinantní Cas9 + sgRNA smíchané in vitro."},
+    {"q": "Pro doručení RNP přímo do cytosolu/jádra je ideální:", "options": ["Elektroporace/nukleofekce", "Southern blot", "PCR", "Trypsinizace"], "answer": 0, "explain": "Elektrické pulzy dopraví RNP do buňky."},
+    {"q": "AAV vyžaduje menší Cas9 (SaCas9), protože má:", "options": ["Vysokou toxicitu", "Kapacitu jen ~4,5 kb", "Žádné PAM", "Nízkou účinnost"], "answer": 1, "explain": "Malá kapsida nepojme velký SpCas9 + sgRNA."},
+    {"q": "sgRNA vzniká spojením:", "options": ["Cas9 a PAM", "crRNA a tracrRNA", "HNH a RuvC", "DNA a proteinu"], "answer": 1, "explain": "Chimerická fúze crRNA + tracrRNA."},
+    {"q": "Nejnižší off-target dává forma:", "options": ["Plasmid", "RNP komplex", "Stabilní integrace", "Lentivirus"], "answer": 1, "explain": "RNP působí krátce → méně off-target."},
+    {"q": "Naváděcí spacer v crRNA má délku:", "options": ["3 nt", "20 nt", "200 nt", "1 nt"], "answer": 1, "explain": "20 nukleotidů komplementárních k cíli."},
+    {"q": "Exozomy a zlaté nanočástice jsou:", "options": ["Molekulární formy Cas9", "Doručovací nosiče", "Reparační dráhy", "Typy PAM"], "answer": 1, "explain": "Pokročilé nosiče pro doručení komponent."}
+  ],
+  "issues": []
+}

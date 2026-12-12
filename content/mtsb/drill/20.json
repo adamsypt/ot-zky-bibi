@@ -1,0 +1,26 @@
+{
+  "short": "CRISPR: nickázy a dCas9",
+  "cards": [
+    {"q": "Jak vzniká Cas9 nickáza (nCas9)?", "a": "Inaktivací jedné ze dvou katalytických domén (např. mutace D10A v RuvC) → štěpí jen jedno vlákno (nick / jednovláknový zlom)."},
+    {"q": "Jak funguje dual-nickase systém a proč je bezpečnější?", "a": "Dvě nCas9 se dvěma sgRNA na protilehlých vláknech; DSB vznikne jen při současném nasednutí obou blízko sebe → dramaticky nižší off-target."},
+    {"q": "Jak je nCas9 využita v base editorech?", "a": "Fúze nCas9 s deaminázou (cytidin/adenosin) → přímá konverze báze (C→U→T nebo A→G) bez DSB."},
+    {"q": "Jak funguje prime editor?", "a": "Fúze nCas9 s reverzní transkriptázou + pegRNA (RT templát a vazba primeru) → precizní inzerce, delece i substituce bez zlomů obou vláken."},
+    {"q": "Jak vzniká dCas9 a co umí?", "a": "Mutace v OBOU doménách (HNH i RuvC) → neštěpí DNA, ale přes gRNA se specificky váže na cíl. Univerzální platforma pro efektorové domény."},
+    {"q": "Co je CRISPRi a CRISPRa?", "a": "CRISPRi: dCas9 + represor (KRAB) → reverzibilně potlačí transkripci. CRISPRa: dCas9 + aktivátor (VP64, VPR, SAM) → zvýší transkripci."},
+    {"q": "Jak se dCas9 používá pro epigenetickou editaci?", "a": "Fúze s DNMT3A (metylace → útlum), Tet1 (demetylace → aktivace) nebo p300 (acetylace histonů → otevření chromatinu). Mění 'čtení', vratné, dědí se."},
+    {"q": "Co je CRISPR imaging?", "a": "dCas9 fúzovaná s fluorescenčním proteinem (GFP, BFP) → sledování struktury a lokalizace genových lokusů v živých buňkách."},
+    {"q": "🗣 Porovnej aktivní Cas9, nickázu a dCas9.", "a": "• Aktivní Cas9: štěpí obě vlákna → DSB (knockout/knock-in), ale riziko off-target a reorganizací.\n• nCas9 (nickáza): jedna doména vyřazena → nick; v páru DSB s vysokou specifitou; základ base/prime editorů.\n• dCas9: obě domény vyřazené → neštěpí, jen cílí; nosič pro CRISPRi/a, epigenetiku, imaging.\n• Od štěpení přes editaci bází po pouhou regulaci exprese."},
+    {"q": "🗣 Proč je epigenetická editace (dCas9) výhodná u esenciálních genů?", "a": "• Nemění primární sekvenci DNA → žádné trvalé poškození.\n• Je reverzibilní (lze expresi vrátit).\n• Umožní odstupňovaný útlum/zesílení místo úplné ztráty.\n• Změny se přenášejí do dceřiných buněk, ale bez rizika DSB."}
+  ],
+  "quiz": [
+    {"q": "Nickáza nCas9 štěpí:", "options": ["Obě vlákna (DSB)", "Jen jedno vlákno (nick)", "RNA", "Nic"], "answer": 1, "explain": "Jedna doména vyřazena → jednovláknový zlom."},
+    {"q": "dCas9 má mutace v:", "options": ["Jedné doméně", "Obou doménách (HNH i RuvC)", "sgRNA", "PAM"], "answer": 1, "explain": "Obě domény vyřazené → neštěpí, jen se váže."},
+    {"q": "CRISPRi (dCas9 + KRAB) způsobí:", "options": ["Aktivaci genu", "Potlačení transkripce", "DSB", "Knock-in"], "answer": 1, "explain": "KRAB represor reverzibilně tlumí transkripci."},
+    {"q": "Dual-nickase systém snižuje:", "options": ["Účinnost vazby", "Off-target efekty", "Potřebu PAM", "Počet gRNA"], "answer": 1, "explain": "DSB jen při nasednutí obou nickáz blízko sebe."},
+    {"q": "Fúze dCas9 s p300 způsobí:", "options": ["Metylaci DNA", "Acetylaci histonů (otevření chromatinu)", "Štěpení DNA", "Reverzní transkripci"], "answer": 1, "explain": "p300 acetyluje histony → aktivace exprese."},
+    {"q": "Base editor využívá:", "options": ["Aktivní Cas9", "nCas9 + deaminázu", "dCas9 + GFP", "FokI"], "answer": 1, "explain": "nCas9 + deamináza konvertuje bázi bez DSB."},
+    {"q": "Prime editor obsahuje navíc:", "options": ["Deaminázu", "Reverzní transkriptázu a pegRNA", "KRAB", "DNMT3A"], "answer": 1, "explain": "nCas9 + RT + pegRNA → přesné změny."},
+    {"q": "CRISPR imaging využívá dCas9 fúzovanou s:", "options": ["Nukleázou", "Fluorescenčním proteinem", "Reverzní transkriptázou", "Represorem"], "answer": 1, "explain": "dCas9-GFP sleduje genové lokusy v živé buňce."}
+  ],
+  "issues": []
+}

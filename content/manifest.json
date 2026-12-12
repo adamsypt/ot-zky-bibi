@@ -134,23 +134,23 @@
         {
           "num": "19",
           "title": "Crispr/Cas9 systém, jeho složky a vnesení do buňky",
-          "short": "Crispr/Cas9 systém, jeho složky a vnesení do buňky",
+          "short": "CRISPR: složky a vnesení do buňky",
           "file": "content/mtsb/kapitoly/19-crispr-cas9-system-jeho-slozky-a-vneseni-do-bunky.md",
-          "drill": null
+          "drill": "content/mtsb/drill/19.json"
         },
         {
           "num": "20",
           "title": "Crispr/Cas9 systém, princip a modifikace sytému (použití – nickázy, deaktivované Cas nukleázy)",
-          "short": "Crispr/Cas9 systém, princip a modifikace sytému (použití – nickázy, deaktivované Cas nukleázy)",
+          "short": "CRISPR: nickázy a dCas9",
           "file": "content/mtsb/kapitoly/20-crispr-cas9-system-princip-a-modifikace-sytemu-pou.md",
-          "drill": null
+          "drill": "content/mtsb/drill/20.json"
         },
         {
           "num": "21",
           "title": "Crispr/Cas9 systém, princip, použití v praxi, vize",
-          "short": "Crispr/Cas9 systém, princip, použití v praxi, vize",
+          "short": "CRISPR: použití v praxi a vize",
           "file": "content/mtsb/kapitoly/21-crispr-cas9-system-princip-pouziti-v-praxi-vize.md",
-          "drill": null
+          "drill": "content/mtsb/drill/21.json"
         },
         {
           "num": "22",
