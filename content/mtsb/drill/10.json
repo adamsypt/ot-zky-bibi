@@ -1,0 +1,25 @@
+{
+  "short": "2D vs. 3D: výhody a aplikace",
+  "cards": [
+    {"q": "V čem spočívá hlavní rozdíl 2D a 3D kultur?", "a": "V prostorovém uspořádání, morfologii a interakci s ECM. 2D = plochá monovrstva, 3D = trojrozměrná síť se signály z ECM přes integriny."},
+    {"q": "Jaké jsou výhody 2D kultur?", "a": "Reprodukovatelnost, technická nenáročnost, nízká cena, snadná mikroskopická vizualizace."},
+    {"q": "Jaké jsou nevýhody 2D kultur?", "a": "Ztráta apikálně-bazální polarity, nefyziologická morfologie, změny exprese genů a enzymů, žádné difúzní gradienty."},
+    {"q": "Jaké tři zóny vznikají ve sféroidu >200 µm?", "a": "Periferní proliferující, mezilehlá quiescentní a vnitřní nekrotické jádro (hypoxie) – odpovídá avaskulárnímu nádoru."},
+    {"q": "Čím se organoid liší od sféroidu?", "a": "Organoid je složitý, samoorganizující se, organově specifický (více buněčných typů), z PDO/iPSC v Matrigelu; sféroid je jednoduchý agregát."},
+    {"q": "Proč se pro 3D kultury nehodí MTT a co místo něj?", "a": "MTT špatně penetruje a formazán se těžko rozpouští v hydrogelu. Volí se bioluminiscenční RealTime-Glo MT (nelytická, kontinuální)."},
+    {"q": "Co jsou Organs-on-a-Chip?", "a": "Mikrofluidní čipy se 3D kulturou simulující krevní průtok, mechanické namáhání a kontinuální přísun živin → překonávají limity statických 3D kultur."},
+    {"q": "Jaké jsou hlavní aplikace 3D kultur?", "a": "Personalizovaná onkologie (PDO), screening toxicity a penetrace léčiv, modelování infekcí/dědičných chorob, regenerativní medicína."},
+    {"q": "🗣 Porovnej výhody a nevýhody 2D a 3D kultur.", "a": "• 2D: levné, reprodukovatelné, snadná vizualizace; ale nefyziologické, bez gradientů.\n• 3D: věrně napodobí tkáň (polarita, ECM, gradienty O2/léčiv), lepší predikce in vivo; ale dražší, náročnější, hůř standardizovatelné a vizualizovatelné.\n• Volba podle cíle: 2D pro rychlý screening, 3D pro relevanci."},
+    {"q": "🗣 Proč 3D model lépe předpovídá účinnost léčiva než 2D?", "a": "• V 2D jsou buňky rovnoměrně vystaveny látce i kyslíku.\n• Ve 3D jsou difúzní bariéry a gradienty jako v nádoru.\n• Léčivo musí proniknout k jádru sféroidu a působit i na quiescentní buňky.\n• Proto léčivo účinné v 2D může ve 3D/in vivo selhat → 3D je prediktivnější."}
+  ],
+  "quiz": [
+    {"q": "Buňky ve 3D komunikují s ECM přes:", "options": ["Kadheriny", "Integrinové receptory", "Selektiny", "Trypsin"], "answer": 1, "explain": "Integriny přenášejí mechanické i chemické signály z ECM."},
+    {"q": "Nekrotické jádro sféroidu odpovídá mikroprostředí:", "options": ["Zdravé tkáně", "Avaskulárního solidního nádoru", "Krevní plazmy", "Lymfy"], "answer": 1, "explain": "Hypoxie ve středu jako v nevaskularizovaném nádoru."},
+    {"q": "Organoidy se vyznačují schopností:", "options": ["Samoorganizace", "Nekonečné difúze", "Růstu bez ECM", "Fotosyntézy"], "answer": 0, "explain": "Self-organization → mini-orgány s architekturou tkáně."},
+    {"q": "Pro měření viability 3D sféroidů je vhodná:", "options": ["MTT", "RealTime-Glo (bioluminiscence)", "Trypan blue", "Northern blot"], "answer": 1, "explain": "MTT má v 3D problém s penetrací a solubilizací."},
+    {"q": "Organs-on-a-Chip přidávají ke 3D kultuře:", "options": ["Vyšší teplotu", "Simulaci průtoku a mechanického namáhání", "Radioaktivitu", "Trypsin"], "answer": 1, "explain": "Mikrofluidika simuluje krevní tok a peristaltiku."},
+    {"q": "PDO se používají hlavně v:", "options": ["Personalizované onkologii", "Výrobě plastů", "Elektroforéze", "Sekvenování Sangerem"], "answer": 0, "explain": "Testování cytostatik na organoidech z biopsie pacienta."},
+    {"q": "2D kultury mají oproti 3D výhodu:", "options": ["Vyšší fyziologickou relevanci", "Nižší cenu a snadnou vizualizaci", "Difúzní gradienty", "Apikálně-bazální polaritu"], "answer": 1, "explain": "Levné, reprodukovatelné, snadno pozorovatelné."}
+  ],
+  "issues": []
+}

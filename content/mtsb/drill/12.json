@@ -1,0 +1,28 @@
+{
+  "short": "Centrální dogma a transkriptomika",
+  "cards": [
+    {"q": "Kdo a kdy formuloval centrální dogma?", "a": "Francis Crick (1958, revidováno 1970) – jednosměrný tok genetické informace mezi NK a proteiny."},
+    {"q": "Jaké jsou tři kanonické kroky centrálního dogmatu?", "a": "Replikace (DNA→DNA), transkripce (DNA→RNA), translace (RNA→protein)."},
+    {"q": "Co je reverzní transkripce a kdo ji objevil?", "a": "Přepis RNA→DNA reverzní transkriptázou (retroviry; Temin a Baltimore, NC 1975). U eukaryot i telomeráza."},
+    {"q": "Jmenuj další výjimky/doplňky centrálního dogmatu.", "a": "Replikace RNA→RNA (RNA-dependentní RNA polymeráza), nekódující RNA (miRNA, lncRNA), priony (protein→protein, Prusiner), epigenetika (metylace DNA/histonů)."},
+    {"q": "Jak funguje Northern blot?", "a": "Izolace RNA → denaturující elektroforéza (formaldehyd) → transfer na membránu → UV-crosslink → hybridizace se značenou sondou. Ukáže velikost a hladinu transkriptu."},
+    {"q": "Co umí DNA microarray při sledování transkripce?", "a": "Expresi tisíců genů současně hybridizací fluorescenčně značené cDNA (Cy3/Cy5) na čip se známými sondami."},
+    {"q": "Jaký je rozdíl RT-PCR a qRT-PCR?", "a": "RT-PCR: mRNA→cDNA, standardní PCR, detekce gelem (semikvantitativní). qRT-PCR: měří amplikon v reálném čase (SYBR Green nebo TaqMan sondy)."},
+    {"q": "Jak fungují reportérové genové eseje transkripce?", "a": "Promotor studovaného genu před reportérem (luciferáza, GFP, β-gal, CAT); signál = aktivita promotoru, často kotransfekce s transkripčním faktorem (PXR)."},
+    {"q": "Jak funguje systém MS2/MCP?", "a": "Do netranslatované oblasti genu se vloží MS2 vlásenky; MCP-GFP se na vznikající RNA váže → sledování transkripce a transportu jedné molekuly RNA v živé buňce."},
+    {"q": "Co odhalil MS2/MCP o povaze transkripce?", "a": "Transkripce není spojitá, probíhá v stochastických pulzech (transcriptional bursts) na úrovni jednotlivých alel."},
+    {"q": "🗣 Porovnej Northern blot a qRT-PCR.", "a": "• qRT-PCR: mnohem citlivější, rychlejší, kvantitativní.\n• Northern blot: odhalí velikost transkriptu, alternativní sestřih a degradační meziprodukty – to PCR nedokáže.\n• Northern vyžaduje víc RNA a je pracnější.\n• Pro přesnou kvantifikaci PCR, pro strukturu/velikost Northern."},
+    {"q": "🗣 Shrň metody sledování transkripce do skupin.", "a": "• Hybridizační: Northern blot, microarray, RPA.\n• PCR: RT-PCR, qRT-PCR (SYBR Green / TaqMan).\n• Reportérové eseje: luciferáza, GFP, β-gal, CAT – aktivita promotoru.\n• In vivo imaging jedné molekuly: MS2/MCP (transkripční pulzy)."}
+  ],
+  "quiz": [
+    {"q": "Reverzní transkripce je tok:", "options": ["DNA→RNA", "RNA→DNA", "RNA→protein", "protein→DNA"], "answer": 1, "explain": "RNA→DNA reverzní transkriptázou (retroviry)."},
+    {"q": "Centrální dogma formuloval:", "options": ["Watson", "Crick", "Sanger", "Mullis"], "answer": 1, "explain": "Francis Crick (1958)."},
+    {"q": "Northern blot analyzuje:", "options": ["DNA", "RNA", "Protein", "Lipidy"], "answer": 1, "explain": "Hladina a velikost RNA transkriptu."},
+    {"q": "Priony přenášejí informaci:", "options": ["DNA→RNA", "Protein→protein (konformace)", "RNA→DNA", "DNA→protein"], "answer": 1, "explain": "Konformační informace bez NK (Prusiner)."},
+    {"q": "qRT-PCR s TaqMan sondou dává signál díky:", "options": ["Interkalaci do dsDNA", "5'-exonukleáze Taq (odštěpení fluoroforu)", "Denaturaci", "Reverzní transkripci"], "answer": 1, "explain": "TaqMan: odštěpení fluoroforu od zhášeče."},
+    {"q": "Systém MS2/MCP umožňuje sledovat:", "options": ["Hmotnost proteinu", "Transkripci jedné molekuly RNA v živé buňce", "pH", "Replikaci DNA"], "answer": 1, "explain": "MCP-GFP na MS2 vlásenkách nascentní RNA."},
+    {"q": "Výhoda Northern blotu oproti qRT-PCR je:", "options": ["Vyšší citlivost", "Odhalí velikost a alternativní sestřih", "Rychlost", "Nižší množství RNA"], "answer": 1, "explain": "PCR neukáže velikost ani splicing meziprodukty."},
+    {"q": "SYBR Green v qPCR je:", "options": ["Specifická sonda", "Interkalační barvivo do jakékoli dsDNA", "Reverzní transkriptáza", "Reportérový gen"], "answer": 1, "explain": "Nespecifické – fluoreskuje v jakékoli dsDNA."}
+  ],
+  "issues": []
+}

@@ -71,23 +71,23 @@
         {
           "num": "10",
           "title": "2 D vs. 3 D buněčné kultury, výhody, nevýhody, aplikace",
-          "short": "2 D vs. 3 D buněčné kultury, výhody, nevýhody, aplikace",
+          "short": "2D vs. 3D: výhody a aplikace",
           "file": "content/mtsb/kapitoly/10-2-d-vs-3-d-bunecne-kultury-vyhody-nevyhody-aplikac.md",
-          "drill": null
+          "drill": "content/mtsb/drill/10.json"
         },
         {
           "num": "11",
           "title": "Buněčné kultury – testování viability buněk (princip a alespoň 3 metody – každá cílená na odlišnou buněčnou organelu)",
-          "short": "Buněčné kultury – testování viability buněk (princip a alespoň 3 metody – každá cílená na odlišnou buněčnou organelu)",
+          "short": "Testování viability buněk",
           "file": "content/mtsb/kapitoly/11-bunecne-kultury-testovani-viability-bunek-princip-.md",
-          "drill": null
+          "drill": "content/mtsb/drill/11.json"
         },
         {
           "num": "12",
           "title": "Centrální dogma molekulární biologie, metody sledování transkripce genů",
-          "short": "Centrální dogma molekulární biologie, metody sledování transkripce genů",
+          "short": "Centrální dogma a transkriptomika",
           "file": "content/mtsb/kapitoly/12-centralni-dogma-molekularni-biologie-metody-sledov.md",
-          "drill": null
+          "drill": "content/mtsb/drill/12.json"
         },
         {
           "num": "13",

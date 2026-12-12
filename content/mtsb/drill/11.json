@@ -1,0 +1,29 @@
+{
+  "short": "Testování viability buněk",
+  "cards": [
+    {"q": "Co je IC50?", "a": "Koncentrace látky vyvolávající 50% inhibici biologické aktivity / 50% poškození buněk. Čím nižší IC50, tím toxičtější látka."},
+    {"q": "Jak funguje MTT test (mitochondrie)?", "a": "Živé buňky mitochondriálními dehydrogenázami redukují žlutou tetrazoliovou sůl MTT na nerozpustný modrofialový formazán; po lýze a solubilizaci (DMSO) se měří absorbance úměrná počtu živých buněk."},
+    {"q": "Jaká je výhoda resazurinu (AlamarBlue) oproti MTT?", "a": "Resazurin → fluoreskující resorufin (560/590); není toxický a nevyžaduje solubilizaci DMSO (lze sledovat opakovaně)."},
+    {"q": "Co měří JC-1?", "a": "Mitochondriální membránový potenciál: J-agregáty (červená) v polarizovaných, monomer (zelená) při depolarizaci."},
+    {"q": "Jak funguje Neutral Red Uptake (lysosomy)?", "a": "Neutrální červeň pasivně proniká do buňky a v kyselých lysosomech se protonuje a zachytí. Mrtvé buňky gradient neudrží → méně barvy."},
+    {"q": "Jak funguje LDH leakage assay (plazm. membrána)?", "a": "Poškozená membrána uvolní cytosolický enzym LDH do média; LDH mění pyruvát+NADH → laktát+NAD⁺, měří se úbytek NADH (340 nm). Víc LDH = větší poškození."},
+    {"q": "Jak funguje Trypan Blue exclusion test?", "a": "Živé buňky s neporušenou membránou barvivo nevpustí; mrtvé mají modrou cytoplazmu."},
+    {"q": "Jak funguje BrdU proliferační test (jádro)?", "a": "BrdU (analog thymidinu) se inkorporuje do nové DNA v S fázi; detekce anti-BrdU protilátkou (fluorescence) → podíl proliferujících buněk."},
+    {"q": "Co detekuje CellTox Green?", "a": "Nepermeabilní interkalační barvivo proniká jen do umírajících buněk s narušenou membránou a fluoreskuje po vazbě na dsDNA v jádře."},
+    {"q": "Jaké jsou artefakty MTT testu?", "a": "Silně redukující látky (polyfenoly) mohou MTT redukovat chemicky bez buněk (falešná pozitivita); MTT neodliší smrt od metabolického útlumu."},
+    {"q": "Proč je potřeba multiplexing (více esejí)?", "a": "Jedna organela neurčí typ smrti: tenzidy hned uvolní LDH (nekróza), cytostatika nejdřív zastaví replikaci (BrdU), aniž membrána praskne."},
+    {"q": "🗣 Přiřaď esej k cílové organele (uveď 4).", "a": "• Mitochondrie: MTT / resazurin / JC-1 (metabolická aktivita, potenciál).\n• Lysosomy: Neutral Red Uptake (pH gradient a integrita).\n• Plazmatická membrána/cytosol: LDH leakage, Trypan Blue, CASY.\n• Jádro: BrdU (replikace/proliferace), CellTox Green (dsDNA mrtvých buněk)."},
+    {"q": "🗣 Porovnej end-point a real-time eseje viability.", "a": "• End-point (MTT, LDH): vzorek se zničí (lýza), jedno měření v čase.\n• Real-time (RealTime-Glo MT): netoxický pro-substrát, buňky žijí dál.\n• Real-time umožní sledovat stejné buňky kontinuálně až 72 h → kinetika cytotoxicity.\n• End-point je levný a jednoduchý, ale nezachytí vývoj v čase."}
+  ],
+  "quiz": [
+    {"q": "MTT test cílí na funkci:", "options": ["Jádra", "Mitochondrií", "Lysosomů", "Membrány"], "answer": 1, "explain": "Mitochondriální dehydrogenázy redukují MTT na formazán."},
+    {"q": "LDH leakage assay hodnotí:", "options": ["Replikaci DNA", "Integritu plazmatické membrány", "Lysosomální pH", "Potenciál mitochondrie"], "answer": 1, "explain": "Únik cytosolického LDH = poškození membrány."},
+    {"q": "Neutral Red Uptake cílí na:", "options": ["Lysosomy", "Jádro", "Mitochondrie", "Ribozomy"], "answer": 0, "explain": "NR se zachytává v kyselých lysosomech."},
+    {"q": "BrdU se inkorporuje do DNA ve fázi:", "options": ["G1", "S", "G2", "M"], "answer": 1, "explain": "BrdU značí nově syntetizovanou DNA v S fázi."},
+    {"q": "Nižší hodnota IC50 znamená látku:", "options": ["Méně toxickou", "Toxičtější", "Neutrální", "Neúčinnou"], "answer": 1, "explain": "Nižší koncentrace stačí k 50% inhibici → toxičtější."},
+    {"q": "Falešná pozitivita MTT hrozí u:", "options": ["Silně redukujících látek (polyfenoly)", "Vody", "Solí", "Antibiotik"], "answer": 0, "explain": "Chemicky redukují MTT i bez buněk."},
+    {"q": "Trypan Blue obarví:", "options": ["Živé buňky", "Mrtvé buňky s narušenou membránou", "Jen jádra živých", "Lysosomy"], "answer": 1, "explain": "Živé buňky barvivo nevpustí."},
+    {"q": "Výhoda resazurinu oproti MTT je:", "options": ["Je toxický", "Netoxický, bez solubilizace DMSO", "Nepotřebuje buňky", "Měří jádro"], "answer": 1, "explain": "Resazurin→resorufin lze měřit opakovaně."}
+  ],
+  "issues": ["V podkladu je u IC uvedeno 'IC20', ale text i kontext odpovídají IC50 (50% inhibice)."]
+}
