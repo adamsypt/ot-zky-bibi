@@ -1,0 +1,31 @@
+{
+  "short": "Luminiscence",
+  "cards": [
+    {"q": "Jak je definována luminiscence (Wiedemann)?", "a": "Spontánní záření tělesa, přebytek nad teplotním zářením, s trváním značně převyšujícím periodu světelných kmitů. Na rozdíl od inkandescence jsou excitace a emise oddělené."},
+    {"q": "Jaké jsou tři kroky Jablonského diagramu?", "a": "1) Absorpce/excitace (foton E=hc/λ, elektron S0→S1/S2), 2) nezářivý přechod (vibrační relaxace na nejnižší S1), 3) emise (návrat S1→S0 za vyzáření fotonu)."},
+    {"q": "Co říká Stokesův zákon a co je Stokesův posuv?", "a": "Emitované světlo má větší nebo rovnou vlnovou délku než excitační (λex ≤ λem, nižší energie). Stokesův posuv = rozdíl mezi maximy excitačního a emisního spektra."},
+    {"q": "Co je photobleaching?", "a": "Ireverzibilní chemická destrukce fluoroforu opakovanou excitací za přítomnosti kyslíku → ztráta schopnosti fluoreskovat."},
+    {"q": "Které aminokyseliny dávají vnitřní fluorescenci proteinů?", "a": "Tryptofan (dominantní, indolový kruh, abs. 240–300 nm), tyrosin a fenylalanin."},
+    {"q": "Jaký je rozdíl mezi fluorescenční značkou (tag) a sondou?", "a": "Značka se váže KOVALENTNĚ (−NH2, −SH, NK). Sonda se váže NEKOVALENTNĚ a mění výtěžek/posuv podle mikroprostředí (pH, polarita, ionty)."},
+    {"q": "Z jaké sekvence vzniká chromofor GFP a jak?", "a": "Z Ser65-Tyr66-Gly67 uvnitř beta-barelu autokatalytickou cyklizací a dehydrogenací, bez vnějších enzymů (ale vyžaduje O2)."},
+    {"q": "Jak určuje velikost kvantové tečky barvu emise?", "a": "Efekt kvantového uvěznění: menší (2 nm) emitují modré (vyšší E), větší (7 nm) červené. Odolné proti photobleachingu."},
+    {"q": "Co je FRET a jaká je jeho podmínka?", "a": "Bezradiační přenos energie z donoru na akceptor při vzdálenosti <10 nm; vyžaduje překryv emise donoru s absorpcí akceptoru. Studuje interakce a konformace."},
+    {"q": "V čem je výhoda TR-FRET?", "a": "Používá cheláty lanthanoidů (Terbium) s dlouhou dobou emise; měří se se zpožděním po pulzu → eliminace autofluorescence pozadí."},
+    {"q": "Jak funguje viabilitní esej RealTime-Glo MT?", "a": "Živé buňky redukují pro-furimazin na furimazin, který NanoLuc luciferáza přemění na bioluminiscenci úměrnou počtu živých buněk (až 72 h)."},
+    {"q": "Jak funguje sonda JC-1 na mitochondriální potenciál?", "a": "Při vysokém potenciálu tvoří J-agregáty (červená); při depolarizaci monomer (zelená). Pokles poměru červená/zelená = depolarizace a apoptóza."},
+    {"q": "Jak fungují TaqMan sondy při qPCR?", "a": "Sonda má fluorofor (5') a zhášeč (3'); 5'-exonukleázová aktivita Taq polymerázy sondu během PCR odštěpí → uvolní fluorescenční signál."},
+    {"q": "🗣 Vysvětli zásadní rozdíl mezi GFP (fluorescence) a luciferázou (bioluminiscence).", "a": "• GFP je fluorofor – vyžaduje vnější foton pro excitaci → vzniká autofluorescence pozadí a photobleaching.\n• Luciferáza je enzym katalyzující chemickou reakci → světlo bez osvícení vzorku.\n• Bioluminiscence proto nemá autofluorescenci ani photobleaching → vyšší citlivost, nižší pozadí.\n• Nevýhoda: potřeba substrátu (luciferin/furimazin)."},
+    {"q": "🗣 Jaké fluorofory znáš a kdy který zvolit?", "a": "• Organická barviva (FITC, Cy3/5, Alexa): malá, minimální narušení funkce.\n• Geneticky kódované (GFP a deriváty): sledování v živé buňce, ale GFP potřebuje O2.\n• Kvantové tečky: jasné, odolné proti bleachingu, barva dle velikosti.\n• Speciální (FAST tag pro anaerobní podmínky; SunTag/MS2 pro zesílení a jedno-molekulové sledování)."}
+  ],
+  "quiz": [
+    {"q": "Dominantní vnitřní fluorofor proteinů je:", "options": ["Fenylalanin", "Tryptofan", "Glycin", "Cystein"], "answer": 1, "explain": "Tryptofan (indolový kruh), abs. 240–300 nm."},
+    {"q": "Stokesův posuv znamená, že emise má oproti excitaci:", "options": ["Vyšší energii", "Nižší energii (delší λ)", "Stejnou energii", "Žádnou změnu"], "answer": 1, "explain": "λem ≥ λex → nižší energie emise."},
+    {"q": "Fluorescenční značka (tag) se k biomolekule váže:", "options": ["Kovalentně", "Nekovalentně", "Vodíkovými můstky dočasně", "Vůbec"], "answer": 0, "explain": "Tagy kovalentně (−NH2, −SH); sondy nekovalentně."},
+    {"q": "Chromofor GFP vzniká ze sekvence:", "options": ["Ser65-Tyr66-Gly67", "Trp-Tyr-Phe", "His-His-His", "Arg-Gly-Asp"], "answer": 0, "explain": "Autokatalytická cyklizace Ser65-Tyr66-Gly67."},
+    {"q": "FRET funguje na vzdálenost přibližně:", "options": ["<10 nm", "<10 µm", "<1 mm", "neomezeně"], "answer": 0, "explain": "Bezradiační přenos vyžaduje <10 nm a překryv spekter."},
+    {"q": "U kvantových teček určuje barvu emise:", "options": ["Teplota", "Fyzická velikost nanočástice", "pH", "Náboj"], "answer": 1, "explain": "Kvantové uvěznění: menší = modré, větší = červené."},
+    {"q": "JC-1 při depolarizaci mitochondrie přechází na:", "options": ["Červené J-agregáty", "Zelený monomer", "Nefluorescenční formu", "Modrou emisi"], "answer": 1, "explain": "Depolarizace → monomer (zelená), pokles poměru Č/Z."},
+    {"q": "Výhoda bioluminiscence (luciferáza) oproti fluorescenci je:", "options": ["Nepotřebuje substrát", "Žádná autofluorescence a photobleaching", "Vyšší photobleaching", "Potřeba silného osvícení"], "answer": 1, "explain": "Nevyžaduje excitační světlo → nulové pozadí."}
+  ],
+  "issues": []
+}

@@ -1,0 +1,31 @@
+{
+  "short": "2 Nobelovy ceny: CRISPR a mRNA vakcíny",
+  "cards": [
+    {"q": "Za co a kdy byla udělena NC za CRISPR-Cas9 a komu?", "a": "NC za chemii 2020 – Emmanuelle Charpentier a Jennifer Doudna (spolupráce s Martinem Jínkem)."},
+    {"q": "Co je CRISPR v přírodě?", "a": "Adaptivní imunitní systém prokaryot (bakterií a archeí) chránící před fágy a cizími plazmidy."},
+    {"q": "Jaké jsou tři fáze bakteriální CRISPR imunity?", "a": "1) Adaptace (začlenění spaceru do lokusu), 2) Exprese (pre-crRNA → crRNA + tracrRNA), 3) Interference (Cas štěpí cílovou NK)."},
+    {"q": "Co je sgRNA a proč byla klíčová?", "a": "Single-guide RNA – fúze crRNA a tracrRNA do jediné syntetické molekuly; umožnila biotechnologické využití."},
+    {"q": "Jaké domény má Cas9 a co je PAM?", "a": "Dual-RNA-guided dsDNA endonukleáza se dvěma doménami (HNH a RuvC). PAM (u SpCas9 sekvence NGG) je nutný sousední motiv pro rozpoznání cíle a vznik DSB."},
+    {"q": "Jaký je rozdíl mezi opravou NHEJ a HR po DSB?", "a": "NHEJ je chybové spojení konců → indely, frameshift, knockout. HR s donorní DNA = přesná oprava / knock-in."},
+    {"q": "Co je dCas9 a k čemu slouží?", "a": "Katalyticky mrtvá Cas9 (nedělá zlomy), cílící modul fúzovaný s aktivátory (CRISPRa, VP64), represory (CRISPRi, KRAB) či epigenetickými efektory."},
+    {"q": "Jak fungují Base Editors a Prime Editors?", "a": "Base editor = nCas9 + cytidin deamináza (přímá konverze C→T bez DSB). Prime editor = nCas9 + reverzní transkriptáza + pegRNA (přesné inzerce/delece/substituce)."},
+    {"q": "Za co a kdy byla NC za mRNA vakcíny a komu?", "a": "NC za fyziologii a medicínu 2023 – Katalin Karikó a Drew Weissman."},
+    {"q": "Jaká byla hlavní překážka nemodifikované mRNA a jak se vyřešila?", "a": "Vyvolávala silnou zánětlivou reakci (Toll-like receptory). Řešení: záměna uridinu za pseudouridin → potlačí zánět a zvýší translaci."},
+    {"q": "K čemu slouží lipidové nanočástice (LNP) u mRNA vakcín?", "a": "Chrání mRNA před enzymatickou degradací a usnadňují vstup přes buněčnou membránu."},
+    {"q": "Kdo objevil GFP a kdy za to byla NC?", "a": "Shimomura, Chalfie a Tsien – NC za chemii 2008 (z medúzy Aequorea victoria)."},
+    {"q": "Za co byla NC za fyziologii/medicínu 2024?", "a": "Victor Ambros a Gary Ruvkun – objev microRNA (miRNA) a její role v posttranskripční regulaci."},
+    {"q": "🗣 Vysvětli, proč byla chemická modifikace nukleosidů zásadní pro mRNA vakcíny.", "a": "• Nemodifikovaná in vitro mRNA aktivuje vrozené imunitní receptory (TLR) → nebezpečný zánět.\n• Záměna uridinu za pseudouridin tuto aktivaci potlačí.\n• Zároveň výrazně stoupne účinnost translace antigenu.\n• S LNP pro doručení to umožnilo bezpečné a účinné vakcíny (SARS-CoV-2 Spike)."},
+    {"q": "🗣 Shrň, jak CRISPR-Cas9 edituje genom krok za krokem.", "a": "• sgRNA navede Cas9 na komplementární cíl vedle PAM (NGG).\n• Cas9 (HNH + RuvC) vytvoří dvouřetězcový zlom (DSB).\n• Buňka opraví zlom: NHEJ (indely → knockout) nebo HR s donorem (knock-in / oprava).\n• Varianty bez DSB: dCas9 (regulace exprese), base/prime editory (přesné změny bází)."}
+  ],
+  "quiz": [
+    {"q": "NC za CRISPR-Cas9 (2020, chemie) získaly:", "options": ["Karikó a Weissman", "Charpentier a Doudna", "Shimomura a Tsien", "Ambros a Ruvkun"], "answer": 1, "explain": "Emmanuelle Charpentier a Jennifer Doudna."},
+    {"q": "PAM motiv (NGG u SpCas9) je nutný pro:", "options": ["Translaci mRNA", "Rozpoznání cílového místa Cas9", "Sestřih RNA", "Replikaci"], "answer": 1, "explain": "Bez PAM Cas9 cíl nerozpozná a neštěpí."},
+    {"q": "Oprava NHEJ typicky slouží k:", "options": ["Přesnému knock-in", "Genovému knockoutu (indely)", "Replikaci DNA", "Metylaci"], "answer": 1, "explain": "NHEJ je chybové → frameshift a knockout."},
+    {"q": "Katalyticky neaktivní Cas9 se značí:", "options": ["nCas9", "dCas9", "sgRNA", "tracrRNA"], "answer": 1, "explain": "dCas9 (dead) nedělá zlomy, jen cílí."},
+    {"q": "Hlavní problém nemodifikované mRNA ve vakcínách byl:", "options": ["Integrace do genomu", "Silná zánětlivá reakce", "Příliš pomalá translace vždy", "Nemožnost syntézy"], "answer": 1, "explain": "Aktivace TLR → zánět; řešeno pseudouridinem."},
+    {"q": "Standardní uridin se v mRNA vakcínách nahradil:", "options": ["Thyminem", "Pseudouridinem", "Inosinem", "Cytosinem"], "answer": 1, "explain": "Pseudouridin potlačí zánět a zvýší translaci."},
+    {"q": "GFP pochází z medúzy:", "options": ["Aequorea victoria", "Cypridina", "Chlamydomonas", "Xenopus"], "answer": 0, "explain": "Zelený fluorescenční protein z Aequorea victoria (NC 2008)."},
+    {"q": "NC za fyziologii/medicínu 2024 byla za objev:", "options": ["CRISPR", "microRNA", "Kvantových teček", "Optogenetiky"], "answer": 1, "explain": "Ambros a Ruvkun – microRNA."}
+  ],
+  "issues": []
+}

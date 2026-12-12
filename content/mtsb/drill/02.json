@@ -1,0 +1,29 @@
+{
+  "short": "Elektromigrační metody",
+  "cards": [
+    {"q": "Na čem jsou založené elektromigrační metody?", "a": "Na odlišné pohyblivosti nabitých molekul v elektrickém poli; migrace závisí na velikosti, tvaru, náboji a prostředí (gel, pH, pufr)."},
+    {"q": "Proč migruje DNA v gelu striktně podle velikosti?", "a": "Fosfátová kostra dává konstantní záporný náboj na jednotku délky → k anodě podle délky řetězce (bp/kb)."},
+    {"q": "K čemu je vhodný agarosový gel?", "a": "Velké póry → separace středně velkých až velkých nukleových kyselin (DNA, RNA), stovky bp až kb."},
+    {"q": "Jaká barviva vizualizují DNA v gelu?", "a": "Interkalační fluorescenční barviva: ethidium bromid (EtBr), Hoechst, DAPI."},
+    {"q": "Co je Southern a Northern blotting?", "a": "Southern = separace restrikčně štěpené DNA + transfer + hybridizace se sondou. Northern = separace RNA (denaturující podmínky, formaldehyd) → sledování transkripce."},
+    {"q": "Jak funguje SDS-PAGE?", "a": "SDS denaturuje a obalí proteiny uniformním záporným nábojem → separace jen podle molekulové hmotnosti (kDa)."},
+    {"q": "Co je Western blotting?", "a": "Po SDS-PAGE přenos proteinů na membránu (PVDF/nitrocelulóza) a imunodetekce cílového proteinu primární + sekundární protilátkou."},
+    {"q": "Co umožňuje nativní PAGE a co je EMSA?", "a": "Proteiny si drží nativní konformaci a náboj. EMSA detekuje vazbu protein–DNA: komplex migruje pomaleji (gelový posun/shift)."},
+    {"q": "Co je RPA (Ribonuclease Protection Assay)?", "a": "Hybridizace značené RNA sondy s cílovou RNA, odštěpení jednovláknových úseků RNázou a separace chráněných duplexů na denaturujícím PAGE."},
+    {"q": "Jaké dvě vlastnosti kombinuje 2D elektroforéza?", "a": "1. rozměr IEF (podle isoelektrického bodu pI v pH gradientu) a 2. rozměr SDS-PAGE (podle hmotnosti, kolmo) → proteomová mapa (spoty)."},
+    {"q": "Jak se identifikují spoty z 2D gelu?", "a": "Vyříznou se a identifikují hmotnostní spektrometrií (např. MALDI-TOF MS)."},
+    {"q": "🗣 Kdy zvolíš agarosu a kdy polyakrylamid?", "a": "• Agarosa: velké póry, dlouhé NK (stovky bp–kb), kontrola plazmidů, restrikce, bloty.\n• Polyakrylamid: jemná síť, vysoké rozlišení (rozdíl jediné báze), proteiny, krátké oligonukleotidy.\n• PAGE umožní SDS (podle hmotnosti) i nativní (komplexy)."},
+    {"q": "🗣 Vysvětli rozdíl denaturujících a nativních podmínek na příkladu.", "a": "• Denaturující (SDS-PAGE): rozbije strukturu, separuje podle hmotnosti → Western blot.\n• Nativní (native PAGE): zachová konformaci a komplexy → EMSA studuje vazbu transkripčního faktoru na DNA.\n• Volba podle toho, zda chceme jen velikost, nebo i interakce."}
+  ],
+  "quiz": [
+    {"q": "DNA v gelu migruje k anodě podle velikosti, protože:", "options": ["Má různý náboj podle sekvence", "Má konstantní záporný náboj na délku", "Je kladně nabitá", "Nemá náboj"], "answer": 1, "explain": "Fosfátová kostra = konstantní záporný náboj/délku."},
+    {"q": "SDS-PAGE separuje proteiny podle:", "options": ["Isoelektrického bodu", "Molekulové hmotnosti", "Nativního náboje", "Barvy"], "answer": 1, "explain": "SDS srovná náboj → separace jen podle hmotnosti."},
+    {"q": "EMSA (gel shift) se dělá v podmínkách:", "options": ["Denaturujících (SDS)", "Nativních", "Vysoké teploty", "S formaldehydem"], "answer": 1, "explain": "Nativní PAGE zachová komplex protein–DNA."},
+    {"q": "Western blot detekuje:", "options": ["DNA sondou", "RNA", "Protein protilátkou", "Lipidy"], "answer": 2, "explain": "Imunodetekce proteinu po SDS-PAGE."},
+    {"q": "První rozměr 2D elektroforézy (IEF) separuje podle:", "options": ["Hmotnosti", "Isoelektrického bodu (pI)", "Délky", "Náboje SDS"], "answer": 1, "explain": "IEF = separace podle pI v pH gradientu."},
+    {"q": "Southern blot se týká:", "options": ["DNA", "RNA", "Proteinu", "Lipidů"], "answer": 0, "explain": "Southern = DNA (Northern = RNA, Western = protein)."},
+    {"q": "Pro rozlišení rozdílu jediné báze zvolíš:", "options": ["Agarosu", "Polyakrylamid (PAGE)", "2D gel", "IEF"], "answer": 1, "explain": "Jemná síť PAGE dává nejvyšší rozlišení."},
+    {"q": "Spoty z 2D gelu se identifikují pomocí:", "options": ["PCR", "Hmotnostní spektrometrie (MALDI-TOF)", "Southern blotu", "EMSA"], "answer": 1, "explain": "Proteomické spoty → MS identifikace."}
+  ],
+  "issues": []
+}

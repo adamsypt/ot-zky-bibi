@@ -8,44 +8,44 @@
         {
           "num": "01",
           "title": "Popište stručně 2 objevy, které byly v posledních letech oceněny NC za chemii/ medicínu a fyziologii",
-          "short": "Popište stručně 2 objevy, které byly v posledních letech oceněny NC za chemii/ medicínu a fyziologii",
+          "short": "2 Nobelovy ceny: CRISPR a mRNA vakcíny",
           "file": "content/mtsb/kapitoly/01-popiste-strucne-2-objevy-ktere-byly-v-poslednich-l.md",
-          "drill": null
+          "drill": "content/mtsb/drill/01.json"
         },
         {
           "num": "02",
           "title": "Stručný popis a použití (příklady) elektromigračních metod",
-          "short": "Stručný popis a použití (příklady) elektromigračních metod",
+          "short": "Elektromigrační metody",
           "file": "content/mtsb/kapitoly/02-strucny-popis-a-pouziti-priklady-elektromigracnich.md",
-          "drill": null
+          "drill": "content/mtsb/drill/02.json"
         },
         {
           "num": "03",
           "title": "Luminiscence – princip a praktické využití",
-          "short": "Luminiscence – princip a praktické využití",
+          "short": "Luminiscence",
           "file": "content/mtsb/kapitoly/03-luminiscence-princip-a-prakticke-vyuziti.md",
-          "drill": null
+          "drill": "content/mtsb/drill/03.json"
         },
         {
           "num": "04",
           "title": "Fluorescence, princip (vlastnosti excitačního a emitovaného záření). Typy přístrojů/ metody využívající fluorescenci",
-          "short": "Fluorescence, princip (vlastnosti excitačního a emitovaného záření). Typy přístrojů/ metody využívající fluorescenci",
+          "short": "Fluorescence a přístroje",
           "file": "content/mtsb/kapitoly/04-fluorescence-princip-vlastnosti-excitacniho-a-emit.md",
-          "drill": null
+          "drill": "content/mtsb/drill/04.json"
         },
         {
           "num": "05",
           "title": "Fluorescence, princip (vlastnosti excitačního a emitovaného záření). GFP protein, Kvantové tečky, FRET, FRAP",
-          "short": "Fluorescence, princip (vlastnosti excitačního a emitovaného záření). GFP protein, Kvantové tečky, FRET, FRAP",
+          "short": "GFP, kvantové tečky, FRET, FRAP",
           "file": "content/mtsb/kapitoly/05-fluorescence-princip-vlastnosti-excitacniho-a-emit.md",
-          "drill": null
+          "drill": "content/mtsb/drill/05.json"
         },
         {
           "num": "06",
           "title": "Hybridizační metody (základní princip), sondy, použití/ metody",
-          "short": "Hybridizační metody (základní princip), sondy, použití/ metody",
+          "short": "Hybridizační metody a sondy",
           "file": "content/mtsb/kapitoly/06-hybridizacni-metody-zakladni-princip-sondy-pouziti.md",
-          "drill": null
+          "drill": "content/mtsb/drill/06.json"
         },
         {
           "num": "07",

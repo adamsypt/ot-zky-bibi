@@ -1,0 +1,30 @@
+{
+  "short": "Hybridizační metody a sondy",
+  "cards": [
+    {"q": "Na čem je založena hybridizace nukleových kyselin?", "a": "Na komplementaritě bází: jednovláknové NK tvoří stabilní duplexy (G-C 3 vodíkové můstky, A-T/A-U 2 můstky)."},
+    {"q": "Jaké jsou dva kroky hybridizace?", "a": "Denaturace (95 °C nebo formamid/NaOH → rozdělení dsDNA) a renaturace/hybridizace (pozvolné chlazení, nasednutí komplementární sondy)."},
+    {"q": "Co je stringence a jak ji zvyšuje teplota?", "a": "Přísnost hybridizace. Vyšší teplota = vyšší specifita (jen dokonale komplementární); nízká teplota → nespecifické vazby."},
+    {"q": "Jak iontová síla a formamid ovlivňují duplex?", "a": "Na⁺ ionty stíní záporný náboj a stabilizují duplex. Formamid snižuje Tm → hybridizace při nižší teplotě bez poškození vzorku."},
+    {"q": "Co je sonda a jaké jsou její typy podle délky?", "a": "Známý značený úsek NK k vyhledání komplementární sekvence. Oligonukleotidové (18–30 bp, SNP), cDNA (stovky–tisíce bp, geny), lokusově specifické (až stovky kb, FISH)."},
+    {"q": "Jaké jsou tři způsoby značení sond?", "a": "Radioaktivní (³²P + autoradiografie), enzymatické/antigenní (digoxigenin/biotin + protilátka s AP/HRP), fluorescenční (FITC, Cy3/5, TaqMan)."},
+    {"q": "Jaké jsou kroky Southern blotu?", "a": "Restrikční štěpení DNA → elektroforéza → transfer na nylon/nitrocelulózu → UV-crosslink → hybridizace se značenou sondou → promytí a detekce."},
+    {"q": "Čím se liší Northern blot od Southern?", "a": "Analyzuje RNA (na denaturujícím formaldehydovém gelu) → hladina transkripce/exprese a velikost mRNA."},
+    {"q": "K čemu slouží FISH a jaké má dva typy preparátů?", "a": "Lokalizace sekvencí přímo v buňkách/chromozomech. Interfázní jádra (rychlá diagnostika bez kultivace) a metafázní chromozomy (přesné mapování)."},
+    {"q": "Jmenuj klinická využití FISH.", "a": "Prenatálně trisomie 21, onkologie amplifikace HER2/neu, translokace BCR-ABL (CML), identifikace patogenů v tkáni."},
+    {"q": "Jak funguje DNA microarray?", "a": "Obrácený blotting: na čipu jsou známé sondy. mRNA ze 2 vzorků → cDNA značená Cy3 (kontrola) a Cy5 (nádor) → hybridizace → sken a poměr intenzit ve spotech."},
+    {"q": "Jak funguje qPCR s TaqMan sondou?", "a": "Sonda (5' fluorofor, 3' zhášeč) nasedne mezi primery; 5'-exonukleáza Taq polymerázy ji během elongace odštěpí → signál úměrný množství produktu."},
+    {"q": "🗣 Vysvětli pojem stringence a jak ji nastavit.", "a": "• Stringence = jak přísně musí být sonda a cíl komplementární.\n• Zvyšuje ji vyšší teplota a nižší iontová síla (méně solí).\n• Snižuje ji nižší teplota, více solí, formamid (sníží Tm).\n• Vysoká stringence = vysoká specifita (jen dokonalá shoda); nízká = i částečné shody, riziko nespecifity."},
+    {"q": "🗣 Porovnej DNA microarray a RNA-Seq.", "a": "• Microarray: hybridizace na předem známé sondy → odhalí jen známé sekvence, levnější.\n• RNA-Seq: sekvenování transkriptomu → odhalí i nové transkripty, isoformy, nekódující RNA.\n• Microarray dává relativní poměry (Cy3/Cy5), RNA-Seq přímé počty.\n• Dnes převažuje RNA-Seq pro objevování nového."}
+  ],
+  "quiz": [
+    {"q": "Pár G-C drží:", "options": ["2 vodíkové můstky", "3 vodíkové můstky", "1 můstek", "Kovalentní vazba"], "answer": 1, "explain": "G-C 3 můstky, A-T/A-U 2 můstky."},
+    {"q": "Vyšší teplota hybridizace znamená:", "options": ["Nižší specifitu", "Vyšší specifitu (stringenci)", "Více nespecifických vazeb", "Žádný vliv"], "answer": 1, "explain": "Vyšší teplota = jen dokonale komplementární vazby."},
+    {"q": "Southern blot analyzuje:", "options": ["DNA", "RNA", "Protein", "Lipidy"], "answer": 0, "explain": "Southern = DNA; Northern = RNA."},
+    {"q": "FISH v interfázních jádrech je výhodná, protože:", "options": ["Nevyžaduje kultivaci do mitózy", "Je zdarma", "Nepotřebuje sondu", "Detekuje proteiny"], "answer": 0, "explain": "Zkracuje diagnostiku z týdnů na hodiny."},
+    {"q": "V DNA microarray jsou na čipu fixovány:", "options": ["Vzorky pacienta", "Známé sondy", "Protilátky", "Enzymy"], "answer": 1, "explain": "Obrácený blotting – na čipu jsou známé sondy."},
+    {"q": "TaqMan sonda uvolní signál díky:", "options": ["Teplotě", "5'-exonukleázové aktivitě Taq polymerázy", "Denaturaci", "UV světlu"], "answer": 1, "explain": "Odštěpení fluoroforu od zhášeče během elongace."},
+    {"q": "Fúzní gen BCR-ABL (CML) se detekuje metodou:", "options": ["Western blot", "FISH", "SDS-PAGE", "ELISA"], "answer": 1, "explain": "FISH detekuje translokace a fúzní geny."},
+    {"q": "Digoxigenin (DIG) je příklad značení:", "options": ["Radioaktivního", "Enzymatického/antigenního", "Fluorescenčního přímého", "Žádného"], "answer": 1, "explain": "DIG/biotin se detekují protilátkou s AP/HRP."}
+  ],
+  "issues": []
+}

@@ -1,0 +1,28 @@
+{
+  "short": "Fluorescence a přístroje",
+  "cards": [
+    {"q": "Co je fluorescence?", "a": "Podtyp fotoluminiscence – vyzáření světla fluoroforem po absorpci elektromagnetického záření."},
+    {"q": "Jaké jsou tři fáze fluorescence a jejich časy?", "a": "Absorpce (~10⁻¹⁵ s, S0→S1/S2), nezářivý přechod (vibrační relaxace, část energie jako teplo), emise (~10⁻⁹–10⁻⁸ s, S1→S0 za vyzáření fotonu)."},
+    {"q": "Proč je důležitý dostatečně velký Stokesův posuv v přístroji?", "a": "Umožňuje technicky oddělit excitační světlo od emitovaného pomocí filtrů a dikroického zrcadla."},
+    {"q": "Jak funguje epifluorescenční mikroskop?", "a": "Excitační světlo přes excitační filtr se odrazí od dikroického zrcadla na vzorek; delší emise projde zrcadlem a emisním filtrem do kamery/okuláru."},
+    {"q": "Čím se liší konfokální mikroskop (CLSM)?", "a": "Bodová laserová excitace + pinhole (clona) v konfokální rovině blokuje světlo mimo zaostření → tenké optické řezy a 3D rekonstrukce."},
+    {"q": "Co měří a umí FACS?", "a": "Multiparametrická analýza jednotlivých buněk v proudu: FSC (velikost), SSC (granularita), fluorescence; navíc fyzické třídění buněk podle náboje."},
+    {"q": "K čemu slouží plate reader a microarray skener?", "a": "Plate reader: vysokokapacitní měření fluorescence v 96/384 jamkách. Microarray skener: detekce kanálů (Cy3/Cy5) na čipech pro profilování exprese."},
+    {"q": "K čemu slouží metoda FISH?", "a": "Fluorescenčně značené DNA sondy detekují chromozomální aberace (trisomie 21, translokace) v interfázních jádrech i metafázi."},
+    {"q": "Co měří FRAP a jak?", "a": "Mobilitu/difúzi proteinů: vybělí se oblast laserem a měří se rychlost obnovy fluorescence z okolí → difúzní koeficient, mobilní/imobilní frakce (např. Rab5a)."},
+    {"q": "Jak funguje viabilitní esej s resazurinem (AlamarBlue)?", "a": "Modrý nefluoreskující resazurin se v živých buňkách redukuje (NADH/NADPH) na růžový fluoreskující resorufin (560/590 nm)."},
+    {"q": "🗣 Porovnej epifluorescenční a konfokální mikroskop.", "a": "• Epifluorescenční: osvětlí celý vzorek, rychlé, ale zachytí i rozostřené světlo (horší kontrast do hloubky).\n• Konfokální: bodová laserová excitace + pinhole vyřadí světlo mimo rovinu zaostření.\n• Výsledek: tenké optické řezy a 3D rekonstrukce, lepší kontrast.\n• Cena: pomalejší skenování, dražší, riziko bleachingu."},
+    {"q": "🗣 Jak vybrat mezi organickým barvivem, GFP a kvantovou tečkou?", "a": "• Organická barviva (FITC, Alexa): malá, minimální narušení funkce, ale podléhají bleachingu.\n• GFP: genetická fúze v živé buňce, ale ~27 kDa a potřeba O2.\n• Kvantové tečky: extrémně photostabilní, barva dle velikosti, ale nutná biokonjugace."}
+  ],
+  "quiz": [
+    {"q": "Pinhole (detekční clona) je klíčová součást:", "options": ["Epifluorescenčního mikroskopu", "Konfokálního mikroskopu (CLSM)", "FACS", "Plate readeru"], "answer": 1, "explain": "Pinhole blokuje rozostřené světlo → optické řezy."},
+    {"q": "FSC a SSC jsou parametry měřené na:", "options": ["FISH", "FACS / průtokovém cytometru", "FRAP", "Western blotu"], "answer": 1, "explain": "FSC = velikost, SSC = granularita buňky."},
+    {"q": "FRAP slouží k měření:", "options": ["Interakce dvou molekul", "Mobility/difúze proteinů", "Hmotnosti proteinu", "Sekvence DNA"], "answer": 1, "explain": "Obnova po vybělení udává difúzi a mobilní frakci."},
+    {"q": "Dikroické zrcadlo v mikroskopu slouží k:", "options": ["Zvětšení obrazu", "Oddělení excitačního a emisního světla", "Chlazení vzorku", "Třídění buněk"], "answer": 1, "explain": "Odráží excitaci, propouští delší emisi."},
+    {"q": "FISH se používá k detekci:", "options": ["Hladiny proteinů", "Chromozomálních aberací (např. trisomie 21)", "Mitochondriálního potenciálu", "ATP"], "answer": 1, "explain": "Fluorescenční sondy lokalizují sekvence na chromozomech."},
+    {"q": "Resorufin (produkt resazurinu) vzniká redukcí v:", "options": ["Mrtvých buňkách", "Živých metabolicky aktivních buňkách", "Pufru bez buněk", "Jádru"], "answer": 1, "explain": "Redukce závislá na NADH/NADPH živých buněk."},
+    {"q": "Microarray skener typicky detekuje kanály:", "options": ["Cy3 a Cy5", "DAPI a Hoechst", "FSC a SSC", "32P"], "answer": 0, "explain": "Cy3 (zelená) a Cy5 (červená) pro profilování exprese."},
+    {"q": "Emise fluorescence trvá řádově:", "options": ["10⁻¹⁵ s", "10⁻⁹–10⁻⁸ s", "sekundy", "minuty"], "answer": 1, "explain": "Absorpce ~10⁻¹⁵ s, emise ~10⁻⁹–10⁻⁸ s."}
+  ],
+  "issues": []
+}

@@ -1,0 +1,30 @@
+{
+  "short": "GFP, kvantové tečky, FRET, FRAP",
+  "cards": [
+    {"q": "Kdo, kdy a z čeho izoloval GFP?", "a": "Osamu Shimomura, 1961, z medúzy Aequorea victoria – jako vedlejší produkt při výzkumu fotoproteinu Aequorinu."},
+    {"q": "Jak funguje bioluminiscenční přenos v medúze?", "a": "Aequorin po vazbě Ca²⁺ emituje modré světlo (470 nm), jehož energie se bezradiačně přenese na GFP, který vyzáří zelené světlo (508 nm)."},
+    {"q": "Čím je chromofor GFP unikátní?", "a": "Vzniká autokatalytickou cyklizací a dehydrogenací přímo ze sekvence Ser65-Tyr66-Gly67 uvnitř beta-barelu, bez vnějších enzymů či kofaktorů."},
+    {"q": "Jaký byl přínos Chalfieho a Tsiena k GFP?", "a": "Chalfie vnesl GFP do E. coli a C. elegans (univerzální in vivo marker). Tsien objasnil zrání chromoforu a vytvořil barevné varianty (YFP, CFP, BFP, mCherry) a FRET biosenzory."},
+    {"q": "Jaké jsou limity GFP?", "a": "~27 kDa (může stéricky bránit funkci fúze), možná toxicita/ROS a hlavně potřeba O2 pro zrání chromoforu (nefunguje anaerobně – alternativa FAST tag)."},
+    {"q": "Z čeho jsou kvantové tečky a jakou mají velikost?", "a": "Anorganické polovodičové nanočástice 2–10 nm (CdSe, CdTe, InP…), NC za chemii 2023 (Bawendi, Brus, Ekimov)."},
+    {"q": "Jaké mají kvantové tečky absorpční a emisní spektrum?", "a": "Široké absorpční (excitace libovolným kratším světlem) a velmi úzké symetrické emisní spektrum závislé striktně na velikosti."},
+    {"q": "Jaká je hlavní výhoda kvantových teček?", "a": "Vysoká intenzita a photostabilita (odolnost proti bleachingu). Využití: multiplexové zobrazení, cílená diagnostika nádorů (např. aptamer na MUC1)."},
+    {"q": "Co je FRET a co ho spouští?", "a": "Bezradiační přenos energie z donoru na akceptor při vzdálenosti <10 nm a překryvu emise donoru s absorpcí akceptoru → zhasne donor, září akceptor."},
+    {"q": "Jak funguje FRET biosenzor?", "a": "Donor a akceptor (CFP/YFP) spojené senzitivní doménou; vazba ligandu/reakce změní konformaci → přiblíží/oddálí fluorofory → změna FRET signálu."},
+    {"q": "Jaké jsou tři kroky FRAP?", "a": "1) Změření výchozí fluorescence v ROI, 2) vybělení oblasti intenzivním laserem (signál k nule), 3) měření obnovy fluorescence lateralní difúzí z okolí."},
+    {"q": "Co ukazuje FRAP u Rab5a Q79L vs. WT?", "a": "Konstitutivně aktivní Rab5a Q79L vs. wild-type: vyšší rychlost obnovy = dynamičtější výměna proteinu mezi membránou endozomu a cytosolem."},
+    {"q": "🗣 Porovnej FRET a FRAP.", "a": "• FRET měří prostorovou blízkost/interakci dvou molekul (<10 nm) – donor a akceptor.\n• FRAP měří pohyb, difúzi a mobilitu jedné populace molekul v čase.\n• FRET → interakce a konformační změny; FRAP → dynamika a výměna proteinu.\n• Oba využívají fluorescenci, ale ptají se na jinou otázku (kdo s kým vs. jak rychle se pohybuje)."},
+    {"q": "🗣 Porovnej GFP a kvantové tečky.", "a": "• GFP: geneticky kódovaný, fúze s proteinem v živé buňce; podléhá bleachingu, potřebuje O2, ~27 kDa.\n• Kvantové tečky: anorganické, extrémně photostabilní, barva dle velikosti (kvantové uvěznění), široká excitace/úzká emise.\n• QDs vyžadují chemickou biokonjugaci, hůře se dostávají dovnitř buňky.\n• Volba: GFP pro živé fúze, QDs pro dlouhé a multiplexové zobrazení."}
+  ],
+  "quiz": [
+    {"q": "Chromofor GFP vzniká:", "options": ["Navázáním vnějšího fluoroforu", "Autokatalyticky z Ser-Tyr-Gly bez enzymů", "Jen za přítomnosti luciferinu", "Fosforylací"], "answer": 1, "explain": "Autokatalytická cyklizace Ser65-Tyr66-Gly67 (ale potřebuje O2)."},
+    {"q": "GFP ke zrání chromoforu vyžaduje:", "options": ["ATP", "Molekulární kyslík O2", "Ca²⁺", "Luciferázu"], "answer": 1, "explain": "Bez O2 chromofor nezraje – proto anaerobně selhává."},
+    {"q": "Barvu emise kvantové tečky určuje:", "options": ["Chemické složení pufru", "Fyzická velikost (kvantové uvěznění)", "pH", "Teplota"], "answer": 1, "explain": "Menší QD modré, větší červené."},
+    {"q": "Podmínkou FRET je:", "options": ["Vzdálenost <10 nm a překryv spekter", "Kovalentní vazba", "Vysoká teplota", "Přítomnost O2"], "answer": 0, "explain": "Bezradiační přenos vyžaduje blízkost a spektrální překryv."},
+    {"q": "Při FRET fluorescence donoru:", "options": ["Roste", "Klesá (zháší se)", "Nemění se", "Zmizí navždy"], "answer": 1, "explain": "Energie přechází na akceptor → donor zháší, akceptor září."},
+    {"q": "FRAP měří:", "options": ["Interakci proteinů", "Difúzi/mobilitu proteinů", "Sekvenci", "Hmotnost"], "answer": 1, "explain": "Obnova fluorescence po vybělení udává difúzi."},
+    {"q": "Barevné varianty GFP (YFP, mCherry) vytvořil:", "options": ["Shimomura", "Chalfie", "Tsien", "Karikó"], "answer": 2, "explain": "Roger Tsien – mutace a FRET biosenzory."},
+    {"q": "Kvantové tečky mají emisní spektrum:", "options": ["Široké a nesymetrické", "Úzké a symetrické", "Žádné", "Stejné jako GFP"], "answer": 1, "explain": "Úzká symetrická emise, široká absorpce."}
+  ],
+  "issues": []
+}
