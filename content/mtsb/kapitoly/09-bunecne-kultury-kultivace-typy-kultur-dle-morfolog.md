@@ -58,29 +58,13 @@ Morfologie buněčné kultury popisuje prostorové uspořádání buněk, jejich
 
 ### B. 3D buněčné kultury (Sféroidy a Organoidy)
 
-3D kultury obnovují prostorovou strukturu tkáně, umožňují tvorbu přirozené extracelulární matrice a věrněji simulují difúzní bariéry pro kyslík, živiny i testovaná léčiva.
+3D kultury obnovují prostorovou strukturu tkáně a difúzní bariéry pro kyslík, živiny i léčiva. Dvě hlavní kategorie:
 
-1.  **Nádorové a buněčné sféroidy:**
+1.  **Sféroidy** – kulovité shluky buněk (např. metodou visuté kapky); u průměru >200 µm vzniká zónování: proliferující periferie, quiescentní zóna a **nekrotické jádro** (napodobuje avaskulární nádor).
 
-    - **Podstata:** Jednoduché kulovité shluky (agregáty) jednoho nebo více typů buněk připravené např. metodou visuté kapky (*hanging drop*) nebo na površích zabraňujících adhezi.
+2.  **Organoidy** – složité **samoorganizující se** mini-orgány z kmenových buněk (**PDOs** z biopsií / **iPSC**) v matrici Matrigel; zachovávají architekturu i funkci původní tkáně.
 
-    - **Morfologické zónování sféroidu:**
-
-      - **Periferní zóna:** Vnější vrstva vysoce proliferujících buněk s dostatkem kyslíku a živin.
-
-      - **Mezilehlá (quiescentní) zóna:** Buňky v klidové fázi buněčného cyklu.
-
-      - **Vnitřní nekrotické jádro:** Vniká v důsledku nedostatečné difúze kyslíku a živin u sféroidů o průměru \>200 µm což věrně simuluje microprostředí avaskulárních nádorů *in vivo*.
-
-2.  **Organoidy:**
-
-    - **Podstata:** Složité, organově specifické 3D tkáňové kultury schopné **samoorganizace (*self-organization*)**.
-
-    - **Zdroj buněk:** Připravují se z dospělých kmenových buněk získaných z tkáňových biopsií pacientů (**PDOs** – *Patient-Derived Organoids*) nebo z indukovaných pluripotentních kmenových buněk (**iPSC**).
-
-    - **Kultivační matrice:** Buňky se suspendují v hydrogelové matrici (např. Matrigel) s přídavkem specifických růstových faktorů (tzv. *niche factors*).
-
-    - **Vlastnosti:** Tvoří mikroskopické verze reálných orgánů (mini-guts, mini-livers, mini-brains), které obsahují více diferencovaných buněčných typů (epitelové i mezenchymální) a zachovávají si architektonické i funkční vlastnosti materské tkáně.
+> Podrobné srovnání 2D vs. 3D, výhody/nevýhody a aplikace → **viz ot. 10**.
 
 ### 3. Srovnávací přehled: 2D vs. 3D kultivační modely
 

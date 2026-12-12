@@ -58,47 +58,20 @@ Do vzorku se přidávají umělé fluorofory:
 
     - Anorganické nanočástice (Nobelova cena 2023 – Bawendi, Brus, Ekimov). Vzhledem k efektu **kvantového uvěznění (quantum confinement)** určuje jejich fyzická velikost emisní vlnovou délku: **menší nanočástice (2 nm) emitují modré světlo (vyšší energie), větší (7 nm) červené světlo**. Vynikají vysokou intenzitou a odolností vůči photobleachingu; lze je konjugovat s ligandy pro *in vivo* cílení nádorů.
 
-4.  **Pokročilé specializované Tagy z přednášek (Příklady do debaty):**
+4.  **Pokročilé specializované tagy:**
 
-    - **FAST Tag (*Fluorescence-Activating and Absorption-Shifting Tag*):** Malý genetický tag (~14 kDa odvozený z PYP), který reverzibilně váže membránově permeabilní syntetické fluorogeny (deriváty HBR). Umožňuje dynamické přepínání fluorescence a funguje i v **anaerobním prostředí** (na rozdíl od GFP, který vyžaduje O2.
+    - **FAST Tag** – malý genetický tag (~14 kDa z PYP) reverzibilně vážící syntetické fluorogeny; funguje i v **anaerobním prostředí** (na rozdíl od GFP vyžadujícího O2).
 
-    - **SunTag a MoonTag:** Peptidové pole (multimerizované epitopy) zařazené do sekvence cílového proteinu. V buňce se na ně váží specifické jednovláknové protilátky (scFv nebo nanobodies) fúzované s GFP. Zajišťují **masivní zesílení signálu**, což umožňuje sledovat translaci **jediných molekul mRNA v reálném čase**.
+    - **SunTag / MoonTag** (zesílení signálu scFv/nanobody-GFP) a **MS2/MCP** (značení RNA) → sledování translace a transkripce jednotlivých molekul. *(detailně → ot. 22)*
 
-    - **MS2 / MCP systém:** Sekvence tvořící RNA vlásenky (MS2 loops), na které se vysoce specificky váže obalový protein fága MS2 (MCP) fúzovaný s GFP. Slouží k vizualizaci a sledování **transkripce jediné molekuly RNA** v živé buňce.
+### 5. Praktické využití luminiscence (přehled – detaily v dalších otázkách)
 
-### 5. Praktické využití luminiscence v MTSB
-
-- **FRET (Förstrův rezonanční přenos energie):**
-
-  - Nekovalenční, bezradiační přenos energie z donorového fluoroforu na akceptorový při jejich těsné prostorové blízkosti (\<10 nm). Vyžaduje překryv emisního spektra donoru s absorpčním spektrem akceptoru.
-
-  - *Využití:* Studium protein-proteinových interakcí, konformačních změn a FRET biosenzorů v živých buňkách.
-
-  - **TR-FRET (Time-Resolved FRET):** Využívá cheláty lanthanoidů (např. Terbium) s dlouhou dobou života emise; měření probíhá s časovým zpožděním po excitačním pulzu, čímž se **způsobí kompletní eliminace autofluorescence pozadí**.
-
-- **Bioluminiscenční a viabilitní eseje (Cytotoxicita):**
-
-  - **RealTime-Glo MT:** Buněčně permeabilní pro-substrát (pro-furimazin) je živými metabolicky aktivními buňkami redukován na furimazin. Ten je po uvolnění do média zpracován dodanou **NanoLuc luciferázou** za vzniku bioluminiscence úměrné počtu živých buněk (umožňuje kontinuální měření až 72 h).
-
-  - **Resazurin (Alamar Blue):** Nefluorescenční modrý resazurin je redukován závisle na NADH/NADPH na růžový **resorufin**, který silně fluoreskuje 560<sub>Ex</sub>/590<sub>Em</sub> nm.
-
-  - **CellTiter-Fluor:** Detekuje proteázovou aktivitu živých buněk odštěpením zhášeče z GF-AFC dipeptidu.
-
-- **Měření mitochondriálního membránového potenciálu** Δψ**:**
-
-  - Lipofilní kationtové sondy akumulující se v matrici funkčních mitochondrií úměrně potenciálu (-150 mV).
-
-  - **JC-1:** Při vysokém potenciálu tvoří **J-agregáty** (červená fluorescence); při depolarizaci se uvolňuje do cytosolu jako monomer (zelená fluorescence) – pokles poměru Č/Z značí depolarizaci a apoptózu. Další sondy: TMRM, TMRE, Rhodamin 123.
-
-- **Fluorescenční hybridizace *in situ* (FISH) a qPCR:**
-
-  - Využití fluorescenčně značených DNA/RNA sond k lokální detekci chromozomálních aberací (např. trisomie 21), mutací či patogenů v jádře.
-
-  - **TaqMan sondy:** Hydrolyzační sondy se zhášečem (quencher) na 3' konci a fluoroforem na 5' konci; 5' exonukleázová aktivita Taq polymerázy při PCR sondu odštěpí a uvolní fluorescenční signál.
-
-- **Průtoková cytometrie a mikroskopie:**
-
-  - Kvantifikace povrchových a vnitrobuněčných znaků, třídění buněk (FACS), imunofluorescence, DNA microarrays.
+- **FRET / TR-FRET** – přenos energie donor→akceptor na <10 nm; interakce a konformace proteinů. *(→ ot. 5)*
+- **Bioluminiscenční eseje** – RealTime-Glo (NanoLuc + furimazin), reporterové eseje s luciferázou, BRET. *(→ ot. 7)*
+- **Viabilitní eseje** – resazurin→resorufin, CellTiter-Fluor. *(→ ot. 11)*
+- **Membránový potenciál mitochondrií** – **JC-1** (červené J-agregáty ↔ zelený monomer při depolarizaci), TMRM, Rhodamin 123.
+- **FISH a qPCR s TaqMan sondou** – detekce aberací a kvantifikace DNA. *(→ ot. 6)*
+- **Průtoková cytometrie / FACS, imunofluorescence, microarrays** *(→ ot. 4)*
 
 ### 💬 Tipy pro vědeckou debatu u kolokvia
 

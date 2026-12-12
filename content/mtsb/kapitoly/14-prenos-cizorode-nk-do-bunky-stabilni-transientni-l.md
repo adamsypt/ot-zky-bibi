@@ -1,28 +1,10 @@
 # Přenos cizorodé NK do buňky, stabilní/ transientní linie, biopharming
 
-### 1. Důvody pro přenos cizorodé NK a přehled technik
+### 1. Kontext (stručně)
 
-Vnášení exogenní DNA nebo RNA do eukaryotických buněk je základním nástrojem funkční genomiky a biomedicíny.
+> Důvody přenosu NK a kompletní přehled technik (biochemické, fyzikální, virální) → **viz ot. 13**; srovnání lipofekce vs. viry → **viz ot. 15**.
 
-**Hlavní důvody přenosu:**
-
-1.  **Over-exprese:** Zesílení exprese sledovaného genu.
-
-2.  **Silencing (Knockdown):** Potlačení exprese genu pomocí RNA interference (siRNA, shRNA, miRNA).
-
-3.  **Exprese reportérového konstruktu:** Studium aktivity promotorů (např. luciferázový reportér).
-
-4.  **Exprese fúzních proteinů:** Sledování lokalizace pomocí fluorescenčních tagů (GFP a jeho varianty).
-
-5.  **Exprese mutantních proteinů:** Funkční studie konstitutivně aktivních nebo dominantně-negativních mutací.
-
-**Přehled metodik přenosu:**
-
-- **Biochemické metody:** DEAE-dextran (polykationtový polymer, nevhodný pro stabilní transfekci), Kalcium-fosfátová metoda (sraženina CaCl2 a Na3PO4, velmi levná pro transientní i stabilní expresi) a **Lipofekce** (syntetické analogie fosfolipidů enkapsulující NK do lipozomů, vysoká účinnost pro DNA, RNA, siRNA i YAC).
-
-- **Fyzikální metody:** **Elektroporace** (elektrické impulsy vytvářející dočasné póry v membráně), **Nucleofection** (*Amaxa Nucleofector* doručující NK přímo do jádra), **Mikroinjekce** (přímé vpravení do embryonálních kmenových buněk či oocytů), **Biolistické nastřelování (Gene gun)** a **MATra** (*Magnet Assisted Transfection* využívající magnetické nanočástice *MagTag* v magnetickém poli).
-
-- **Virální metody (Transdukce):** Využití rekombinantních virů (lentiviry, adenoviry, AAV); NK se nejprve zabalí do virálních částic v balicích liniích (např. HEK293T). Sice mají vysokou účinnost doručení přímo do jádra, ale příprava je pracná a kapacita vektoru je omezená (např. u AAV max. cca 4,5 kb).
+Tato otázka se soustředí na **typy linií** (transientní vs. stabilní, selekce, linearizace vektoru) a na **biopharming**.
 
 ### 2. Transientní vs. Stabilní transfekce
 

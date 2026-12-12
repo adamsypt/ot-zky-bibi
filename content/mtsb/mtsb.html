@@ -187,31 +187,14 @@ cílové místo na DNA pouze v přítomnosti specifického sousedního motivu
 dochází k vytvoření dvouřetězcového zlomu (DSB – <em>double-strand
 break</em>).</p></li>
 </ul>
-<p><strong>Opravné dráhy buňky a typy modifikací</strong></p>
-<ol type="1">
-<li><p><strong>NHEJ</strong> (<em>Non-Homologous End Joining</em>):
-Dráha nehomologního spojování konců je náchylná k chybám. Zavádí náhodné
-inzerce nebo delece (<em>indely</em>), což způsobuje posun čtecího rámce
-(<em>frameshift</em>) a tvorbu předčasného stop kodonu → slouží k
-genovému knockoutu.</p></li>
-<li><p><strong>HR (<em>Homologous Recombination</em></strong>): V
-přítomnosti dodané donorní DNA probíhá přesná homologní rekombinace →
-umožňuje cílenou vložku genů (knock-in) nebo opravu mutací.</p></li>
-<li><p>Pokročilé varianty (bez tvorby DSB):</p>
-<ul>
-<li><p><strong>dCas9 (<em>dead Cas9</em></strong>): Katalyticky
-inaktivovaná verze Cas9, která nezpůsobuje zlomy, ale slouží jako cílící
-modul. Fúzuje se s transkripčními aktivátory (CRISPRa – např. VP64) nebo
-represory (CRISPRi – např. KRAB), či epigenetickými efektory (DNMT3A,
-Tet1, p300) k modulaci exprese či metylace.</p></li>
-<li><p><strong>Base Editors</strong>: Fúze Cas9 nickázy (nCas9) s
-cytidin deaminázou umožňuje přímou konverzi báze C na T bez vzniku
-DSB.</p></li>
-<li><p><strong>Prime Editors</strong>: Fúze nCas9 s reverzní
-transkriptázou a speciální pegRNA zprostředkovává precizní inzerce,
-delece či substituce.</p></li>
-</ul></li>
-</ol>
+<p><strong>Opravné dráhy a modifikace (stručně):</strong> vzniklý DSB
+buňka opraví buď <strong>NHEJ</strong> (chybová → indely → knockout),
+nebo <strong>HDR</strong> s donorní DNA (přesný knock-in / oprava).
+Varianty bez zlomu: <strong>dCas9</strong> (CRISPRi/a),
+<strong>base</strong> a <strong>prime editory</strong>.</p>
+<blockquote>
+<p>Podrobně reparace → ot. 17, modifikace → ot. 20.</p>
+</blockquote>
 <p><strong>Biomedicínské aplikace a etika pro diskuzi</strong></p>
 <ul>
 <li><p>Terapeutické využití: Cílené oprava monogenních onemocnění –
@@ -593,85 +576,37 @@ energie), větší (7 nm) červené světlo</strong>. Vynikají vysokou
 intenzitou a odolností vůči photobleachingu; lze je konjugovat s ligandy
 pro <em>in vivo</em> cílení nádorů.</li>
 </ul></li>
-<li><p><strong>Pokročilé specializované Tagy z přednášek (Příklady do
-debaty):</strong></p>
+<li><p><strong>Pokročilé specializované tagy:</strong></p>
 <ul>
-<li><p><strong>FAST Tag (<em>Fluorescence-Activating and
-Absorption-Shifting Tag</em>):</strong> Malý genetický tag (~14 kDa
-odvozený z PYP), který reverzibilně váže membránově permeabilní
-syntetické fluorogeny (deriváty HBR). Umožňuje dynamické přepínání
-fluorescence a funguje i v <strong>anaerobním prostředí</strong> (na
-rozdíl od GFP, který vyžaduje O2.</p></li>
-<li><p><strong>SunTag a MoonTag:</strong> Peptidové pole
-(multimerizované epitopy) zařazené do sekvence cílového proteinu. V
-buňce se na ně váží specifické jednovláknové protilátky (scFv nebo
-nanobodies) fúzované s GFP. Zajišťují <strong>masivní zesílení
-signálu</strong>, což umožňuje sledovat translaci <strong>jediných
-molekul mRNA v reálném čase</strong>.</p></li>
-<li><p><strong>MS2 / MCP systém:</strong> Sekvence tvořící RNA vlásenky
-(MS2 loops), na které se vysoce specificky váže obalový protein fága MS2
-(MCP) fúzovaný s GFP. Slouží k vizualizaci a sledování
-<strong>transkripce jediné molekuly RNA</strong> v živé buňce.</p></li>
+<li><p><strong>FAST Tag</strong> – malý genetický tag (~14 kDa z PYP)
+reverzibilně vážící syntetické fluorogeny; funguje i v
+<strong>anaerobním prostředí</strong> (na rozdíl od GFP vyžadujícího
+O2).</p></li>
+<li><p><strong>SunTag / MoonTag</strong> (zesílení signálu
+scFv/nanobody-GFP) a <strong>MS2/MCP</strong> (značení RNA) → sledování
+translace a transkripce jednotlivých molekul. <em>(detailně → ot.
+22)</em></p></li>
 </ul></li>
 </ol>
-<h3 id="praktické-využití-luminiscence-v-mtsb">5. Praktické využití
-luminiscence v MTSB</h3>
+<h3
+id="praktické-využití-luminiscence-přehled-detaily-v-dalších-otázkách">5.
+Praktické využití luminiscence (přehled – detaily v dalších
+otázkách)</h3>
 <ul>
-<li><p><strong>FRET (Förstrův rezonanční přenos energie):</strong></p>
-<ul>
-<li><p>Nekovalenční, bezradiační přenos energie z donorového fluoroforu
-na akceptorový při jejich těsné prostorové blízkosti (&lt;10 nm).
-Vyžaduje překryv emisního spektra donoru s absorpčním spektrem
-akceptoru.</p></li>
-<li><p><em>Využití:</em> Studium protein-proteinových interakcí,
-konformačních změn a FRET biosenzorů v živých buňkách.</p></li>
-<li><p><strong>TR-FRET (Time-Resolved FRET):</strong> Využívá cheláty
-lanthanoidů (např. Terbium) s dlouhou dobou života emise; měření probíhá
-s časovým zpožděním po excitačním pulzu, čímž se <strong>způsobí
-kompletní eliminace autofluorescence pozadí</strong>.</p></li>
-</ul></li>
-<li><p><strong>Bioluminiscenční a viabilitní eseje
-(Cytotoxicita):</strong></p>
-<ul>
-<li><p><strong>RealTime-Glo MT:</strong> Buněčně permeabilní
-pro-substrát (pro-furimazin) je živými metabolicky aktivními buňkami
-redukován na furimazin. Ten je po uvolnění do média zpracován dodanou
-<strong>NanoLuc luciferázou</strong> za vzniku bioluminiscence úměrné
-počtu živých buněk (umožňuje kontinuální měření až 72 h).</p></li>
-<li><p><strong>Resazurin (Alamar Blue):</strong> Nefluorescenční modrý
-resazurin je redukován závisle na NADH/NADPH na růžový
-<strong>resorufin</strong>, který silně fluoreskuje
-560<sub>Ex</sub>/590<sub>Em</sub> nm.</p></li>
-<li><p><strong>CellTiter-Fluor:</strong> Detekuje proteázovou aktivitu
-živých buněk odštěpením zhášeče z GF-AFC dipeptidu.</p></li>
-</ul></li>
-<li><p><strong>Měření mitochondriálního membránového potenciálu</strong>
-Δψ<strong>:</strong></p>
-<ul>
-<li><p>Lipofilní kationtové sondy akumulující se v matrici funkčních
-mitochondrií úměrně potenciálu (-150 mV).</p></li>
-<li><p><strong>JC-1:</strong> Při vysokém potenciálu tvoří
-<strong>J-agregáty</strong> (červená fluorescence); při depolarizaci se
-uvolňuje do cytosolu jako monomer (zelená fluorescence) – pokles poměru
-Č/Z značí depolarizaci a apoptózu. Další sondy: TMRM, TMRE, Rhodamin
-123.</p></li>
-</ul></li>
-<li><p><strong>Fluorescenční hybridizace <em>in situ</em> (FISH) a
-qPCR:</strong></p>
-<ul>
-<li><p>Využití fluorescenčně značených DNA/RNA sond k lokální detekci
-chromozomálních aberací (např. trisomie 21), mutací či patogenů v
-jádře.</p></li>
-<li><p><strong>TaqMan sondy:</strong> Hydrolyzační sondy se zhášečem
-(quencher) na 3’ konci a fluoroforem na 5’ konci; 5’ exonukleázová
-aktivita Taq polymerázy při PCR sondu odštěpí a uvolní fluorescenční
-signál.</p></li>
-</ul></li>
-<li><p><strong>Průtoková cytometrie a mikroskopie:</strong></p>
-<ul>
-<li>Kvantifikace povrchových a vnitrobuněčných znaků, třídění buněk
-(FACS), imunofluorescence, DNA microarrays.</li>
-</ul></li>
+<li><strong>FRET / TR-FRET</strong> – přenos energie donor→akceptor na
+&lt;10 nm; interakce a konformace proteinů. <em>(→ ot. 5)</em></li>
+<li><strong>Bioluminiscenční eseje</strong> – RealTime-Glo (NanoLuc +
+furimazin), reporterové eseje s luciferázou, BRET. <em>(→ ot.
+7)</em></li>
+<li><strong>Viabilitní eseje</strong> – resazurin→resorufin,
+CellTiter-Fluor. <em>(→ ot. 11)</em></li>
+<li><strong>Membránový potenciál mitochondrií</strong> –
+<strong>JC-1</strong> (červené J-agregáty ↔︎ zelený monomer při
+depolarizaci), TMRM, Rhodamin 123.</li>
+<li><strong>FISH a qPCR s TaqMan sondou</strong> – detekce aberací a
+kvantifikace DNA. <em>(→ ot. 6)</em></li>
+<li><strong>Průtoková cytometrie / FACS, imunofluorescence,
+microarrays</strong> <em>(→ ot. 4)</em></li>
 </ul>
 <h3 id="tipy-pro-vědeckou-debatu-u-kolokvia">💬 Tipy pro vědeckou debatu
 u kolokvia</h3>
@@ -776,123 +711,49 @@ spekter nebo doby života emise v 96/384-jamkových destičkách.</p>
 rozlišením pro detekci dvou nebo více fluorescenčních kanálů (nejčastěji
 <strong>Cy3</strong> a <strong>Cy5</strong>) na skleněných čipech pro
 celogenomové profilování exprese.</p>
-<h3 id="přehled-metod-využívajících-fluorescenci-v-mtsb">3. Přehled
-metod využívajících fluorescenci v MTSB</h3>
-<p>Fluorescenční metody tvoří základ moderní buněčné biologie a
-diagnostiky:</p>
-<p><strong>A. Hybridizační metody a genomika</strong></p>
+<h3
+id="přehled-metod-využívajících-fluorescenci-přehled-detaily-v-dalších-otázkách">3.
+Přehled metod využívajících fluorescenci (přehled – detaily v dalších
+otázkách)</h3>
 <ul>
-<li><p><strong>FISH (Fluorescenční hybridizace <em>in
-situ</em>):</strong> Využívá fluorescenčně značené DNA sondy
-komplementární k cílovým sekvencím na chromozomech. Slouží k
-identifikaci chromozomálních aberací (např. trisomie 21 u Downova
-syndromu, translokace v onkologii) v interfázních jádrech i metafázních
-chromozomech.</p></li>
-<li><p><strong>qPCR s TaqMan hydrolyzačními sondami:</strong> Dvojitě
-značené oligonukleotidové sondy se zhášečem (quencher) na 3’ konci a
-fluoroforem na 5’ konci. Při syntéze nového vlákna 5’ exonukleázová
-aktivita Taq polymerázy odštěpí fluorofor od zhášeče, čímž vznikne
-fluorescenční signál úměrný množství amplifikované DNA v reálném
-čase.</p></li>
-<li><p><strong>DNA Microarrays:</strong> Sledování exprese tisíců genů
-současně hybridizací fluorescenčně značené cDNA na DNA čip.</p></li>
+<li><strong>FISH</strong> – značené DNA sondy na chromozomech; detekce
+aberací (trisomie 21, translokace). <em>(detailně → ot. 6)</em></li>
+<li><strong>qPCR s TaqMan sondou</strong> – 5’ exonukleáza Taq odštěpí
+fluorofor od zhášeče, signál v reálném čase. <em>(→ ot. 6)</em></li>
+<li><strong>DNA microarrays</strong> – exprese tisíců genů současně,
+kanály Cy3/Cy5.</li>
+<li><strong>FRET</strong> – bezradiační přenos energie donor→akceptor na
+&lt;10 nm; měří interakce a konformace. <em>(→ ot. 5)</em></li>
+<li><strong>FRAP</strong> – lokální vybělení a měření obnovy
+fluorescence; difúze a mobilita proteinů. <em>(→ ot. 5)</em></li>
+<li><strong>Viabilitní eseje</strong> – resazurin→resorufin,
+CellTiter-Fluor. <em>(→ ot. 11)</em></li>
+<li><strong>Membránový potenciál mitochondrií</strong> – sondy JC-1,
+TMRM, Rhodamin 123. <em>(→ ot. 3)</em></li>
+<li><strong>Vitální barvení DNA</strong> – Hoechst 33258 / DAPI (jádro,
+cyklus, detekce mykoplazmat).</li>
 </ul>
-<p><strong>B. Sledování molecular dynamiky a interakcí</strong></p>
-<ul>
-<li><p><strong>FRET (Förstrův rezonanční přenos energie):</strong>
-Bezradiační přenos energie z donorového fluoroforu na akceptorový při
-jejich těsné blízkosti (&lt;10 nm) a překryvu emisního spektra donoru s
-absorpčním spektrem akceptoru. Slouží ke studiu protein-proteinových
-interakcí, protein-DNA interakcí a konformačních změn
-biosenzorů.</p></li>
-<li><p><strong>TR-FRET (Time-Resolved FRET):</strong> Kombinuje FRET s
-dlouhožijícími fluorofory (cheláty lanthanoidů, např. Terbium). Měření
-probíhá s časovým zpožděním po excitačním pulzu, což kompletně
-<strong>potlačí krátocekou autofluorescenci pozadí</strong>
-vzorku.</p></li>
-<li><p><strong>FRAP (<em>Fluorescence Recovery After
-Photobleaching</em>):</strong> Místní vybělení (photobleaching) označené
-oblasti buňky intenzivním laserovým paprskem a následné měření rychlosti
-obnovy fluorescence v této oblasti. Slouží k určení difúzního
-koeficientu a mebránové mobility proteinů (např. GTPázy
-<strong>Rab5a</strong> na endozomech).</p></li>
-</ul>
-<p><strong>C. Buněčné eseje, cytotoxicita a funkcionalita</strong></p>
-<ul>
-<li><p><strong>Detekce viability buněk metabolickou redukcí (Resazurin /
-AlamarBlue):</strong> Modrý neflluoreskující resazurin je redukován
-závisle na NADH/NADPH v živých buňkách na růžový
-<strong>resorufin</strong>, který silně fluoreskuje
-560<sub>Ex</sub>/590<sub>Em</sub> nm.</p></li>
-<li><p><strong>CellTiter-Fluor Assay:</strong> Detekuje živé buňky
-pomocí permeability substrátu GF-AFC. Specifické proteázy živých buněk
-odštěpí GF dipeptid (zhášeč) a uvolní aminofluorkumarin, jehož
-fluorescence 380–400<sub>Ex</sub>/505<sub>Em</sub> nm značí počet živých
-buněk.</p></li>
-<li><p><strong>Měření mitochondriálního membránového potenciálu
-(</strong>Δψ<strong>):</strong> Lipofilní kationtové sondy akumulované v
-matrici funkčních mitochondrií úměrně potenciálu (-150 mV).</p>
-<ul>
-<li><p><strong>JC-1:</strong> V depolarizovaných mitochondriích zůstává
-jako monomer (zelená fluorescence); v hyperpolarizovaných tvoří
-<strong>J-agregáty</strong> (červená fluorescence).</p></li>
-<li><p><strong>TMRM / TMRE / Rhodamin 123:</strong> Kvantitativní
-lipofilní sondy pro cytometrii a mikroskopii.</p></li>
-</ul></li>
-<li><p><strong>Vitální barvení DNA a kontrola kontaminace:</strong>
-Využití bisbenzimidových barviv <strong>Hoechst 33258 / 34580</strong>
-(permeabilních pro živé buňky) nebo DAPI k detekci buněčného jádra,
-cyklu či kontaminace kultur <strong>mycoplasmami</strong>.</p></li>
-</ul>
-<p><strong>Klíčový bod pro diskusi u kolokvia:</strong></p>
-<p>Při debatě o limitech a výběru fluoroforů je skvělé zdůraznit rozdíl
-mezi <strong>organickými barvivy</strong> (FITC, Alexa Fluor),
-<strong>biologickými GFP tagy</strong> a <strong>anorganickými
-Kvantovými tečkami (Quantum Dots)</strong>. Zatímco organické fluorofory
-podléhají fotostříkání a GFP vyžaduje k zrání kyslík, Kvantové tečky
-díky efektu kvantového uvěznění nabízejí extrémní odolnost vůči
-photobleachingu a širokou excitaci s úzkou emisí odvislou od jejich
-fyzické velikosti (2–10 nm).</p>
+<p><strong>Tip ke kolokviu:</strong> rozlišuj <strong>organická
+barviva</strong> (FITC, Alexa – podléhají photobleachingu), <strong>GFP
+tagy</strong> (genetická fúze, vyžadují O2) a <strong>kvantové
+tečky</strong> (anorganické, fotostabilní, barva dle velikosti).</p>
 <h2
 id="fluorescence-princip-vlastnosti-excitačního-a-emitovaného-záření.-gfp-protein-kvantové-tečky-fret-frap">Fluorescence,
 princip (vlastnosti excitačního a emitovaného záření). GFP protein,
 Kvantové tečky, FRET, FRAP</h2>
-<h3 id="fyzikální-princip-fluorescence-a-vlastnosti-záření-1">1.
-Fyzikální princip fluorescence a vlastnosti záření</h3>
-<p><strong>Fluorescence</strong> je podtypem fotoluminiscence – jedná se
-o vyzařování světla atomem či molekulou (fluoroforem) po předchozím
-pohlcení (absorpci) elektromagnetického záření.</p>
-<p><strong>A. Třífázový proces excitace a emise (Jablonského
-diagram)</strong></p>
-<ol start="4" type="1">
-<li><p><strong>Absorpce (Excitace):</strong> Foton excitačního záření
-dodá energii, která způsobí přechod elektronu ze základního stavu S0 do
-vyššího excitačního stavu S1 nebo S2 během velmi krátkého času
-10<sup>-15</sup> s</p></li>
-<li><p><strong>Nezářivý přechod (Vibrační relaxace):</strong> Elektron
-ve stavu S1 podléhá vnitřní konverzi a vibrační relaxaci na nejnižší
-vibrační hladinu stavu S1.Při tomto ději se část získané energie vyzáří
-ve formě <strong>tepla</strong> do okolního prostředí.</p></li>
-<li><p><strong>Emise:</strong> Elektron se vrací ze stavu S1 zpět do
-základního stavu S0 za vyzáření fotonu fluorescenčního záření
-10<sup>9</sup> až 10<sup>-8</sup> s.</p></li>
-</ol>
-<p><strong>B. Srovnání excitačního a emitovaného záření</strong></p>
-<p><img src="img/image2.png" /></p>
-<ul>
-<li><p><strong>Stokesův zákon:</strong> Vlnová délka emitovaného
-fluorescenčního záření je vždy větší nebo rovna vlnové délce záření
-excitačního λ<sub>ex</sub> &lt; λ<sub>em</sub></p></li>
-<li><p><strong>Stokesův posuv (Stokes shift):</strong> Spektrální rozdíl
-(v nm) mezi maximem excitačního spektra a maximem emisního spektra.
-Dostatečně velký Stokesův posuv je kritický pro technické oddělení
-excitačního světla od emitovaného pomocí filtrových kostek v
-přístrojích.</p></li>
-<li><p><strong>Photobleaching (Fotostříkání / Fotorozpad):</strong>
-Ireverzibilní chemické poškození struktury fluoroforu v důsledku
-opakované excitace za přítomnosti kyslíku, což vede ke ztrátě schopnosti
-vyzařovat fluorescenci.</p></li>
-</ul>
+<h3 id="fyzikální-princip-fluorescence-stručně">1. Fyzikální princip
+fluorescence (stručně)</h3>
+<blockquote>
+<p>Podrobný třífázový princip excitace/emise, Stokesův posuv a
+photobleaching → <strong>viz otázka 4</strong>.</p>
+</blockquote>
+<p><strong>Fluorescence</strong> = vyzáření světla fluoroforem po
+absorpci záření. Elektron je excitován (S0→S1), část energie ztratí
+nezářivě jako teplo (vibrační relaxace) a zbytek vyzáří jako foton.
+Proto má <strong>emise vždy delší vlnovou délku (nižší energii) než
+excitace</strong> (Stokesův posuv). Opakovaná excitace za přítomnosti O2
+vede k <strong>photobleachingu</strong> (nevratné zničení
+fluoroforu).</p>
 <h3 id="gfp-zelený-fluorescenční-protein">2. GFP (Zelený fluorescenční
 protein)</h3>
 <p><strong>A. Objev a přirozený mechanismus</strong></p>
@@ -1518,19 +1379,9 @@ leukemické linie jako <strong>HL-60</strong>, promyelocyty).</p>
 polymerních perličkách uvnitř <strong>bioreaktorů</strong> s
 kontinuálním přívodem živin/plynů a odvodem metabolitů.</p>
 <ol start="4" type="1">
-<li><p><strong>3D buněčné modely (Sféroidy a Organoidy):</strong></p>
-<ul>
-<li><p><strong>Sféroidy:</strong> Jednoduché kulovité shluky buněk
-(např. nádorové sféroidy) obsahující gradient kyslíku a živin –
-periferní proliferující zónu, mezilehlou quiescentní zónu a
-<strong>vnitřní nekrotické jádro</strong>.</p></li>
-<li><p><strong>Organoidy:</strong> Složité, organově specifické 3D
-struktury připravené z dospělých nebo indukovaných pluripotentních
-kmenových buněk (<strong>iPSC</strong> / <strong>PDOs</strong>) v
-hydrogelech (Matrigel). Využívají schopnosti <strong>samoorganizace
-(self-organization)</strong> a simulují architekturu i funkci reálných
-orgánů (mini-guts, mini-livers, mini-brains).</p></li>
-</ul></li>
+<li><strong>3D buněčné modely:</strong> sféroidy (kulovité shluky s
+nekrotickým jádrem) a organoidy (samoorganizující se mini-orgány z
+kmenových buněk). <em>(detailně → ot. 9 a 10)</em></li>
 </ol>
 <h3 id="hlavní-oblasti-použití-buněčných-kultur">2. Hlavní oblasti
 použití buněčných kultur</h3>
@@ -1560,50 +1411,25 @@ akutně selhávajících jater využívající imobilizované prasečí hepatocy
 v systému dutých vláken.</p></li>
 </ul></li>
 </ul>
-<h3 id="kultivační-podmínky-média-a-pasážování">3. Kultivační podmínky,
-média a pasážování</h3>
-<p><strong>A. Složení kultivačních médií a pufrování</strong></p>
+<h3 id="kultivační-podmínky-stručně">3. Kultivační podmínky
+(stručně)</h3>
+<blockquote>
+<p>Detailní složení médií, růstová kinetika a pasážování → <strong>viz
+ot. 9</strong>.</p>
+</blockquote>
 <ul>
-<li><p><strong>Základní média:</strong> Odvozená od Earlových solí
-(<strong>EBSS</strong>). Nejpoužívanější: <strong>DMEM</strong> (pro
-adherentní buňky), <strong>RPMI-1640</strong> (pro suspenzní krevní
-buňky), <strong>alfa-MEM</strong>, <strong>IMDM</strong> a <strong>Ham’s
-F-12</strong>.</p></li>
-<li><p><strong>Doplňky:</strong> Médium se doplňuje 10% fetálním telacím
-sérem (<strong>FBS</strong> – zdroj růstových faktorů a hormonů),
-L-glutaminem a antibiotiky.</p></li>
-<li><p><strong>Udržování pH (7,2–7,4):</strong> Zajištěno systémem
-<strong>H2CO3 / CO2)</strong> v inkubátoru (obvykle 5 % CO2 při 37 °C)
-nebo organickým pufrem <strong>HEPES</strong>. K optické kontrole pH
-slouží indikátor <strong>fenolová červeň</strong> (při zakyselení
-žloutne, při alkalizaci fialoví).</p></li>
-</ul>
-<p><strong>B. Technika pasážování (Subkultivace)</strong></p>
-<p>Rozvolnění konfluentní kultury (kdy buňky pokryjí 100 % dna) a jejich
-přenesení do nových nádob v nižší hustotě (cca 20 % konfluence):</p>
-<ol type="1">
-<li><p>Odlití starého média a promytí PBS (bez iontů
-Ca2+,/Mg2+)</p></li>
-<li><p><strong>Enzymatická trypsinizace:</strong> Přídavek
-<strong>trypsinu</strong> (štěpí proteinové vazby buňka-substrát) v
-kombinaci s chelatačním činidlem <strong>EDTA</strong> (vychytává Ca2+
-esenciální pro funkci kadherinů).</p></li>
-<li><p><strong>Inaktivace trypsinu:</strong> Přidáním kultivačního média
-se sérem (obsahuje inhibitory proteáz).</p></li>
-<li><p>Stočení suspenze centrifugací, resuspenze v čerstvém médiu a
-rozlité do nových lahví.</p></li>
-</ol>
-<p><strong>C. Biologická sterilita a riziko kontaminace</strong></p>
-<ul>
-<li><p>Kultivace probíhá striktně v laminárních boxech s HEPA
-filtry.</p></li>
-<li><p><strong>Nejrizikovější kontaminant – Mycoplasmata:</strong>
-Bezbuněčné intracelulární bakterie opouštějící buněčnou stěnu (mají jen
-3-vrstevnou membránu), které <strong>nelze vidět světelným
-mikroskopem</strong>. Vyčerpávají živiny a mění metabolismus buněk.
-Detekují se <strong>vitálním barvením DNA pomocí barviva Hoechst
-33258</strong> (ukáže extranukleární fluorescence v cytosolu) nebo
-pomocí <strong>PCR</strong>.</p></li>
+<li><strong>Média:</strong> od Earlových solí (EBSS);
+<strong>DMEM</strong> (adherentní), <strong>RPMI-1640</strong>
+(suspenzní), doplněno <strong>FBS</strong> (sérum), L-glutaminem a
+antibiotiky. pH 7,2–7,4 drží systém CO2/HEPES, kontrola indikátorem
+<strong>fenolová červeň</strong>.</li>
+<li><strong>Pasážování:</strong> PBS → <strong>trypsin + EDTA</strong>
+(uvolní adhezi, EDTA vychytá Ca2+) → inaktivace sérem → vysazení v nižší
+hustotě.</li>
+<li><strong>Sterilita:</strong> laminární box; nejrizikovější
+kontaminant <strong>mykoplazmata</strong> (neviditelné světelným
+mikroskopem) → detekce barvením <strong>Hoechst 33258</strong> nebo
+PCR.</li>
 </ul>
 <h3 id="argumentační-základ-pro-vědeckou-debatu-u-kolokvia">💬
 Argumentační základ pro vědeckou debatu u kolokvia</h3>
@@ -1726,45 +1552,22 @@ nižší expresi cytochromů P450 než <em>in vivo</em> hepatocyty).</p></li>
 </ul>
 <h3 id="b.-3d-buněčné-kultury-sféroidy-a-organoidy">B. 3D buněčné
 kultury (Sféroidy a Organoidy)</h3>
-<p>3D kultury obnovují prostorovou strukturu tkáně, umožňují tvorbu
-přirozené extracelulární matrice a věrněji simulují difúzní bariéry pro
-kyslík, živiny i testovaná léčiva.</p>
+<p>3D kultury obnovují prostorovou strukturu tkáně a difúzní bariéry pro
+kyslík, živiny i léčiva. Dvě hlavní kategorie:</p>
 <ol type="1">
-<li><p><strong>Nádorové a buněčné sféroidy:</strong></p>
-<ul>
-<li><p><strong>Podstata:</strong> Jednoduché kulovité shluky (agregáty)
-jednoho nebo více typů buněk připravené např. metodou visuté kapky
-(<em>hanging drop</em>) nebo na površích zabraňujících adhezi.</p></li>
-<li><p><strong>Morfologické zónování sféroidu:</strong></p>
-<ul>
-<li><p><strong>Periferní zóna:</strong> Vnější vrstva vysoce
-proliferujících buněk s dostatkem kyslíku a živin.</p></li>
-<li><p><strong>Mezilehlá (quiescentní) zóna:</strong> Buňky v klidové
-fázi buněčného cyklu.</p></li>
-<li><p><strong>Vnitřní nekrotické jádro:</strong> Vniká v důsledku
-nedostatečné difúze kyslíku a živin u sféroidů o průměru &gt;200 µm což
-věrně simuluje microprostředí avaskulárních nádorů <em>in
-vivo</em>.</p></li>
-</ul></li>
-</ul></li>
-<li><p><strong>Organoidy:</strong></p>
-<ul>
-<li><p><strong>Podstata:</strong> Složité, organově specifické 3D
-tkáňové kultury schopné <strong>samoorganizace
-(<em>self-organization</em>)</strong>.</p></li>
-<li><p><strong>Zdroj buněk:</strong> Připravují se z dospělých kmenových
-buněk získaných z tkáňových biopsií pacientů (<strong>PDOs</strong> –
-<em>Patient-Derived Organoids</em>) nebo z indukovaných pluripotentních
-kmenových buněk (<strong>iPSC</strong>).</p></li>
-<li><p><strong>Kultivační matrice:</strong> Buňky se suspendují v
-hydrogelové matrici (např. Matrigel) s přídavkem specifických růstových
-faktorů (tzv. <em>niche factors</em>).</p></li>
-<li><p><strong>Vlastnosti:</strong> Tvoří mikroskopické verze reálných
-orgánů (mini-guts, mini-livers, mini-brains), které obsahují více
-diferencovaných buněčných typů (epitelové i mezenchymální) a zachovávají
-si architektonické i funkční vlastnosti materské tkáně.</p></li>
-</ul></li>
+<li><p><strong>Sféroidy</strong> – kulovité shluky buněk (např. metodou
+visuté kapky); u průměru &gt;200 µm vzniká zónování: proliferující
+periferie, quiescentní zóna a <strong>nekrotické jádro</strong>
+(napodobuje avaskulární nádor).</p></li>
+<li><p><strong>Organoidy</strong> – složité <strong>samoorganizující
+se</strong> mini-orgány z kmenových buněk (<strong>PDOs</strong> z
+biopsií / <strong>iPSC</strong>) v matrici Matrigel; zachovávají
+architekturu i funkci původní tkáně.</p></li>
 </ol>
+<blockquote>
+<p>Podrobné srovnání 2D vs. 3D, výhody/nevýhody a aplikace → <strong>viz
+ot. 10</strong>.</p>
+</blockquote>
 <h3 id="srovnávací-přehled-2d-vs.-3d-kultivační-modely">3. Srovnávací
 přehled: 2D vs. 3D kultivační modely</h3>
 <p><img src="img/image7.png" /></p>
@@ -2351,34 +2154,19 @@ HEK293T).</p></li>
 Limitem je časově pracná příprava viru, bezpečnostní rizika a omezená
 kapacita vektoru (např. u AAV max. ~4,5 kb).</p></li>
 </ul>
-<h3 id="transientní-vs.-stabilní-transfekce-a-selekce">3. Transientní
-vs. Stabilní transfekce a selekce</h3>
+<h3 id="transientní-vs.-stabilní-transfekce-stručně">3. Transientní
+vs. Stabilní transfekce (stručně)</h3>
 <ul>
-<li><p><strong>Transientní (dočasná) transfekce:</strong></p>
-<ul>
-<li><p>Vnesený plasmid zůstává mimo genom (epizomálně).</p></li>
-<li><p>Při dělení buněk se plasmid nereplikuje a postupně se “ztrácí”
-(efekt trvá cca 24–72 hodin).</p></li>
-</ul></li>
-<li><p><strong>Stabilní transfekce:</strong></p>
-<ul>
-<li><p>Přibližně 1 z 10<sup>4</sup> buněk náhodně zařadí (integruje)
-exogenní DNA do svého genomu.</p></li>
-<li><p>Ke získání stabilně transfekované linie je nutný <strong>selekční
-tlak</strong> pomocí antibiotik.</p></li>
-<li><p><strong>Selekční geny / Selekční média:</strong> Plasmid nese gen
-rezistence k antibiotiku; nepřeformované buňky po přídavku antibiotika
-odumírají.</p>
-<ul>
-<li><p><strong>Geneticin (G418 / Neomycin):</strong> Gen <em>neo</em> /
-<em>NPT-II</em>.</p></li>
-<li><p><strong>Hygromycin B:</strong> Gen <em>hph</em>.</p></li>
-<li><p><strong>Puromycin:</strong> Gen <em>pac</em>.</p></li>
-<li><p><strong>Blasticidin S:</strong> Gen <em>bsr</em>.</p></li>
-<li><p><strong>Zeocin:</strong> Gen <em>Sh ble</em>.</p></li>
-</ul></li>
-</ul></li>
+<li><strong>Transientní:</strong> plasmid zůstává epizomálně, dělením se
+ztrácí (efekt 24–72 h).</li>
+<li><strong>Stabilní:</strong> ~1 z 10<sup>4</sup> buněk integruje DNA
+do genomu; nutný <strong>selekční tlak</strong> antibiotikem (gen
+rezistence na plasmidu, např. <em>neo</em>/G418).</li>
 </ul>
+<blockquote>
+<p>Podrobně selekční geny, linearizace vektoru a biopharming →
+<strong>viz ot. 14</strong>.</p>
+</blockquote>
 <h3 id="tipy-pro-vědeckou-debatu-u-kolokvia-3">💬 Tipy pro vědeckou
 debatu u kolokvia</h3>
 <ol type="1">
@@ -2402,45 +2190,15 @@ plazmatickou membránou dendritických buněk a myocytů.</p></li>
 <h2
 id="přenos-cizorodé-nk-do-buňky-stabilní-transientní-linie-biopharming">Přenos
 cizorodé NK do buňky, stabilní/ transientní linie, biopharming</h2>
-<h3 id="důvody-pro-přenos-cizorodé-nk-a-přehled-technik">1. Důvody pro
-přenos cizorodé NK a přehled technik</h3>
-<p>Vnášení exogenní DNA nebo RNA do eukaryotických buněk je základním
-nástrojem funkční genomiky a biomedicíny.</p>
-<p><strong>Hlavní důvody přenosu:</strong></p>
-<ol type="1">
-<li><p><strong>Over-exprese:</strong> Zesílení exprese sledovaného
-genu.</p></li>
-<li><p><strong>Silencing (Knockdown):</strong> Potlačení exprese genu
-pomocí RNA interference (siRNA, shRNA, miRNA).</p></li>
-<li><p><strong>Exprese reportérového konstruktu:</strong> Studium
-aktivity promotorů (např. luciferázový reportér).</p></li>
-<li><p><strong>Exprese fúzních proteinů:</strong> Sledování lokalizace
-pomocí fluorescenčních tagů (GFP a jeho varianty).</p></li>
-<li><p><strong>Exprese mutantních proteinů:</strong> Funkční studie
-konstitutivně aktivních nebo dominantně-negativních mutací.</p></li>
-</ol>
-<p><strong>Přehled metodik přenosu:</strong></p>
-<ul>
-<li><p><strong>Biochemické metody:</strong> DEAE-dextran (polykationtový
-polymer, nevhodný pro stabilní transfekci), Kalcium-fosfátová metoda
-(sraženina CaCl2 a Na3PO4, velmi levná pro transientní i stabilní
-expresi) a <strong>Lipofekce</strong> (syntetické analogie fosfolipidů
-enkapsulující NK do lipozomů, vysoká účinnost pro DNA, RNA, siRNA i
-YAC).</p></li>
-<li><p><strong>Fyzikální metody:</strong> <strong>Elektroporace</strong>
-(elektrické impulsy vytvářející dočasné póry v membráně),
-<strong>Nucleofection</strong> (<em>Amaxa Nucleofector</em> doručující
-NK přímo do jádra), <strong>Mikroinjekce</strong> (přímé vpravení do
-embryonálních kmenových buněk či oocytů), <strong>Biolistické
-nastřelování (Gene gun)</strong> a <strong>MATra</strong> (<em>Magnet
-Assisted Transfection</em> využívající magnetické nanočástice
-<em>MagTag</em> v magnetickém poli).</p></li>
-<li><p><strong>Virální metody (Transdukce):</strong> Využití
-rekombinantních virů (lentiviry, adenoviry, AAV); NK se nejprve zabalí
-do virálních částic v balicích liniích (např. HEK293T). Sice mají
-vysokou účinnost doručení přímo do jádra, ale příprava je pracná a
-kapacita vektoru je omezená (např. u AAV max. cca 4,5 kb).</p></li>
-</ul>
+<h3 id="kontext-stručně">1. Kontext (stručně)</h3>
+<blockquote>
+<p>Důvody přenosu NK a kompletní přehled technik (biochemické,
+fyzikální, virální) → <strong>viz ot. 13</strong>; srovnání lipofekce
+vs. viry → <strong>viz ot. 15</strong>.</p>
+</blockquote>
+<p>Tato otázka se soustředí na <strong>typy linií</strong> (transientní
+vs. stabilní, selekce, linearizace vektoru) a na
+<strong>biopharming</strong>.</p>
 <h3 id="transientní-vs.-stabilní-transfekce">2. Transientní vs. Stabilní
 transfekce</h3>
 <p>Podle toho, zda vnesená nukleová kyselina zůstává volně v
@@ -2950,22 +2708,12 @@ knock-in</strong> (cílené vložení nového genu či tagu) nebo
 <h3 id="pokročilé-editační-přístupy-bez-tvorby-dsb">5. Pokročilé
 editační přístupy bez tvorby DSB</h3>
 <p>Jelikož klasické vytváření DSB nese riziko chromozomálních
-reorganizací, moderní molekulární biologie využívá varianty založené na
-upravené <strong>Cas9 nickáze (nCas9)</strong> nebo katalyticky
-inaktivované <strong>“mrtvé” dCas9</strong>:</p>
-<ul>
-<li><p><strong>Base Editors (Editory bází):</strong> Fúze nCas9 s
-cytidin/adenosin deaminázou umožňuje přímou konverzi báze (C na T nebo A
-na G) bez vzniku DSB.</p></li>
-<li><p><strong>Prime Editors:</strong> Fúze nCas9 s reverzní
-transkriptázou (RT) a speciální <strong>pegRNA</strong> zprostředkovává
-precizní inzerce, delece či substituce bez zlomů obou vláken.</p></li>
-<li><p><strong>Transkripční a epigenetické modulátory (dCas9):</strong>
-Fúze dCas9 s transkripčními aktivátory (<strong>CRISPRa</strong> –
-VP64), represory (<strong>CRISPRi</strong> – KRAB doména) nebo
-epigenetickými efektory (DNMT3A, Tet1, p300 pro metylaci/acetylaci) k
-regulaci exprese bez změny sekvence DNA.</p></li>
-</ul>
+reorganizací, vznikly varianty na bázi <strong>nCas9</strong> (base
+editory, prime editory) a <strong>dCas9</strong> (CRISPRi/a,
+epigenetická editace).</p>
+<blockquote>
+<p>Podrobně → <strong>viz ot. 20</strong>.</p>
+</blockquote>
 <h3 id="argumentační-základ-pro-vědeckou-debatu-u-kolokvia-3">💬
 Argumentační základ pro vědeckou debatu u kolokvia</h3>
 <ol type="1">
@@ -3191,36 +2939,18 @@ což vyžaduje použití kompaktnějších orthologů Cas9 (např.
 id="crisprcas9-systém-princip-a-modifikace-sytému-použití-nickázy-deaktivované-cas-nukleázy">Crispr/Cas9
 systém, princip a modifikace sytému (použití – nickázy, deaktivované Cas
 nukleázy)</h2>
-<h3 id="základní-princip-kanonického-systému-crisprcas9">1. Základní
-princip kanonického systému CRISPR/Cas9</h3>
-<p>Systém CRISPR/Cas9 v původní formě funguje jako RNA-naváděná
-endonukleáza, která vytváří dvouřetězcové zlomy (DSB) na konkrétním
-místě v genomu:</p>
-<ul>
-<li><p><strong>Složky komplexu:</strong></p>
-<ol type="1">
-<li><p><strong>Cas9 nukleáza:</strong> <em>Dual-RNA-guided dsDNA
-endonuclease</em> obsahující <strong>dvě štěpné katalytické
-domény</strong>: <strong>HNH</strong> (štěpí vlákno komplementární k
-gRNA) a <strong>RuvC</strong> (štěpí nekomplementární vlákno).</p></li>
-<li><p><strong>sgRNA (<em>single guide RNA</em>):</strong> Syntetická
-fúze <strong>crRNA</strong> (obsahuje 20-nt naváděcí sekvenci) a
-<strong>tracrRNA</strong> (tvoří lešení pro vazbu Cas9).</p></li>
-<li><p><strong>PAM motiv (<em>Protospacer-Adjacent Motif</em>):</strong>
-Krátká rozpoznávací sekvence (u <em>Sp</em>Cas9 motiv
-<strong>NGG</strong>) v těsné blízkosti cíle, bez níž ke štěpení
-nedojde.</p></li>
-</ol></li>
-<li><p><strong>Reparační důsledky po vyvolání DSB:</strong></p>
-<ul>
-<li><p><strong>NHEJ (<em>Non-Homologous End Joining</em>):</strong>
-Náchylné k chybám, zavádí inzerce/delece (indely) → posun čtecího rámce
-→ <strong>genový knockout</strong>.</p></li>
-<li><p><strong>HDR (<em>Homology-Directed Repair</em>):</strong> Přesná
-oprava za přítomnosti donorní DNA → <strong>přesný knock-in</strong>
-neboli oprava mutace.</p></li>
-</ul></li>
-</ul>
+<h3 id="základní-princip-kanonického-systému-stručně">1. Základní
+princip kanonického systému (stručně)</h3>
+<blockquote>
+<p>Složky (Cas9 s doménami HNH/RuvC, sgRNA = crRNA+tracrRNA, PAM NGG) →
+<strong>viz ot. 18/19</strong>; reparace DSB (NHEJ knockout / HDR
+knock-in) → <strong>viz ot. 17</strong>.</p>
+</blockquote>
+<p>Kanonická Cas9 vytváří <strong>dvouřetězcový zlom (DSB)</strong> v
+místě naváděném sgRNA v blízkosti PAM. DSB ale nese riziko
+chromozomálních reorganizací a off-target štěpení – proto vznikly níže
+uvedené modifikace, které buď štěpí jen jedno vlákno (nickázy), nebo
+neštěpí vůbec (dCas9).</p>
 <h3 id="modifikace-systému-i-cas9-nickázy-ncas9">2. Modifikace systému
 I: Cas9 Nickázy (nCas9)</h3>
 <p>Aktivní Cas9 způsobuje DSB, což nese riziko nežádoucích
@@ -3776,99 +3506,20 @@ tRNA</strong> (sup-tRNA) nebo malých molekul (např.
 čímž obnovují syntézu plnodélkového funkčního proteinu (např. u Cystické
 fibrózy či Duchennovy svalové dystrofie).</p></li>
 </ul>
-<p>Zde je <strong>4 hlavní diskusní okruhy</strong>, které demonstrují
-hluboký vhled do problematiky:</p>
-<p><strong>1. Evoluční kontinuum MROs: Od <em>Reclinomonas</em> po
-<em>Monocercomonoides</em> a metoda LOPIT</strong></p>
-<ul>
-<li><p><strong>Předmět debaty:</strong> Mitochondrie pocházejí z
-endosymbiotické \\-proteobakterie, ale u anaerobních a mikroaerofilních
-eukaryot podlehly dramatické redukci na MROs (<em>Mitochondrion-Related
-Organelles</em>).</p></li>
-<li><p><strong>Klíčové argumenty do diskuse:</strong></p>
-<ul>
-<li><p>Na jednom konci spektra stojí <em>Reclinomonas americana</em>,
-jejíž mtDNA představuje unikátní případ zpomalené evoluce – zachovává
-téměř 100 genů ve stejném pořadí jako bakteriální chromozom a kombinuje
-bakteriální translokázy (SecY, TAT, YidC) s eukaryotickými komplexy
-(TIM, TOM, SAM).</p></li>
-<li><p>Na opačném konci stojí <strong>hydrogenosomy</strong> (např.
-<em>Trichomonas vaginalis</em> jako „zlatý standard“), které generují
-ATP substrátovou fosforylací za vzniku H2, a <strong>mitosomy</strong>
-(např. <em>Giardia intestinalis</em>, <em>Entamoeba histolytica</em>),
-které ztratily syntézu ATP a slouží k biosyntéze Fe-S center.</p></li>
-<li><p>Extrémem je oxymonáda <em>Monocercomonoides sp.</em>, která MRO
-zcela ztratila.</p></li>
-<li><p><strong>Metodický vhled (LOPIT):</strong> U redukované
-mitochondrie prvoka <em>Paratrimastix pyriformis</em> byla pomocí
-proteomické metody <strong>LOPIT</strong> (<em>Localization of organelle
-proteins by isotope tagging</em>) odhalena esenciální funkce pro
-<strong>cytosolický methioninový cyklus</strong> (1C-metabolismus
-kyseliny listové).</p></li>
-</ul></li>
-</ul>
-<p><strong>2. mPACT Pattern: Objev 14. mitochondriálního proteinu
-(CYTB-187AA)</strong></p>
-<ul>
-<li><p><strong>Předmět debaty:</strong> Dlouho platilo pravidlo, že
-lidská mtDNA kóduje pouze 13 polypeptidů translatovaných v mitochondrii
-podle mitochondriálního genetického kódu.</p></li>
-<li><p><strong>Klíčové argumenty do diskuse:</strong></p>
-<ul>
-<li><p>Nedávno byl popsán fenomén <strong>mPACT</strong>
-(<em>Mitochondrial Proteins Arising from Cytosolic
-Translation</em>).</p></li>
-<li><p>Pre-mRNA genu pro cytochrom b (<em>CYTB</em>) je vyexportována z
-mitochondrie do cytosolu, kde je translatována <strong>cytosolickými
-ribozomy podle standardního genetického kódu</strong> za vzniku nového
-proteinu <strong>CYTB-187AA</strong> (o délce 187 AMK).</p></li>
-<li><p>Tento protein je následně importován zpět do mitochondrie a jeho
-snížení narušuje samičí plodnost poklesem počtu ovariálních folikulů. To
-ukazje na obousměrnou regulaci mezi mitochondriálním genomem a
-cytosolickou translací.</p></li>
-</ul></li>
-</ul>
-<p><strong>3. Přerazení všech STOP kodonů u <em>Blastocrithidia
-nonstop</em></strong></p>
-<ul>
-<li><p><strong>Předmět debaty:</strong> Flexibilita genetického kódu u
-parazitických prvoků.</p></li>
-<li><p><strong>Kritické argumenty do diskuse:</strong></p>
-<ul>
-<li><p>Trypanosomatid <em>Blastocrithidia nonstop</em> (izolovaný z
-ploštice <em>Eysarcorys aeneus</em>) vykazuje unikátní <strong>přerazení
-všech tří STOP kodonů (<em>stop-to-sense
-reassignments</em>)</strong>.</p></li>
-<li><p>Kodony <strong>UAG a UAA</strong> kódují glutamát (Glu) díky
-získání nových speciálních tRNA.</p></li>
-<li><p>Kodon <strong>UGA</strong> kóduje tryptofan (Trp) díky tRNATrp s
-molekulárně zkráceným antikodonovým stonkem (4-nt stem místo 5-nt stem),
-což zvyšuje wobbling.</p></li>
-<li><p>Tento systém funguje v součinnosti s bodovou mutací v uvolňovacím
-faktoru <strong>eRF1</strong>, který přestává rozpoznávat UAG a UGA jako
-terminační signály.</p></li>
-</ul></li>
-</ul>
-<p><strong>4. Terapeutické využití odchylek translace (Read-Through u
-PTC)</strong></p>
-<ul>
-<li><p><strong>Předmět debaty:</strong> Jak lze odchylky v rozpoznávání
-STOP kodonů využít v humánní medicíně.</p></li>
-<li><p><strong>Kritické argumenty do diskuse:</strong></p>
-<ul>
-<li><p>Přibližně <strong>11 % genetických onemocnění člověka</strong>
-(např. cystická fibróza či Duchennova svalová dystrofie) je způsobeno
-nonsense mutací vytvářející předčasný STOP kodon (<strong>PTC</strong> –
-<em>Premature Termination Codon</em>).</p></li>
-<li><p><strong>Read-through terapie:</strong> Využívá vysoce specialized
-<strong>suppressorové tRNA (sup-tRNA)</strong> nebo malé molekuly, jako
-je <strong>Ataluren</strong>, které interferují s uvolňovacími faktory
-(eRF1/eRF3).</p></li>
-<li><p>To umožňuje ribozomu “přeskočit” PTC místo a vpravit původní
-aminokyselinu, čímž se obnoví syntéza plnodélkového funkčního
-proteinu.</p></li>
-</ul></li>
-</ul>
+<p><strong>Shrnutí diskusních okruhů ke kolokviu</strong> (podrobnosti v
+odstavcích výše):</p>
+<ol type="1">
+<li><strong>Evoluční kontinuum MROs</strong> – od <em>Reclinomonas</em>
+(téměř bakteriální mtDNA) přes hydrogenosomy a mitosomy až po úplnou
+ztrátu u <em>Monocercomonoides</em>; mapování metodou
+<strong>LOPIT</strong>. <em>(typy a srovnání → ot. 25)</em></li>
+<li><strong>mPACT</strong> – 14. mitochondriální protein CYTB-187AA
+translatovaný v cytosolu.</li>
+<li><strong>Blastocrithidia nonstop</strong> – přerazení všech 3 STOP
+kodonů (bodová mutace eRF1).</li>
+<li><strong>Read-through terapie</strong> – Ataluren / sup-tRNA u
+předčasného STOP kodonu (~11 % genetických chorob).</li>
+</ol>
 <h2
 id="endosymbióza-typy-organel-důsledky-pro-genom-typy-dna-nukleomorf-ribozómy-syntéza-proteinů-a-jejich-transport">Endosymbióza,
 typy organel, důsledky pro genom, typy DNA/ nukleomorf/ ribozómy,
@@ -4168,24 +3819,12 @@ v cytosolu.</p></li>
 </ul>
 <h3 id="proteinový-transport-do-organel">4. Proteinový transport do
 organel</h3>
-<p>Jelikož většina mitochondriálních i MRO proteinů je kódována v jádře,
-syntetizují se v cytosolu a musí být importovány přes organelové
-membrány:</p>
+<p>Většina mitochondriálních i MRO proteinů je kódována v jádře,
+syntetizuje se v cytosolu a musí být importována přes membrány.</p>
 <ul>
-<li><p><strong>Klasická mitochondrie:</strong></p>
-<ul>
-<li><p><strong>Vnější membrána:</strong> Translocony
-<strong>TOM</strong> a komplex <strong>SAM</strong> (pro začleňování
-beta-barel proteinů).</p></li>
-<li><p><strong>Vnitřní membrána:</strong> Translocony
-<strong>TIM</strong> (TIM23, TIM22).</p></li>
-<li><p><strong>Intermembránový prostor:</strong> Systém
-<strong>sTim/MIA</strong> zprostředkovávající import malých Tim
-proteinů.</p></li>
-<li><p><strong>Bakteriální relikty (<em>Reclinomonas</em>):</strong>
-Zachované bakteriální translokázy <strong>SecY, TAT a
-YidC</strong>.</p></li>
-</ul></li>
+<li><p><strong>Klasická mitochondrie:</strong> import přes
+<strong>TOM</strong> (+ SAM) a <strong>TIM</strong>, v meziprostoru
+sTim/MIA. <em>(detailně vč. TOC/TIC a SELMA → ot. 24)</em></p></li>
 <li><p><strong>Redukované mitochondrie (MROs):</strong></p>
 <ul>
 <li><p>I přes ztrátu genomu a dýchacího řetězce si MROs <strong>musely

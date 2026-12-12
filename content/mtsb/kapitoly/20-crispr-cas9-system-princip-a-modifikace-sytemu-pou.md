@@ -1,22 +1,10 @@
 # Crispr/Cas9 systém, princip a modifikace sytému (použití – nickázy, deaktivované Cas nukleázy)
 
-### 1. Základní princip kanonického systému CRISPR/Cas9
+### 1. Základní princip kanonického systému (stručně)
 
-Systém CRISPR/Cas9 v původní formě funguje jako RNA-naváděná endonukleáza, která vytváří dvouřetězcové zlomy (DSB) na konkrétním místě v genomu:
+> Složky (Cas9 s doménami HNH/RuvC, sgRNA = crRNA+tracrRNA, PAM NGG) → **viz ot. 18/19**; reparace DSB (NHEJ knockout / HDR knock-in) → **viz ot. 17**.
 
-- **Složky komplexu:**
-
-  1.  **Cas9 nukleáza:** *Dual-RNA-guided dsDNA endonuclease* obsahující **dvě štěpné katalytické domény**: **HNH** (štěpí vlákno komplementární k gRNA) a **RuvC** (štěpí nekomplementární vlákno).
-
-  2.  **sgRNA (*single guide RNA*):** Syntetická fúze **crRNA** (obsahuje 20-nt naváděcí sekvenci) a **tracrRNA** (tvoří lešení pro vazbu Cas9).
-
-  3.  **PAM motiv (*Protospacer-Adjacent Motif*):** Krátká rozpoznávací sekvence (u *Sp*Cas9 motiv **NGG**) v těsné blízkosti cíle, bez níž ke štěpení nedojde.
-
-- **Reparační důsledky po vyvolání DSB:**
-
-  - **NHEJ (*Non-Homologous End Joining*):** Náchylné k chybám, zavádí inzerce/delece (indely) → posun čtecího rámce → **genový knockout**.
-
-  - **HDR (*Homology-Directed Repair*):** Přesná oprava za přítomnosti donorní DNA → **přesný knock-in** neboli oprava mutace.
+Kanonická Cas9 vytváří **dvouřetězcový zlom (DSB)** v místě naváděném sgRNA v blízkosti PAM. DSB ale nese riziko chromozomálních reorganizací a off-target štěpení – proto vznikly níže uvedené modifikace, které buď štěpí jen jedno vlákno (nickázy), nebo neštěpí vůbec (dCas9).
 
 ### 2. Modifikace systému I: Cas9 Nickázy (nCas9)
 

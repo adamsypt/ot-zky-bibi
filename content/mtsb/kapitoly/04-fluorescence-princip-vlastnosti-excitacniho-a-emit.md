@@ -46,40 +46,15 @@ Přístroje (např. *Tecan Infinite*) určené pro kvantitativní vysokokapacitn
 
 Laserový skener (např. *InnoScan*) vybavený optikou s vysokým rozlišením pro detekci dvou nebo více fluorescenčních kanálů (nejčastěji **Cy3** a **Cy5**) na skleněných čipech pro celogenomové profilování exprese.
 
-### 3. Přehled metod využívajících fluorescenci v MTSB
+### 3. Přehled metod využívajících fluorescenci (přehled – detaily v dalších otázkách)
 
-Fluorescenční metody tvoří základ moderní buněčné biologie a diagnostiky:
+- **FISH** – značené DNA sondy na chromozomech; detekce aberací (trisomie 21, translokace). *(detailně → ot. 6)*
+- **qPCR s TaqMan sondou** – 5' exonukleáza Taq odštěpí fluorofor od zhášeče, signál v reálném čase. *(→ ot. 6)*
+- **DNA microarrays** – exprese tisíců genů současně, kanály Cy3/Cy5.
+- **FRET** – bezradiační přenos energie donor→akceptor na <10 nm; měří interakce a konformace. *(→ ot. 5)*
+- **FRAP** – lokální vybělení a měření obnovy fluorescence; difúze a mobilita proteinů. *(→ ot. 5)*
+- **Viabilitní eseje** – resazurin→resorufin, CellTiter-Fluor. *(→ ot. 11)*
+- **Membránový potenciál mitochondrií** – sondy JC-1, TMRM, Rhodamin 123. *(→ ot. 3)*
+- **Vitální barvení DNA** – Hoechst 33258 / DAPI (jádro, cyklus, detekce mykoplazmat).
 
-**A. Hybridizační metody a genomika**
-
-- **FISH (Fluorescenční hybridizace *in situ*):** Využívá fluorescenčně značené DNA sondy komplementární k cílovým sekvencím na chromozomech. Slouží k identifikaci chromozomálních aberací (např. trisomie 21 u Downova syndromu, translokace v onkologii) v interfázních jádrech i metafázních chromozomech.
-
-- **qPCR s TaqMan hydrolyzačními sondami:** Dvojitě značené oligonukleotidové sondy se zhášečem (quencher) na 3' konci a fluoroforem na 5' konci. Při syntéze nového vlákna 5' exonukleázová aktivita Taq polymerázy odštěpí fluorofor od zhášeče, čímž vznikne fluorescenční signál úměrný množství amplifikované DNA v reálném čase.
-
-- **DNA Microarrays:** Sledování exprese tisíců genů současně hybridizací fluorescenčně značené cDNA na DNA čip.
-
-**B. Sledování molecular dynamiky a interakcí**
-
-- **FRET (Förstrův rezonanční přenos energie):** Bezradiační přenos energie z donorového fluoroforu na akceptorový při jejich těsné blízkosti (\<10 nm) a překryvu emisního spektra donoru s absorpčním spektrem akceptoru. Slouží ke studiu protein-proteinových interakcí, protein-DNA interakcí a konformačních změn biosenzorů.
-
-- **TR-FRET (Time-Resolved FRET):** Kombinuje FRET s dlouhožijícími fluorofory (cheláty lanthanoidů, např. Terbium). Měření probíhá s časovým zpožděním po excitačním pulzu, což kompletně **potlačí krátocekou autofluorescenci pozadí** vzorku.
-
-- **FRAP (*Fluorescence Recovery After Photobleaching*):** Místní vybělení (photobleaching) označené oblasti buňky intenzivním laserovým paprskem a následné měření rychlosti obnovy fluorescence v této oblasti. Slouží k určení difúzního koeficientu a mebránové mobility proteinů (např. GTPázy **Rab5a** na endozomech).
-
-**C. Buněčné eseje, cytotoxicita a funkcionalita**
-
-- **Detekce viability buněk metabolickou redukcí (Resazurin / AlamarBlue):** Modrý neflluoreskující resazurin je redukován závisle na NADH/NADPH v živých buňkách na růžový **resorufin**, který silně fluoreskuje 560<sub>Ex</sub>/590<sub>Em</sub> nm.
-
-- **CellTiter-Fluor Assay:** Detekuje živé buňky pomocí permeability substrátu GF-AFC. Specifické proteázy živých buněk odštěpí GF dipeptid (zhášeč) a uvolní aminofluorkumarin, jehož fluorescence 380–400<sub>Ex</sub>/505<sub>Em</sub> nm značí počet živých buněk.
-
-- **Měření mitochondriálního membránového potenciálu (**Δψ**):** Lipofilní kationtové sondy akumulované v matrici funkčních mitochondrií úměrně potenciálu (-150 mV).
-
-  - **JC-1:** V depolarizovaných mitochondriích zůstává jako monomer (zelená fluorescence); v hyperpolarizovaných tvoří **J-agregáty** (červená fluorescence).
-
-  - **TMRM / TMRE / Rhodamin 123:** Kvantitativní lipofilní sondy pro cytometrii a mikroskopii.
-
-- **Vitální barvení DNA a kontrola kontaminace:** Využití bisbenzimidových barviv **Hoechst 33258 / 34580** (permeabilních pro živé buňky) nebo DAPI k detekci buněčného jádra, cyklu či kontaminace kultur **mycoplasmami**.
-
-**Klíčový bod pro diskusi u kolokvia:**
-
-Při debatě o limitech a výběru fluoroforů je skvělé zdůraznit rozdíl mezi **organickými barvivy** (FITC, Alexa Fluor), **biologickými GFP tagy** a **anorganickými Kvantovými tečkami (Quantum Dots)**. Zatímco organické fluorofory podléhají fotostříkání a GFP vyžaduje k zrání kyslík, Kvantové tečky díky efektu kvantového uvěznění nabízejí extrémní odolnost vůči photobleachingu a širokou excitaci s úzkou emisí odvislou od jejich fyzické velikosti (2–10 nm).
+**Tip ke kolokviu:** rozlišuj **organická barviva** (FITC, Alexa – podléhají photobleachingu), **GFP tagy** (genetická fúze, vyžadují O2) a **kvantové tečky** (anorganické, fotostabilní, barva dle velikosti).

@@ -66,17 +66,9 @@ Kanonická mitochondrie ──\> Fakultativně anaerobní mt ──\> Hydrogenos
 
 ### 4. Proteinový transport do organel
 
-Jelikož většina mitochondriálních i MRO proteinů je kódována v jádře, syntetizují se v cytosolu a musí být importovány přes organelové membrány:
+Většina mitochondriálních i MRO proteinů je kódována v jádře, syntetizuje se v cytosolu a musí být importována přes membrány.
 
-- **Klasická mitochondrie:**
-
-  - **Vnější membrána:** Translocony **TOM** a komplex **SAM** (pro začleňování beta-barel proteinů).
-
-  - **Vnitřní membrána:** Translocony **TIM** (TIM23, TIM22).
-
-  - **Intermembránový prostor:** Systém **sTim/MIA** zprostředkovávající import malých Tim proteinů.
-
-  - **Bakteriální relikty (*Reclinomonas*):** Zachované bakteriální translokázy **SecY, TAT a YidC**.
+- **Klasická mitochondrie:** import přes **TOM** (+ SAM) a **TIM**, v meziprostoru sTim/MIA. *(detailně vč. TOC/TIC a SELMA → ot. 24)*
 
 - **Redukované mitochondrie (MROs):**
 

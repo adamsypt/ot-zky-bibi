@@ -1,26 +1,10 @@
 # Fluorescence, princip (vlastnosti excitačního a emitovaného záření). GFP protein, Kvantové tečky, FRET, FRAP
 
-### 1. Fyzikální princip fluorescence a vlastnosti záření
+### 1. Fyzikální princip fluorescence (stručně)
 
-**Fluorescence** je podtypem fotoluminiscence – jedná se o vyzařování světla atomem či molekulou (fluoroforem) po předchozím pohlcení (absorpci) elektromagnetického záření.
+> Podrobný třífázový princip excitace/emise, Stokesův posuv a photobleaching → **viz otázka 4**.
 
-**A. Třífázový proces excitace a emise (Jablonského diagram)**
-
-4.  **Absorpce (Excitace):** Foton excitačního záření dodá energii, která způsobí přechod elektronu ze základního stavu S0 do vyššího excitačního stavu S1 nebo S2 během velmi krátkého času 10<sup>-15</sup> s
-
-5.  **Nezářivý přechod (Vibrační relaxace):** Elektron ve stavu S1 podléhá vnitřní konverzi a vibrační relaxaci na nejnižší vibrační hladinu stavu S1.Při tomto ději se část získané energie vyzáří ve formě **tepla** do okolního prostředí.
-
-6.  **Emise:** Elektron se vrací ze stavu S1 zpět do základního stavu S0 za vyzáření fotonu fluorescenčního záření 10<sup>9</sup> až 10<sup>-8</sup> s.
-
-**B. Srovnání excitačního a emitovaného záření**
-
-![](img/image2.png)
-
-- **Stokesův zákon:** Vlnová délka emitovaného fluorescenčního záření je vždy větší nebo rovna vlnové délce záření excitačního λ<sub>ex</sub> < λ<sub>em</sub>
-
-- **Stokesův posuv (Stokes shift):** Spektrální rozdíl (v nm) mezi maximem excitačního spektra a maximem emisního spektra. Dostatečně velký Stokesův posuv je kritický pro technické oddělení excitačního světla od emitovaného pomocí filtrových kostek v přístrojích.
-
-- **Photobleaching (Fotostříkání / Fotorozpad):** Ireverzibilní chemické poškození struktury fluoroforu v důsledku opakované excitace za přítomnosti kyslíku, což vede ke ztrátě schopnosti vyzařovat fluorescenci.
+**Fluorescence** = vyzáření světla fluoroforem po absorpci záření. Elektron je excitován (S0→S1), část energie ztratí nezářivě jako teplo (vibrační relaxace) a zbytek vyzáří jako foton. Proto má **emise vždy delší vlnovou délku (nižší energii) než excitace** (Stokesův posuv). Opakovaná excitace za přítomnosti O2 vede k **photobleachingu** (nevratné zničení fluoroforu).
 
 ### 2. GFP (Zelený fluorescenční protein)
 

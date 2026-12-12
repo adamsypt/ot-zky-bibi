@@ -24,19 +24,9 @@ Nobelova cena za chemii (2020) – *Emmanuelle Charpentier a Jennifer Doudna* (v
 
 - PAM motiv (*Protospacer-Adjacent Motif*): Cas9 rozpozná cílové místo na DNA pouze v přítomnosti specifického sousedního motivu (u *Sp*Cas9 jde o sekvenci NGG). V těsné blízkosti PAM motivu dochází k vytvoření dvouřetězcového zlomu (DSB – *double-strand break*).
 
-**Opravné dráhy buňky a typy modifikací**
+**Opravné dráhy a modifikace (stručně):** vzniklý DSB buňka opraví buď **NHEJ** (chybová → indely → knockout), nebo **HDR** s donorní DNA (přesný knock-in / oprava). Varianty bez zlomu: **dCas9** (CRISPRi/a), **base** a **prime editory**.
 
-1.  **NHEJ** (*Non-Homologous End Joining*): Dráha nehomologního spojování konců je náchylná k chybám. Zavádí náhodné inzerce nebo delece (*indely*), což způsobuje posun čtecího rámce (*frameshift*) a tvorbu předčasného stop kodonu → slouží k genovému knockoutu.
-
-2.  **HR (*Homologous Recombination***): V přítomnosti dodané donorní DNA probíhá přesná homologní rekombinace → umožňuje cílenou vložku genů (knock-in) nebo opravu mutací.
-
-3.  Pokročilé varianty (bez tvorby DSB):
-
-    - **dCas9 (*dead Cas9***): Katalyticky inaktivovaná verze Cas9, která nezpůsobuje zlomy, ale slouží jako cílící modul. Fúzuje se s transkripčními aktivátory (CRISPRa – např. VP64) nebo represory (CRISPRi – např. KRAB), či epigenetickými efektory (DNMT3A, Tet1, p300) k modulaci exprese či metylace.
-
-    - **Base Editors**: Fúze Cas9 nickázy (nCas9) s cytidin deaminázou umožňuje přímou konverzi báze C na T bez vzniku DSB.
-
-    - **Prime Editors**: Fúze nCas9 s reverzní transkriptázou a speciální pegRNA zprostředkovává precizní inzerce, delece či substituce.
+> Podrobně reparace → ot. 17, modifikace → ot. 20.
 
 **Biomedicínské aplikace a etika pro diskuzi**
 

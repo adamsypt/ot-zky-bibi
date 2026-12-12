@@ -72,31 +72,12 @@ Překonávají membránovou bariéru přímým mechanickým, elektrickým nebo m
 
 - **Výhody/Limity:** Extrémně vysoká účinnost (téměř 100 % buněk), schopnost infikovat i nedělící se buňky (lentiviry). Limitem je časově pracná příprava viru, bezpečnostní rizika a omezená kapacita vektoru (např. u AAV max. ~4,5 kb).
 
-### 3. Transientní vs. Stabilní transfekce a selekce
+### 3. Transientní vs. Stabilní transfekce (stručně)
 
-- **Transientní (dočasná) transfekce:**
+- **Transientní:** plasmid zůstává epizomálně, dělením se ztrácí (efekt 24–72 h).
+- **Stabilní:** ~1 z 10<sup>4</sup> buněk integruje DNA do genomu; nutný **selekční tlak** antibiotikem (gen rezistence na plasmidu, např. *neo*/G418).
 
-  - Vnesený plasmid zůstává mimo genom (epizomálně).
-
-  - Při dělení buněk se plasmid nereplikuje a postupně se "ztrácí" (efekt trvá cca 24–72 hodin).
-
-- **Stabilní transfekce:**
-
-  - Přibližně 1 z 10<sup>4</sup> buněk náhodně zařadí (integruje) exogenní DNA do svého genomu.
-
-  - Ke získání stabilně transfekované linie je nutný **selekční tlak** pomocí antibiotik.
-
-  - **Selekční geny / Selekční média:** Plasmid nese gen rezistence k antibiotiku; nepřeformované buňky po přídavku antibiotika odumírají.
-
-    - **Geneticin (G418 / Neomycin):** Gen *neo* / *NPT-II*.
-
-    - **Hygromycin B:** Gen *hph*.
-
-    - **Puromycin:** Gen *pac*.
-
-    - **Blasticidin S:** Gen *bsr*.
-
-    - **Zeocin:** Gen *Sh ble*.
+> Podrobně selekční geny, linearizace vektoru a biopharming → **viz ot. 14**.
 
 ### 💬 Tipy pro vědeckou debatu u kolokvia
 

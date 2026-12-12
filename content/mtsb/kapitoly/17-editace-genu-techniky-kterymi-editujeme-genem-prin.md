@@ -78,13 +78,9 @@ Jakmile nukleáza (ZFN, TALEN nebo Cas9) vyvolá v genomu dvouřetězcový zlom 
 
 ### 5. Pokročilé editační přístupy bez tvorby DSB
 
-Jelikož klasické vytváření DSB nese riziko chromozomálních reorganizací, moderní molekulární biologie využívá varianty založené na upravené **Cas9 nickáze (nCas9)** nebo katalyticky inaktivované **"mrtvé" dCas9**:
+Jelikož klasické vytváření DSB nese riziko chromozomálních reorganizací, vznikly varianty na bázi **nCas9** (base editory, prime editory) a **dCas9** (CRISPRi/a, epigenetická editace).
 
-- **Base Editors (Editory bází):** Fúze nCas9 s cytidin/adenosin deaminázou umožňuje přímou konverzi báze (C na T nebo A na G) bez vzniku DSB.
-
-- **Prime Editors:** Fúze nCas9 s reverzní transkriptázou (RT) a speciální **pegRNA** zprostředkovává precizní inzerce, delece či substituce bez zlomů obou vláken.
-
-- **Transkripční a epigenetické modulátory (dCas9):** Fúze dCas9 s transkripčními aktivátory (**CRISPRa** – VP64), represory (**CRISPRi** – KRAB doména) nebo epigenetickými efektory (DNMT3A, Tet1, p300 pro metylaci/acetylaci) k regulaci exprese bez změny sekvence DNA.
+> Podrobně → **viz ot. 20**.
 
 ### 💬 Argumentační základ pro vědeckou debatu u kolokvia
 

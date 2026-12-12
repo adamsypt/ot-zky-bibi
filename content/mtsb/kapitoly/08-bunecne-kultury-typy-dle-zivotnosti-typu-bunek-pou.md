@@ -56,11 +56,7 @@ Buňky se volně vznášejí v kultivačním médiu bez potřeby přichycení k 
 
 Buňky jsou zachyceny na porézních nosičích, v dutých vláknech nebo polymerních perličkách uvnitř **bioreaktorů** s kontinuálním přívodem živin/plynů a odvodem metabolitů.
 
-4.  **3D buněčné modely (Sféroidy a Organoidy):**
-
-    - **Sféroidy:** Jednoduché kulovité shluky buněk (např. nádorové sféroidy) obsahující gradient kyslíku a živin – periferní proliferující zónu, mezilehlou quiescentní zónu a **vnitřní nekrotické jádro**.
-
-    - **Organoidy:** Složité, organově specifické 3D struktury připravené z dospělých nebo indukovaných pluripotentních kmenových buněk (**iPSC** / **PDOs**) v hydrogelech (Matrigel). Využívají schopnosti **samoorganizace (self-organization)** a simulují architekturu i funkci reálných orgánů (mini-guts, mini-livers, mini-brains).
+4.  **3D buněčné modely:** sféroidy (kulovité shluky s nekrotickým jádrem) a organoidy (samoorganizující se mini-orgány z kmenových buněk). *(detailně → ot. 9 a 10)*
 
 ### 2. Hlavní oblasti použití buněčných kultur
 
@@ -78,33 +74,13 @@ Buňky jsou zachyceny na porézních nosičích, v dutých vláknech nebo polyme
 
   - **Bioartificiální orgánové systémy:** Např. **HepatAssist bioreaktor** – mimotělní přístroj pro podporu akutně selhávajících jater využívající imobilizované prasečí hepatocyty v systému dutých vláken.
 
-### 3. Kultivační podmínky, média a pasážování
+### 3. Kultivační podmínky (stručně)
 
-**A. Složení kultivačních médií a pufrování**
+> Detailní složení médií, růstová kinetika a pasážování → **viz ot. 9**.
 
-- **Základní média:** Odvozená od Earlových solí (**EBSS**). Nejpoužívanější: **DMEM** (pro adherentní buňky), **RPMI-1640** (pro suspenzní krevní buňky), **alfa-MEM**, **IMDM** a **Ham’s F-12**.
-
-- **Doplňky:** Médium se doplňuje 10% fetálním telacím sérem (**FBS** – zdroj růstových faktorů a hormonů), L-glutaminem a antibiotiky.
-
-- **Udržování pH (7,2–7,4):** Zajištěno systémem **H2CO3 / CO2)** v inkubátoru (obvykle 5 % CO2 při 37 °C) nebo organickým pufrem **HEPES**. K optické kontrole pH slouží indikátor **fenolová červeň** (při zakyselení žloutne, při alkalizaci fialoví).
-
-**B. Technika pasážování (Subkultivace)**
-
-Rozvolnění konfluentní kultury (kdy buňky pokryjí 100 % dna) a jejich přenesení do nových nádob v nižší hustotě (cca 20 % konfluence):
-
-1.  Odlití starého média a promytí PBS (bez iontů Ca2+,/Mg2+)
-
-2.  **Enzymatická trypsinizace:** Přídavek **trypsinu** (štěpí proteinové vazby buňka-substrát) v kombinaci s chelatačním činidlem **EDTA** (vychytává Ca2+ esenciální pro funkci kadherinů).
-
-3.  **Inaktivace trypsinu:** Přidáním kultivačního média se sérem (obsahuje inhibitory proteáz).
-
-4.  Stočení suspenze centrifugací, resuspenze v čerstvém médiu a rozlité do nových lahví.
-
-**C. Biologická sterilita a riziko kontaminace**
-
-- Kultivace probíhá striktně v laminárních boxech s HEPA filtry.
-
-- **Nejrizikovější kontaminant – Mycoplasmata:** Bezbuněčné intracelulární bakterie opouštějící buněčnou stěnu (mají jen 3-vrstevnou membránu), které **nelze vidět světelným mikroskopem**. Vyčerpávají živiny a mění metabolismus buněk. Detekují se **vitálním barvením DNA pomocí barviva Hoechst 33258** (ukáže extranukleární fluorescence v cytosolu) nebo pomocí **PCR**.
+- **Média:** od Earlových solí (EBSS); **DMEM** (adherentní), **RPMI-1640** (suspenzní), doplněno **FBS** (sérum), L-glutaminem a antibiotiky. pH 7,2–7,4 drží systém CO2/HEPES, kontrola indikátorem **fenolová červeň**.
+- **Pasážování:** PBS → **trypsin + EDTA** (uvolní adhezi, EDTA vychytá Ca2+) → inaktivace sérem → vysazení v nižší hustotě.
+- **Sterilita:** laminární box; nejrizikovější kontaminant **mykoplazmata** (neviditelné světelným mikroskopem) → detekce barvením **Hoechst 33258** nebo PCR.
 
 ### 💬 Argumentační základ pro vědeckou debatu u kolokvia
 
