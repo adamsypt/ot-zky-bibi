@@ -1,0 +1,26 @@
+{
+  "short": "Lipofekce vs. virální transdukce",
+  "cards": [
+    {"q": "Jakou bariéru musí přenos NK překonat?", "a": "Elektrostatickou a hydrofobní: záporná NK se odpuzuje od záporné lipidové dvouvrstvy → nemůže projít pasivní difúzí."},
+    {"q": "Co jsou lipofekční reagenty a lipoplexy?", "a": "Syntetické analogy fosfolipidů s kationickou hlavičkou; s NK tvoří lipozomy/lipoplexy, které vstupují endocytózou nebo fúzí."},
+    {"q": "Jaké jsou výhody lipofekce?", "a": "Přenáší siRNA, mRNA, plazmidy i YAC; vysoká účinnost u standardních linií; rychlá příprava bez přístrojů; funguje v séru."},
+    {"q": "Jaké jsou limity lipofekce?", "a": "Nutnost optimalizace poměru DNA/reagent (cytotoxicita) a nízká účinnost u primokultur a nedělících se buněk (neurony, suspenzní linie)."},
+    {"q": "Co je transdukce a jaké vektory používá?", "a": "Přenos NK modifikovanými virovými vektory (lentiviry, adenoviry, AAV, herpesviry); částice se balí v liniích jako HEK293T."},
+    {"q": "Jaké jsou výhody virální transdukce?", "a": "Téměř 100% účinnost, přímé doručení do jádra i u nedělících se buněk a primokultur, lentiviry umožňují stabilní integraci."},
+    {"q": "Jaké jsou limity virální transdukce?", "a": "Pracná a časově náročná příprava (titr viru), kapacitní limit kapsidy (AAV ~4,5 kb), imunogenicita a riziko inzerční mutageneze."},
+    {"q": "Proč jsou LNP u mRNA vakcín pokročilá forma lipofekce?", "a": "Lipidové nanočástice chrání mRNA před RNázami a umožní fúzi s membránou imunitních buněk bez rizika integrace do genomu (na rozdíl od virů)."},
+    {"q": "🗣 Kdy zvolit lipofekci a kdy virální transdukci?", "a": "• Lipofekce: rychlý screening na stabilních adherentních liniích (reporter assay v HepG2/LS180), levná a rychlá.\n• Virální transdukce: primární T-lymfocyty, neurony, nedělící se buňky, kde lipofekce selže.\n• Alternativa k viru pro těžké buňky: nukleofekce.\n• Pro stabilní trvalou integraci: lentivirus."},
+    {"q": "🗣 Porovnej lipofekci a transdukci v klíčových bodech.", "a": "• Účinnost: lipofekce střední (horší u primokultur) vs. virus téměř 100 %.\n• Nedělící se buňky: lipofekce slabá, virus zvládá.\n• Příprava: lipofekce rychlá/levná vs. virus pracný/dražší.\n• Kapacita: lipofekce i velké YAC vs. virus omezený (AAV ~4,5 kb).\n• Bezpečnost: lipofekce bez integrace vs. virus riziko inzerční mutageneze/imunogenicity."}
+  ],
+  "quiz": [
+    {"q": "Lipoplex vstupuje do buňky hlavně:", "options": ["Endocytózou/fúzí", "Elektrickým pulzem", "Infekcí", "Nastřelením"], "answer": 0, "explain": "Kationický lipoplex fúzuje nebo je endocytován."},
+    {"q": "Virální transdukce má účinnost:", "options": ["Nízkou", "Téměř 100 %", "Nulovou u dělících se buněk", "Stejnou jako Ca-fosfát"], "answer": 1, "explain": "Viry infikují téměř všechny buňky, i nedělící se."},
+    {"q": "Lipofekce nejvíc selhává u:", "options": ["Standardních linií HepG2", "Primokultur a neuronů", "Bakterií", "Kvasinek"], "answer": 1, "explain": "Těžko transfekovatelné buňky → nízká účinnost."},
+    {"q": "Stabilní integraci transgenu umožňuje:", "options": ["Adenovirus", "Lentivirus", "Lipofekce siRNA", "DEAE-dextran"], "answer": 1, "explain": "Lentiviry integrují do genomu hostitele."},
+    {"q": "Hlavní nevýhoda AAV je:", "options": ["Nízká účinnost", "Kapacitní limit ~4,5 kb", "Nedosáhne jádra", "Nelze namnožit"], "answer": 1, "explain": "Malá kapsida pojme jen ~4,5 kb."},
+    {"q": "LNP u mRNA vakcín jsou formou:", "options": ["Virální transdukce", "Lipofekce in vivo", "Elektroporace", "Mikroinjekce"], "answer": 1, "explain": "Lipidové nanočástice = pokročilá lipofekce."},
+    {"q": "Pro primární lidské T-lymfocyty zvolíš spíš:", "options": ["Lipofekci", "Lentivirální transdukci / nukleofekci", "Ca-fosfát", "Gene gun"], "answer": 1, "explain": "Lipofekce zde selhává."},
+    {"q": "Výhoda lipofekce oproti viru je:", "options": ["Vyšší účinnost u neuronů", "Rychlá, levná příprava bez integrace", "Vyšší kapacita integrace", "Infekce nedělících se buněk"], "answer": 1, "explain": "Rychlá, bez rizika inzerční mutageneze."}
+  ],
+  "issues": []
+}

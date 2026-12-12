@@ -1,0 +1,27 @@
+{
+  "short": "Transient/stabilní linie, biopharming",
+  "cards": [
+    {"q": "Kam se vnesená NK dostává u transientní transfekce?", "a": "Zůstává volně v cytosolu/jádře (epizomálně), neintegruje se; exprese 24–72 h, pak se plasmid dělením ztratí."},
+    {"q": "Jak vzniká stabilní linie?", "a": "~1 z 10⁴ buněk náhodně integruje vektor do genomu; čistou linii získáme selekčním tlakem antibiotikem (gen rezistence na plasmidu)."},
+    {"q": "Kdy se uplatní dvojí rezistence?", "a": "Když se současně vnáší expresní vektor i reportérový plasmid – každý s jiným selekčním genem."},
+    {"q": "Jaký je rozdíl mezi linearizovaným a kruhovým plasmidem u stabilní transfekce?", "a": "Kruhový snáz vstoupí, ale náhodné otevření může porušit cDNA/promotor. Linearizovaný má definované konce (nehrozí rozštěpení uvnitř cDNA), vstupuje hůř. Integrace je vždy náhodná."},
+    {"q": "Co je poziční efekt?", "a": "Náhodná integrace může zařadit DNA do heterochromatinu (umlčení) nebo narušit esenciální gen. Řešení: cílený knock-in do safe-harbor lokusu (AAVS1) přes CRISPR."},
+    {"q": "Co je molekulární farmaření (biopharming)?", "a": "Využití GMO (rostlin, zvířat, mikroorganismů) jako 'biologických továren' pro výrobu léčiv, protilátek, vakcín a cenných proteinů."},
+    {"q": "Co je ZMapp a kde se vyráběl?", "a": "Směs tří monoklonálních protilátek proti ebole; vyráběn v geneticky modifikovaném tabáku (Nicotiana benthamiana)."},
+    {"q": "Co je rbST?", "a": "Rekombinantní bovinní somatotropin – kravský růstový hormon klonovaný do bakterií; zvyšuje produkci mléka. Stravitelná bílkovina bez vlivu na kvalitu mléka/masa."},
+    {"q": "Jmenuj další produkty biopharmingu.", "a": "Inzulín, lidský růstový hormon, sérumalbumin (HSA), hirudin, rekombinantní vakcíny (hepatitida B, vzteklina), pavoučí vlákna v mléce transgenních koz."},
+    {"q": "🗣 Porovnej transientní a stabilní transfekci a kdy kterou zvolit.", "a": "• Transientní: rychlá, bez selekce, exprese 24–72 h → funkční testy, reportérové eseje, krátká over-exprese.\n• Stabilní: nutná selekce, trvalá integrace → konstantní exprese mezi pasážemi.\n• Pro High-Throughput Screening jsou lepší stabilní linie (reprodukovatelnost mezi jamkami).\n• Pro jednorázový pokus stačí transientní."},
+    {"q": "🗣 Proč se v biopharmingu často volí rostliny (tabák)?", "a": "• Rostlinné systémy neobsahují lidské patogeny (viry, priony) → vyšší bezpečnost.\n• Nižší náklady na kultivaci a purifikaci než živočišné buňky.\n• Snadná škálovatelnost produkce.\n• Příklad: ZMapp v Nicotiana benthamiana."}
+  ],
+  "quiz": [
+    {"q": "Transientní transfekce znamená, že DNA:", "options": ["Se integruje do genomu", "Zůstává epizomálně a ztrácí se", "Se replikuje navždy", "Je zničena"], "answer": 1, "explain": "Bez integrace → exprese 24–72 h."},
+    {"q": "Stabilní integraci získá přibližně:", "options": ["Každá buňka", "1 z 10⁴ buněk", "Polovina buněk", "Žádná"], "answer": 1, "explain": "Vzácná náhodná integrace → nutná selekce."},
+    {"q": "Poziční efekt znamená, že:", "options": ["Plasmid se ztratí", "Místo integrace ovlivní expresi (umlčení/narušení)", "Buňka zemře vždy", "DNA se nezačlení"], "answer": 1, "explain": "Integrace do heterochromatinu umlčí, do genu ho naruší."},
+    {"q": "ZMapp (proti ebole) se vyráběl v:", "options": ["Bakteriích", "Tabáku (Nicotiana)", "Kvasinkách", "Myších"], "answer": 1, "explain": "Monoklonální protilátky v transgenním tabáku."},
+    {"q": "Linearizovaný plasmid má oproti kruhovému výhodu:", "options": ["Snazší vstup do buňky", "Definované konce – neporuší cDNA", "Vyšší integraci", "Žádnou selekci"], "answer": 1, "explain": "Nehrozí náhodné rozštěpení uvnitř funkční sekvence."},
+    {"q": "Pro High-Throughput Screening jsou lepší:", "options": ["Transientní transfekce", "Stabilní linie", "Primokultury", "Suspenze"], "answer": 1, "explain": "Konstantní exprese → reprodukovatelnost."},
+    {"q": "rbST je:", "options": ["Antibiotikum", "Rekombinantní bovinní somatotropin", "Virus", "Reportérový gen"], "answer": 1, "explain": "Kravský růstový hormon z bakterií, zvyšuje dojivost."},
+    {"q": "Safe-harbor lokus (např. AAVS1) se používá k:", "options": ["Náhodné integraci", "Cílenému knock-in bez pozičního efektu", "Selekci antibiotikem", "Transientní expresi"], "answer": 1, "explain": "Bezpečné místo pro cílenou integraci přes CRISPR."}
+  ],
+  "issues": []
+}

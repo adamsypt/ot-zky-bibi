@@ -92,23 +92,23 @@
         {
           "num": "13",
           "title": "Přenos cizorodé NK do buňky, důvody, techniky",
-          "short": "Přenos cizorodé NK do buňky, důvody, techniky",
+          "short": "Přenos NK: důvody a techniky",
           "file": "content/mtsb/kapitoly/13-prenos-cizorode-nk-do-bunky-duvody-techniky.md",
-          "drill": null
+          "drill": "content/mtsb/drill/13.json"
         },
         {
           "num": "14",
           "title": "Přenos cizorodé NK do buňky, stabilní/ transientní linie, biopharming",
-          "short": "Přenos cizorodé NK do buňky, stabilní/ transientní linie, biopharming",
+          "short": "Transient/stabilní linie, biopharming",
           "file": "content/mtsb/kapitoly/14-prenos-cizorode-nk-do-bunky-stabilni-transientni-l.md",
-          "drill": null
+          "drill": "content/mtsb/drill/14.json"
         },
         {
           "num": "15",
           "title": "Přenos cizorodé NK do buňky. Lipofekce+ virální transfekce (výhody, rozdíly)",
-          "short": "Přenos cizorodé NK do buňky. Lipofekce+ virální transfekce (výhody, rozdíly)",
+          "short": "Lipofekce vs. virální transdukce",
           "file": "content/mtsb/kapitoly/15-prenos-cizorode-nk-do-bunky-lipofekce-viralni-tran.md",
-          "drill": null
+          "drill": "content/mtsb/drill/15.json"
         },
         {
           "num": "16",

@@ -1,0 +1,28 @@
+{
+  "short": "Přenos NK: důvody a techniky",
+  "cards": [
+    {"q": "Jmenuj aspoň 4 důvody pro vnášení cizorodé NK do buněk.", "a": "Over-exprese, silencing/knockdown (RNAi), reportérové konstrukty, fúzní proteiny/tagy, studium mutantů, editace genomu (CRISPR), genová terapie a vakcíny, molekulární farmaření."},
+    {"q": "Proč NK nemůže projít membránou sama?", "a": "Záporně nabitá fosfátová kostra se odpuzuje od záporně nabité lipidové dvouvrstvy."},
+    {"q": "Jaké jsou tři hlavní skupiny metod přenosu NK?", "a": "Biochemické (lipofekce, Ca-fosfát, DEAE-dextran), fyzikální (elektroporace, mikroinjekce, gene gun, MATra) a virální (transdukce)."},
+    {"q": "Jak funguje lipofekce?", "a": "Kationické lipidy neutralizují náboj NK a tvoří lipoplexy, které fúzují/endocytují do buňky. Přenáší plazmidy, siRNA, mRNA i YAC; funguje i v séru."},
+    {"q": "Jak funguje kalcium-fosfátová metoda?", "a": "CaCl2 + Na3PO4 + DNA → nerozpustná sraženina s DNA, kterou buňka pohltí endocytózou. Levná, vyžaduje přesné pH (6,95)."},
+    {"q": "Jak funguje elektroporace / nukleofekce?", "a": "Vysokonapěťový pulz vytvoří dočasné póry v membráně → vstup NK. Nucleofector doručí NK přímo do jádra i u těžko transfekovatelných buněk."},
+    {"q": "K čemu slouží mikroinjekce a gene gun?", "a": "Mikroinjekce: přímé vpravení skleněnou pipetou (oocyty, ES buňky, transgenní zvířata). Gene gun: zlaté/wolframové částice s DNA nastřelené do rostlinných buněk se stěnou."},
+    {"q": "Jak funguje virální transdukce?", "a": "Rekombinantní virové vektory (lenti-, adeno-, AAV) doručí NK; replikace-neschopné částice se množí v balicích liniích (HEK293T). Téměř 100% účinnost, i nedělící se buňky."},
+    {"q": "Jaký je rozdíl transientní a stabilní transfekce?", "a": "Transientní: plasmid zůstává epizomálně, ztrácí se za 24–72 h. Stabilní: ~1/10⁴ buněk integruje DNA do genomu, nutný selekční tlak antibiotiky."},
+    {"q": "Jmenuj selekční antibiotika a jejich geny rezistence.", "a": "G418/neomycin (neo/NPT-II), hygromycin B (hph), puromycin (pac), blasticidin (bsr), zeocin (Sh ble)."},
+    {"q": "🗣 Jak forma doručení CRISPR ovlivňuje off-target efekty?", "a": "• Plasmid (DNA): Cas9 se exprimuje dlouho → více off-target zlomů.\n• mRNA: přechodná exprese → méně off-target.\n• RNP komplex (Cas9 protein + gRNA, elektroporace): rychlý a časově omezený efekt → nejnižší off-target.\n• Volba doručení je tedy klíčová pro specifitu."},
+    {"q": "🗣 Porovnej biochemické, fyzikální a virální metody přenosu.", "a": "• Biochemické (lipofekce): rychlé, levné, univerzální, ale slabší u primokultur.\n• Fyzikální (elektroporace): i těžké buňky a do jádra, ale vyšší mortalita a cena.\n• Virální: téměř 100% účinnost i u nedělících se buněk a stabilní integrace, ale pracná příprava, kapacitní limit (AAV ~4,5 kb) a bezpečnostní rizika."}
+  ],
+  "quiz": [
+    {"q": "Lipoplexy vznikají při:", "options": ["Elektroporaci", "Lipofekci", "Transdukci", "Mikroinjekci"], "answer": 1, "explain": "Kationické lipidy + NK = lipoplexy (lipofekce)."},
+    {"q": "Doručení NK přímo do jádra i u těžkých buněk umožňuje:", "options": ["DEAE-dextran", "Nucleofection (elektroporace)", "Kalcium-fosfát", "Gene gun do rostlin"], "answer": 1, "explain": "Amaxa Nucleofector doručí NK do jádra."},
+    {"q": "Gene gun (biolistika) se používá hlavně u:", "options": ["Krevních buněk", "Rostlinných buněk se stěnou", "Neuronů", "Bakterií"], "answer": 1, "explain": "Nastřelení částic překoná buněčnou stěnu rostlin."},
+    {"q": "Stabilní transfekce vyžaduje:", "options": ["Nic navíc", "Selekční tlak antibiotikem", "Virus", "Mikroinjekci"], "answer": 1, "explain": "Selekce vybere ~1/10⁴ buněk s integrací."},
+    {"q": "Transientní exprese trvá typicky:", "options": ["24–72 hodin", "Několik týdnů", "Trvale", "1 hodinu"], "answer": 0, "explain": "Plasmid se postupně ztrácí dělením."},
+    {"q": "Kapacitní limit AAV vektoru je cca:", "options": ["4,5 kb", "45 kb", "450 kb", "neomezený"], "answer": 0, "explain": "AAV pojme max. ~4,5 kb."},
+    {"q": "Selekční gen neo/NPT-II dává rezistenci k:", "options": ["Puromycinu", "G418/neomycinu", "Zeocinu", "Hygromycinu"], "answer": 1, "explain": "neo = rezistence ke geneticinu G418."},
+    {"q": "Nejnižší off-target efekt CRISPR dává doručení jako:", "options": ["Plasmid", "RNP komplex", "Stabilní linie", "Adenovirus"], "answer": 1, "explain": "RNP působí rychle a krátce."}
+  ],
+  "issues": []
+}
