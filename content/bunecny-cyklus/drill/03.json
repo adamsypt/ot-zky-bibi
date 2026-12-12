@@ -1,0 +1,32 @@
+{
+  "short": "Kontrolní systém: CDK, cykliny, SCF/APC",
+  "cards": [
+    {"q": "Co tvoří srdce kontrolního systému cyklu?", "a": "Cyklin-dependentní kinázy (CDK), řízené vazbou cyklinů, aktivační/inhibiční fosforylací, inhibitory (CKI) a proteolýzou (SCF, APC/C)."},
+    {"q": "Do jakých čtyř tříd se dělí cykliny?", "a": "G1-cykliny, G1/S-cykliny, S-cykliny a M-cykliny. Obsahují konzervovaný cyclin box."},
+    {"q": "Proč je samotná CDK neaktivní a co ji aktivuje?", "a": "T-smyčka blokuje aktivní místo. Vazba cyklinu místo přeskupí, ale plná aktivita vyžaduje fosforylaci T-smyčky kinázou CAK."},
+    {"q": "Jakou dvojí roli má u živočichů CAK (CDK7–CycH–Mat1)?", "a": "Aktivuje CDK (fosforylace T-smyčky) a zároveň fosforyluje CTD RNA polymerázy II pro bazální transkripci."},
+    {"q": "Co jsou Ringo/Speedy proteiny?", "a": "Nekanonické aktivátory CDK1/2 nezávislé na CAK, se sníženou citlivostí k p21/p27; u myší nezbytné pro meiotickou profázi I, v mitóze postradatelné."},
+    {"q": "Jak udržují Wee1 a Myt1 CDK1 neaktivní?", "a": "Inhibiční fosforylací: Wee1 (jaderná) fosforyluje Tyr15; Myt1 (membránová) fosforyluje Thr14 i Tyr15."},
+    {"q": "Co dělá fosfatáza Cdc25?", "a": "Odstraňuje inhibiční fosfáty (Thr14/Tyr15) z Cyklin B–CDK1 a tím ho aktivuje."},
+    {"q": "Jak vzniká přepínačové (bistabilní) spuštění mitózy?", "a": "Kladnou zpětnou vazbou: CDK1 inhibuje Wee1 a aktivuje Cdc25 → prudká, nevratná aktivace."},
+    {"q": "Jak působí rodina Cip/Kip (p21, p27, p57)?", "a": "Váže obě podjednotky; primárně inhibuje G1/S- a S-CDK (CDK2). U Cyklin D–CDK4/6 paradoxně funguje jako chaperon pro sestavení komplexu."},
+    {"q": "Jak působí rodina INK4 (p16 aj.)?", "a": "Specificky inhibuje monomerní CDK4/6: váže se z opačné strany než cyklin, deformuje laloky, uvolní ATP a brání vazbě cyklinu D."},
+    {"q": "Co rozpoznává komplex SCF na substrátech?", "a": "Pouze fosforylované substráty – přes vyměnitelnou podjednotku s F-boxem. Degraduje např. Sic1, cyklin E, p27, Cdc25A, Wee1."},
+    {"q": "Co dělá APC/C a jak pozná substráty?", "a": "Anafázi podporující komplex; degrony D-box nebo KEN-box (fosforylace není nutná). Spouští degradaci sekurinu a mitotických cyklinů."},
+    {"q": "Jaký je rozdíl mezi koaktivátory Cdc20 a Cdh1 APC/C?", "a": "APC/C^Cdc20 se aktivuje v mitóze (fosforylací CDK1/Plk1), degraduje sekurin a cykliny. APC/C^Cdh1 udržuje degradaci cyklinů po celou G1 (aktivní v nízké CDK)."},
+    {"q": "🗣 Vyjmenuj způsoby regulace aktivity CDK.", "a": "• Vazba cyklinu (nutná pro bazální aktivitu).\n• Aktivační fosforylace T-smyčky kinázou CAK.\n• Inhibiční fosforylace Thr14/Tyr15 (Wee1/Myt1) a její odstranění (Cdc25).\n• Vazba inhibitorů CKI (Cip/Kip, INK4).\n• Nevratná proteolýza cyklinů (SCF, APC/C)."},
+    {"q": "🗣 Vysvětli, proč jsou přechody cyklu nevratné a jednosměrné.", "a": "• Bistabilní přepínače s kladnou zpětnou vazbou (CDK1 ↔ Wee1/Cdc25) → ostré, nevratné spuštění.\n• Ubikvitin-dependentní proteolýza (SCF, APC/C) nevratně odstraní regulátory.\n• Degradace cyklinů resetuje aktivitu CDK a brání návratu do předchozí fáze.\n• Výsledkem je robustní, jednosměrný postup cyklem."}
+  ],
+  "quiz": [
+    {"q": "Plnou aktivitu CDK zajišťuje fosforylace T-smyčky kinázou:", "options": ["Wee1", "CAK", "Myt1", "Plk1"], "answer": 1, "explain": "CAK (CDK-activating kinase) fosforyluje aktivační T-smyčku."},
+    {"q": "Inhibiční fosforylaci Tyr15 na CDK1 provádí:", "options": ["Cdc25", "CAK", "Wee1", "APC/C"], "answer": 2, "explain": "Wee1 (a Myt1) fosforylují inhibičně; Cdc25 fosfát odstraňuje."},
+    {"q": "Fosfatáza Cdc25 způsobí:", "options": ["Inaktivaci CDK1", "Aktivaci CDK1", "Degradaci cyklinu", "Syntézu DNA"], "answer": 1, "explain": "Odstraní inhibiční fosfáty a aktivuje Cyklin B–CDK1."},
+    {"q": "Rodina INK4 specificky inhibuje:", "options": ["CDK1", "CDK2", "CDK4/6", "všechny CDK"], "answer": 2, "explain": "INK4 (p16 aj.) cílí monomerní CDK4 a CDK6."},
+    {"q": "Komplex SCF rozpoznává substráty:", "options": ["Fosforylované (přes F-box)", "Pouze přes D-box", "Nefosforylované", "Podle velikosti"], "answer": 0, "explain": "F-box podjednotka SCF váže fosforylované substráty."},
+    {"q": "APC/C rozpoznává substráty přes:", "options": ["F-box", "RXL motiv", "D-box / KEN-box", "PAM motiv"], "answer": 2, "explain": "Degrony D-box a KEN-box; fosforylace substrátu není nutná."},
+    {"q": "Který koaktivátor APC/C udržuje degradaci cyklinů po celou G1?", "options": ["Cdc20", "Cdh1", "Skp2", "β-TrCP"], "answer": 1, "explain": "APC/C^Cdh1 je aktivní při nízké CDK aktivitě v G1."},
+    {"q": "U Cyklin D–CDK4/6 fungují Cip/Kip proteiny paradoxně jako:", "options": ["Inhibitory", "Chaperony pro sestavení komplexu", "Proteázy", "Transkripční faktory"], "answer": 1, "explain": "Místo inhibice pomáhají sestavit a stabilizovat aktivní komplex."},
+    {"q": "Přepínačové spuštění mitózy zajišťuje:", "options": ["Náhodná difúze", "Kladná zpětná vazba CDK1–Cdc25/Wee1", "Konstantní transkripce", "Jen teplota"], "answer": 1, "explain": "CDK1 aktivuje Cdc25 a inhibuje Wee1 → bistabilní přepínač."}
+  ],
+  "issues": []
+}

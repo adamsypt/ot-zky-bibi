@@ -8,14 +8,15 @@
 </head>
 <body>
   <header class="topbar">
-    <button id="menuBtn" class="icon-btn" aria-label="Kapitoly">☰</button>
-    <h1 id="courseTitle">Učení</h1>
+    <button id="menuBtn" class="icon-btn" aria-label="Menu">☰</button>
+    <select id="subjectSel" aria-label="Předmět"></select>
+    <div class="spacer"></div>
     <div id="pomodoro" class="pomo work">
       <span id="pomoLabel">Učení</span>
       <span id="pomoTime">20:00</span>
       <button id="pomoToggle" class="icon-btn" aria-label="Start">▶</button>
       <button id="pomoReset" class="icon-btn" aria-label="Reset">↺</button>
-      <span id="pomoCount" title="Dokončené bloky">🍅 0</span>
+      <span id="pomoCount" title="Dokončené bloky učení">🍅 0</span>
     </div>
   </header>
 
@@ -28,6 +29,8 @@
         <li><button class="chap" data-global="cards">🃏 Všechny kartičky</button></li>
         <li><button class="chap" data-global="quiz">📝 Velký test</button></li>
       </ul>
+      <div class="side-head">Ke stažení</div>
+      <div id="downloads" class="downloads"></div>
       <button id="resetProgress" class="link-btn">Vymazat postup</button>
     </nav>
 
@@ -37,11 +40,10 @@
         <button data-tab="cards">🃏 Kartičky</button>
         <button data-tab="quiz">📝 Test</button>
       </div>
-      <section id="view"></section>
+      <section id="view"><p class="meta">Načítám…</p></section>
     </main>
   </div>
 
-  <script src="content/course.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

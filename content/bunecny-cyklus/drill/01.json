@@ -1,0 +1,34 @@
+{
+  "short": "Přehled a principy cyklu",
+  "cards": [
+    {"q": "Co se děje v S fázi?", "a": "Replikace DNA a duplikace chromozomů. Začíná z mnoha replikačních počátků, probíhá obousměrně; roste syntéza histonů a kohezinů."},
+    {"q": "Z čeho se skládá M fáze?", "a": "Z jaderného dělení (mitózy) a rozdělení buňky (cytokineze)."},
+    {"q": "Které fáze tvoří interfázi?", "a": "G1, S a G2 – období mezi dvěma M fázemi. G1 a G2 jsou mezerové (gap) fáze pro růst a kontrolu."},
+    {"q": "Co je G0 fáze?", "a": "Dlouhodobý nedělící se klidový stav, do kterého vstupuje většina diferencovaných lidských buněk."},
+    {"q": "V jaké fázi se buňka rozhoduje o dalším osudu (proliferace / G0)?", "a": "V G1 fázi."},
+    {"q": "Kdy spojuje sesterské chromatidy koheze a čím?", "a": "Vznikají v S fázi a drží je kohezin; rozpojí se v anafázi."},
+    {"q": "Proč musí být centrozom duplikován přesně jednou za cyklus?", "a": "Je v buňce v jediné kopii a organizuje vřeténko; každá dceřiná buňka musí dostat právě jeden (duplikace obvykle v S fázi)."},
+    {"q": "Jak se mezi dceřiné buňky rozdělí velké membránové organely (Golgi)?", "a": "Před dělením se fragmentují na malé váčky, ty se rozdělí rovnoměrně a po cytokinezi se organela znovu složí."},
+    {"q": "Co je endoreduplikace a kde ji najdeme?", "a": "Opakovaná replikace DNA bez mitózy a cytokineze → obří polytenní chromozomy, např. slinné žlázy larev Drosophily."},
+    {"q": "Čím se liší meióza od mitózy v počtu dělení a výsledku?", "a": "Jedna S fáze a dvě kola segregace (meióza I – homology, meióza II – sesterské chromatidy) → 4 haploidní buňky z 1 diploidní."},
+    {"q": "Jmenuj tři hlavní kontrolní body cyklu.", "a": "1) Start / restrikční bod (pozdní G1), 2) G2/M, 3) přechod metafáze–anafáze (SAC)."},
+    {"q": "Co hlídá kontrolní bod Start / restrikční bod?", "a": "Vhodnost prostředí (živiny, růstové faktory) a integritu DNA před aktivací G1/S-CDK a vstupem do S fáze."},
+    {"q": "Co hlídá kontrolní bod G2/M?", "a": "Dokončení a bezchybnost replikace DNA; při poškození blokuje aktivaci mitotických CDK a dá čas na opravu."},
+    {"q": "Co dělá kontrolní bod sestavení vřeténka (SAC)?", "a": "Oddaluje anafázi inhibicí APC/C, dokud nejsou všechny chromozomy správně připojené na vřeténko."},
+    {"q": "Čím se liší G1 kontrolní bod u embryonálních kmenových buněk (ESC) od somatických?", "a": "U ESC je slabý/nefunkční → velmi rychlý přechod do S fáze; CDK2 je díky trvale vysokým cyklinům E a A konstitutivně aktivní."},
+    {"q": "🗣 Vysvětli, proč je buněčný cyklus řízen „autonomním\" kontrolním systémem.", "a": "• Pořadí a načasování událostí neurčují samotné procesy replikace/dělení, ale nadřazený regulační systém (oscilace CDK).\n• Zajišťuje, že další fáze začne, až je předchozí dokončená (závislost událostí).\n• Vyhodnocuje vnitřní i vnější podmínky v kontrolních bodech.\n• Je nezávislý na vykonavatelích → lze jej studovat i v bezbuněčných extraktech."},
+    {"q": "🗣 Porovnej cyklus somatické a embryonální kmenové buňky.", "a": "• G1 bod: somatická plně funkční (kontrola DNA, velikosti, G0) vs. ESC slabý → rychlý vstup do S.\n• Cykliny: somatická cyklická akumulace/degradace E a A vs. ESC trvale vysoké → nepřetržitá aktivita CDK2.\n• Chromatin: diferencované uzavřenější heterochromatin vs. ESC otevřený, faktory pluripotence Oct4/Sox2/Nanog.\n• Výsledek: ESC cyklus je rychlý s krátkou G1 a oslabenými kontrolními body."}
+  ],
+  "quiz": [
+    {"q": "Ve které fázi probíhá replikace DNA?", "options": ["G1", "S", "G2", "M"], "answer": 1, "explain": "S (syntetická) fáze = replikace DNA a duplikace chromozomů."},
+    {"q": "Co NEpatří do M fáze?", "options": ["Mitóza", "Cytokineze", "Replikace DNA", "Segregace chromatid"], "answer": 2, "explain": "Replikace DNA probíhá v S fázi, ne v M fázi."},
+    {"q": "Klidový nedělící se stav diferencovaných buněk se značí:", "options": ["G0", "G2", "S", "M"], "answer": 0, "explain": "G0 je dlouhodobý klidový stav mimo cyklus."},
+    {"q": "Proč musí být centrozom duplikován právě jednou za cyklus?", "options": ["Je v jediné kopii a organizuje vřeténko", "Obsahuje veškerou DNA", "Produkuje cykliny", "Je to zdroj ATP"], "answer": 0, "explain": "Jediná kopie centrozomu se duplikuje v S fázi, aby každá dceřiná buňka dostala právě jeden."},
+    {"q": "Kolik haploidních buněk vznikne z jedné diploidní meiózou?", "options": ["2", "3", "4", "8"], "answer": 2, "explain": "Dvě kola segregace po jedné S fázi → 4 haploidní buňky."},
+    {"q": "Který kontrolní bod odkládá anafázi při špatném připojení chromozomů?", "options": ["Start / restrikční bod", "G1/S bod", "G2/M bod", "SAC (kontrolní bod vřeténka)"], "answer": 3, "explain": "SAC inhibuje APC/C, dokud nejsou chromozomy správně připojené."},
+    {"q": "Polytenní chromozomy vznikají mechanismem:", "options": ["Meiózy", "Endoreduplikace", "Cytokineze", "Apoptózy"], "answer": 1, "explain": "Endoreduplikace = opakovaná replikace bez dělení."},
+    {"q": "Čím je typický cyklus embryonálních kmenových buněk?", "options": ["Dlouhá G1 a silný restrikční bod", "Krátká/slabá G1 a konstitutivní aktivita CDK2", "Chybějící S fáze", "Žádná mitóza"], "answer": 1, "explain": "ESC mají slabý G1 bod a trvale vysoké cykliny E/A → rychlý cyklus."},
+    {"q": "Sesterské chromatidy k sobě po replikaci drží:", "options": ["Kohezin", "Myozin", "Tubulin", "Laminy"], "answer": 0, "explain": "Kohezin spojuje sesterské chromatidy od S fáze do anafáze."}
+  ],
+  "issues": []
+}

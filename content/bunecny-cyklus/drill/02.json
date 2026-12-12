@@ -1,0 +1,32 @@
+{
+  "short": "Modelové organismy a metody",
+  "cards": [
+    {"q": "Proč fungují regulační proteiny cyklu i po přenosu mezi druhy?", "a": "Aparát pro replikaci/dělení a logika kontrolního systému jsou mezi eukaryoty vysoce konzervované."},
+    {"q": "Jak se dělí pučící kvasinka S. cerevisiae a co indikuje fázi cyklu?", "a": "Asymetricky tvorbou pupenu; velikost pupenu ukazuje fázi cyklu."},
+    {"q": "Čím je typická dělivá kvasinka S. pombe?", "a": "Tyčinkovitá, roste prodlužováním na koncích (délka = fáze cyklu), dělí se septem ve středu. Regulace vstupu do M se podobá živočichům."},
+    {"q": "Proč je výhodná haploidní kvasinková genetika?", "a": "Recesivní mutace se v haploidu hned projeví (nejsou maskované druhou alelou) + vysoká účinnost homologní rekombinace pro cílené zásahy."},
+    {"q": "Co jsou cdc mutanty a k čemu slouží?", "a": "Teplotně senzitivní mutanty genů cell-division-cycle; umožní studovat esenciální geny. Prokázaly závislost pozdějších událostí na dokončení předchozích."},
+    {"q": "Které geny kódují ortology lidské CDK1 u kvasinek?", "a": "cdc2+ u S. pombe a CDC28 u S. cerevisiae."},
+    {"q": "Kolik dělení a jak proběhne v časném embryu Xenopa po oplození?", "a": "12 rychlých synchronních dělení bez růstu a bez kontrolních bodů (jen S a M) → blastula ~4000 buněk."},
+    {"q": "Co je midblastulová tranzice (MBT)?", "a": "Bod, kdy embryo spustí vlastní transkripci; cyklus se zpomalí, desynchronizuje a získá G1/G2 fáze i kontrolní body."},
+    {"q": "K čemu slouží cytoplazmatické extrakty z vajíček Xenopa?", "a": "Rekonstrukce časného cyklu in vitro; lze přidávat proteiny, inhibitory i protilátky bez mikroinjekce."},
+    {"q": "Co vzniká v časném embryu Drosophily a jak?", "a": "13 rychlých synchronních jaderných dělení bez cytokineze → syncytiální blastoderm; po cyklu 13 celularizace."},
+    {"q": "Na čem je založena metoda FUCCI?", "a": "Červený FP fúzovaný s Cdt1 (G1 a časná S) a zelený s Gemininem (S a G2): buňky svítí červeně v G1, žlutě na G1/S, zeleně v S/G2."},
+    {"q": "Jak funguje dvojitý thymidinový blok?", "a": "Synchronizace buněk (HeLa) na počátku S fáze; po uvolnění buňky postupují společně cyklem (2n → 4n mitóza ~8 h → 2n ~12 h)."},
+    {"q": "Co měří průtoková cytometrie (FACS) na buňkách cyklu?", "a": "Obsah DNA (propidium jodid, DAPI, Hoechst…), mitochondriální potenciál, viabilitu, markery (BrdU, cykliny, fosfo-histon H3 Ser10 = mitóza) – tisíce buněk v proudu."},
+    {"q": "Který marker FACS značí mitotické buňky?", "a": "Fosfo-histon H3 na Ser10."},
+    {"q": "🗣 Proč se k objevu regulace CDK hodila zrovna S. pombe?", "a": "• Regulace vstupu do M fáze se silně podobá mnohobuněčným živočichům.\n• Délka tyčinkovité buňky přímo odráží fázi cyklu → snadné fenotypy.\n• Dostupné cdc mutanty (ts) umožnily genetickou pitvu esenciálních genů.\n• Gen cdc2+ je ortolog lidské CDK1 → přenositelnost poznatků."},
+    {"q": "🗣 Jaké metody použiješ k určení fáze cyklu u populace buněk?", "a": "• FACS – obsah DNA (2n vs 4n), fosfo-H3 pro mitózu, cykliny.\n• FUCCI – živé rozlišení G1 vs S/G2 barvou.\n• Mikroskopie – morfologie (zaokrouhlení v mitóze, pučení kvasinek).\n• Synchronizace (thymidinový blok, ts mutanty) + časosběr."}
+  ],
+  "quiz": [
+    {"q": "Délka buňky přímo odráží fázi cyklu u:", "options": ["S. cerevisiae", "S. pombe", "Xenopus", "Drosophila"], "answer": 1, "explain": "Tyčinkovitá S. pombe roste prodlužováním konců."},
+    {"q": "cdc2+ (S. pombe) a CDC28 (S. cerevisiae) kódují ortolog:", "options": ["Cyklinu B", "CDK1", "APC/C", "Wee1"], "answer": 1, "explain": "Oba geny kódují ortology lidské kinázy CDK1."},
+    {"q": "Časná dělení embrya Xenopa postrádají:", "options": ["Replikaci DNA", "Mitózu", "Kontrolní body a růst", "Chromozomy"], "answer": 2, "explain": "Jen střídání S a M, bez růstu a bez kontrolních bodů."},
+    {"q": "Metoda FUCCI rozlišuje buňky pomocí:", "options": ["Dvou barev – Cdt1 a Geminin", "Radioaktivního thymidinu", "Elektroforézy", "PCR"], "answer": 0, "explain": "Červený Cdt1 (G1) a zelený Geminin (S/G2)."},
+    {"q": "Syncytiální blastoderm (jaderná dělení bez cytokineze) je typický pro:", "options": ["Kvasinky", "Drosophila", "Člověka", "Rostliny"], "answer": 1, "explain": "Časné embryo Drosophily: 13 jaderných dělení bez cytokineze."},
+    {"q": "Mitotické buňky se ve FACS značí protilátkou proti:", "options": ["Fosfo-histonu H3 (Ser10)", "Aktinu", "Tubulinu", "GAPDH"], "answer": 0, "explain": "Fosfo-H3 Ser10 je marker mitózy."},
+    {"q": "Výhoda haploidní kvasinkové genetiky je, že:", "options": ["Recesivní mutace se hned projeví", "Buňky nerostou", "Nemají DNA", "Nelze je transformovat"], "answer": 0, "explain": "V haploidu není mutace maskovaná druhou alelou."},
+    {"q": "Dvojitý thymidinový blok synchronizuje buňky na:", "options": ["Konci mitózy", "Počátku S fáze", "G0", "G2/M přechodu"], "answer": 1, "explain": "Zastavuje buňky na počátku S fáze (např. HeLa)."}
+  ],
+  "issues": []
+}

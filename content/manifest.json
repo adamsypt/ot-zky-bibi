@@ -1,0 +1,286 @@
+{
+  "title": "Učení",
+  "subjects": [
+    {
+      "id": "mtsb",
+      "label": "MTSB – otázky na zkoušku",
+      "chapters": [
+        {
+          "num": "01",
+          "title": "Popište stručně 2 objevy, které byly v posledních letech oceněny NC za chemii/ medicínu a fyziologii",
+          "short": "Popište stručně 2 objevy, které byly v posledních letech oceněny NC za chemii/ medicínu a fyziologii",
+          "file": "content/mtsb/kapitoly/01-popiste-strucne-2-objevy-ktere-byly-v-poslednich-l.md",
+          "drill": null
+        },
+        {
+          "num": "02",
+          "title": "Stručný popis a použití (příklady) elektromigračních metod",
+          "short": "Stručný popis a použití (příklady) elektromigračních metod",
+          "file": "content/mtsb/kapitoly/02-strucny-popis-a-pouziti-priklady-elektromigracnich.md",
+          "drill": null
+        },
+        {
+          "num": "03",
+          "title": "Luminiscence – princip a praktické využití",
+          "short": "Luminiscence – princip a praktické využití",
+          "file": "content/mtsb/kapitoly/03-luminiscence-princip-a-prakticke-vyuziti.md",
+          "drill": null
+        },
+        {
+          "num": "04",
+          "title": "Fluorescence, princip (vlastnosti excitačního a emitovaného záření). Typy přístrojů/ metody využívající fluorescenci",
+          "short": "Fluorescence, princip (vlastnosti excitačního a emitovaného záření). Typy přístrojů/ metody využívající fluorescenci",
+          "file": "content/mtsb/kapitoly/04-fluorescence-princip-vlastnosti-excitacniho-a-emit.md",
+          "drill": null
+        },
+        {
+          "num": "05",
+          "title": "Fluorescence, princip (vlastnosti excitačního a emitovaného záření). GFP protein, Kvantové tečky, FRET, FRAP",
+          "short": "Fluorescence, princip (vlastnosti excitačního a emitovaného záření). GFP protein, Kvantové tečky, FRET, FRAP",
+          "file": "content/mtsb/kapitoly/05-fluorescence-princip-vlastnosti-excitacniho-a-emit.md",
+          "drill": null
+        },
+        {
+          "num": "06",
+          "title": "Hybridizační metody (základní princip), sondy, použití/ metody",
+          "short": "Hybridizační metody (základní princip), sondy, použití/ metody",
+          "file": "content/mtsb/kapitoly/06-hybridizacni-metody-zakladni-princip-sondy-pouziti.md",
+          "drill": null
+        },
+        {
+          "num": "07",
+          "title": "Chemiluminiscence/ bioluminiscence. Princip, použití",
+          "short": "Chemiluminiscence/ bioluminiscence. Princip, použití",
+          "file": "content/mtsb/kapitoly/07-chemiluminiscence-bioluminiscence-princip-pouziti.md",
+          "drill": null
+        },
+        {
+          "num": "08",
+          "title": "Buněčné kultury (typy – dle životnosti, typu buněk), použití, kultivace",
+          "short": "Buněčné kultury (typy – dle životnosti, typu buněk), použití, kultivace",
+          "file": "content/mtsb/kapitoly/08-bunecne-kultury-typy-dle-zivotnosti-typu-bunek-pou.md",
+          "drill": null
+        },
+        {
+          "num": "09",
+          "title": "Buněčné kultury (kultivace, typy kultur dle morfologie kultury – 2 D/ 3 D)",
+          "short": "Buněčné kultury (kultivace, typy kultur dle morfologie kultury – 2 D/ 3 D)",
+          "file": "content/mtsb/kapitoly/09-bunecne-kultury-kultivace-typy-kultur-dle-morfolog.md",
+          "drill": null
+        },
+        {
+          "num": "10",
+          "title": "2 D vs. 3 D buněčné kultury, výhody, nevýhody, aplikace",
+          "short": "2 D vs. 3 D buněčné kultury, výhody, nevýhody, aplikace",
+          "file": "content/mtsb/kapitoly/10-2-d-vs-3-d-bunecne-kultury-vyhody-nevyhody-aplikac.md",
+          "drill": null
+        },
+        {
+          "num": "11",
+          "title": "Buněčné kultury – testování viability buněk (princip a alespoň 3 metody – každá cílená na odlišnou buněčnou organelu)",
+          "short": "Buněčné kultury – testování viability buněk (princip a alespoň 3 metody – každá cílená na odlišnou buněčnou organelu)",
+          "file": "content/mtsb/kapitoly/11-bunecne-kultury-testovani-viability-bunek-princip-.md",
+          "drill": null
+        },
+        {
+          "num": "12",
+          "title": "Centrální dogma molekulární biologie, metody sledování transkripce genů",
+          "short": "Centrální dogma molekulární biologie, metody sledování transkripce genů",
+          "file": "content/mtsb/kapitoly/12-centralni-dogma-molekularni-biologie-metody-sledov.md",
+          "drill": null
+        },
+        {
+          "num": "13",
+          "title": "Přenos cizorodé NK do buňky, důvody, techniky",
+          "short": "Přenos cizorodé NK do buňky, důvody, techniky",
+          "file": "content/mtsb/kapitoly/13-prenos-cizorode-nk-do-bunky-duvody-techniky.md",
+          "drill": null
+        },
+        {
+          "num": "14",
+          "title": "Přenos cizorodé NK do buňky, stabilní/ transientní linie, biopharming",
+          "short": "Přenos cizorodé NK do buňky, stabilní/ transientní linie, biopharming",
+          "file": "content/mtsb/kapitoly/14-prenos-cizorode-nk-do-bunky-stabilni-transientni-l.md",
+          "drill": null
+        },
+        {
+          "num": "15",
+          "title": "Přenos cizorodé NK do buňky. Lipofekce+ virální transfekce (výhody, rozdíly)",
+          "short": "Přenos cizorodé NK do buňky. Lipofekce+ virální transfekce (výhody, rozdíly)",
+          "file": "content/mtsb/kapitoly/15-prenos-cizorode-nk-do-bunky-lipofekce-viralni-tran.md",
+          "drill": null
+        },
+        {
+          "num": "16",
+          "title": "Ovlivnění genové exprese na úrovni genu (DNA manipulace) a na úrovni RNA (porovnání, použití), miRNA (microRNA)",
+          "short": "Ovlivnění genové exprese na úrovni genu (DNA manipulace) a na úrovni RNA (porovnání, použití), miRNA (microRNA)",
+          "file": "content/mtsb/kapitoly/16-ovlivneni-genove-exprese-na-urovni-genu-dna-manipu.md",
+          "drill": null
+        },
+        {
+          "num": "17",
+          "title": "Editace genu (techniky, kterými editujeme genem, princip + typy reparací, Fok1 nukleáza)",
+          "short": "Editace genu (techniky, kterými editujeme genem, princip + typy reparací, Fok1 nukleáza)",
+          "file": "content/mtsb/kapitoly/17-editace-genu-techniky-kterymi-editujeme-genem-prin.md",
+          "drill": null
+        },
+        {
+          "num": "18",
+          "title": "Crispr/Cas9 systém (z čeho vychází objev + princip)",
+          "short": "Crispr/Cas9 systém (z čeho vychází objev + princip)",
+          "file": "content/mtsb/kapitoly/18-crispr-cas9-system-z-ceho-vychazi-objev-princip.md",
+          "drill": null
+        },
+        {
+          "num": "19",
+          "title": "Crispr/Cas9 systém, jeho složky a vnesení do buňky",
+          "short": "Crispr/Cas9 systém, jeho složky a vnesení do buňky",
+          "file": "content/mtsb/kapitoly/19-crispr-cas9-system-jeho-slozky-a-vneseni-do-bunky.md",
+          "drill": null
+        },
+        {
+          "num": "20",
+          "title": "Crispr/Cas9 systém, princip a modifikace sytému (použití – nickázy, deaktivované Cas nukleázy)",
+          "short": "Crispr/Cas9 systém, princip a modifikace sytému (použití – nickázy, deaktivované Cas nukleázy)",
+          "file": "content/mtsb/kapitoly/20-crispr-cas9-system-princip-a-modifikace-sytemu-pou.md",
+          "drill": null
+        },
+        {
+          "num": "21",
+          "title": "Crispr/Cas9 systém, princip, použití v praxi, vize",
+          "short": "Crispr/Cas9 systém, princip, použití v praxi, vize",
+          "file": "content/mtsb/kapitoly/21-crispr-cas9-system-princip-pouziti-v-praxi-vize.md",
+          "drill": null
+        },
+        {
+          "num": "22",
+          "title": "Sledování translace (v expresních systémech, v živé buňce, ….volné téma napříč všemi přednáškami)",
+          "short": "Sledování translace (v expresních systémech, v živé buňce, ….volné téma napříč všemi přednáškami)",
+          "file": "content/mtsb/kapitoly/22-sledovani-translace-v-expresnich-systemech-v-zive-.md",
+          "drill": null
+        },
+        {
+          "num": "23",
+          "title": "Eukaryotická mitochondrie+ její modifikace (organely), genetický kód/ nestandartní – translace odchylky translace",
+          "short": "Eukaryotická mitochondrie+ její modifikace (organely), genetický kód/ nestandartní – translace odchylky translace",
+          "file": "content/mtsb/kapitoly/23-eukaryoticka-mitochondrie-jeji-modifikace-organely.md",
+          "drill": null
+        },
+        {
+          "num": "24",
+          "title": "Endosymbióza, typy organel, důsledky pro genom, typy DNA/ nukleomorf/ ribozómy, syntéza proteinů a jejich transport",
+          "short": "Endosymbióza, typy organel, důsledky pro genom, typy DNA/ nukleomorf/ ribozómy, syntéza proteinů a jejich transport",
+          "file": "content/mtsb/kapitoly/24-endosymbioza-typy-organel-dusledky-pro-genom-typy-.md",
+          "drill": null
+        },
+        {
+          "num": "25",
+          "title": "Klasická vs. Redukovaná mitochondrie. (typy, genom, proteinové dráhy, proteinový transport)",
+          "short": "Klasická vs. Redukovaná mitochondrie. (typy, genom, proteinové dráhy, proteinový transport)",
+          "file": "content/mtsb/kapitoly/25-klasicka-vs-redukovana-mitochondrie-typy-genom-pro.md",
+          "drill": null
+        }
+      ],
+      "downloads": {
+        "md": "content/mtsb/mtsb.md",
+        "html": "content/mtsb/mtsb.html",
+        "docx": "content/mtsb/mtsb.docx"
+      }
+    },
+    {
+      "id": "bunecny-cyklus",
+      "label": "Buněčný cyklus",
+      "chapters": [
+        {
+          "num": "01",
+          "title": "Buněčný cyklus — přehled, organizace a základní principy",
+          "short": "Přehled a principy cyklu",
+          "file": "content/bunecny-cyklus/kapitoly/01-bunecny-cyklus-prehled-organizace-a-zakladni-princ.md",
+          "drill": "content/bunecny-cyklus/drill/01.json"
+        },
+        {
+          "num": "02",
+          "title": "Modelové organismy a metody analýzy buněčného cyklu",
+          "short": "Modelové organismy a metody",
+          "file": "content/bunecny-cyklus/kapitoly/02-modelove-organismy-a-metody-analyzy-bunecneho-cykl.md",
+          "drill": "content/bunecny-cyklus/drill/02.json"
+        },
+        {
+          "num": "03",
+          "title": "Kontrolní systém buněčného cyklu",
+          "short": "Kontrolní systém: CDK, cykliny, SCF/APC",
+          "file": "content/bunecny-cyklus/kapitoly/03-kontrolni-system-bunecneho-cyklu.md",
+          "drill": "content/bunecny-cyklus/drill/03.json"
+        },
+        {
+          "num": "04",
+          "title": "Duplikace chromozomů a chromatinu v S fázi",
+          "short": "Duplikace chromozomů a chromatinu v S fázi",
+          "file": "content/bunecny-cyklus/kapitoly/04-duplikace-chromozomu-a-chromatinu-v-s-fazi.md",
+          "drill": null
+        },
+        {
+          "num": "05",
+          "title": "Časná mitóza — vstup do M fáze, kondenzace a koheze",
+          "short": "Časná mitóza — vstup do M fáze, kondenzace a koheze",
+          "file": "content/bunecny-cyklus/kapitoly/05-casna-mitoza-vstup-do-m-faze-kondenzace-a-koheze.md",
+          "drill": null
+        },
+        {
+          "num": "06",
+          "title": "Sestavení mitotického vřeténka a kongrese chromozomů",
+          "short": "Sestavení mitotického vřeténka a kongrese chromozomů",
+          "file": "content/bunecny-cyklus/kapitoly/06-sestaveni-mitotickeho-vretenka-a-kongrese-chromozo.md",
+          "drill": null
+        },
+        {
+          "num": "07",
+          "title": "Dokončení mitózy — kontrolní bod vřeténka, anafáze a telofáze",
+          "short": "Dokončení mitózy — kontrolní bod vřeténka, anafáze a telofáze",
+          "file": "content/bunecny-cyklus/kapitoly/07-dokonceni-mitozy-kontrolni-bod-vretenka-anafaze-a-.md",
+          "drill": null
+        },
+        {
+          "num": "08",
+          "title": "Cytokineze — rozdělení buňky",
+          "short": "Cytokineze — rozdělení buňky",
+          "file": "content/bunecny-cyklus/kapitoly/08-cytokineze-rozdeleni-bunky.md",
+          "drill": null
+        },
+        {
+          "num": "09",
+          "title": "Meióza a kondenzace chromatinu spermií",
+          "short": "Meióza a kondenzace chromatinu spermií",
+          "file": "content/bunecny-cyklus/kapitoly/09-meioza-a-kondenzace-chromatinu-spermii.md",
+          "drill": null
+        },
+        {
+          "num": "10",
+          "title": "Kontrola buněčné proliferace a růstu",
+          "short": "Kontrola buněčné proliferace a růstu",
+          "file": "content/bunecny-cyklus/kapitoly/10-kontrola-bunecne-proliferace-a-rustu.md",
+          "drill": null
+        },
+        {
+          "num": "11",
+          "title": "Buněčná smrt — nekróza, apoptóza a mitotická katastrofa",
+          "short": "Buněčná smrt — nekróza, apoptóza a mitotická katastrofa",
+          "file": "content/bunecny-cyklus/kapitoly/11-bunecna-smrt-nekroza-apoptoza-a-mitoticka-katastro.md",
+          "drill": null
+        },
+        {
+          "num": "12",
+          "title": "Regulovaná nekróza, autofagie a lyzozomální dráhy",
+          "short": "Regulovaná nekróza, autofagie a lyzozomální dráhy",
+          "file": "content/bunecny-cyklus/kapitoly/12-regulovana-nekroza-autofagie-a-lyzozomalni-drahy.md",
+          "drill": null
+        }
+      ],
+      "downloads": {
+        "md": "content/bunecny-cyklus/bunecny-cyklus.md",
+        "html": "content/bunecny-cyklus/bunecny-cyklus.html",
+        "docx": "content/bunecny-cyklus/bunecny-cyklus.docx"
+      }
+    }
+  ]
+}
