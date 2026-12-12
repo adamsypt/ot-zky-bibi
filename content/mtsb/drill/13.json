@@ -20,9 +20,7 @@
     {"q": "Gene gun (biolistika) se používá hlavně u:", "options": ["Krevních buněk", "Rostlinných buněk se stěnou", "Neuronů", "Bakterií"], "answer": 1, "explain": "Nastřelení částic překoná buněčnou stěnu rostlin."},
     {"q": "Stabilní transfekce vyžaduje:", "options": ["Nic navíc", "Selekční tlak antibiotikem", "Virus", "Mikroinjekci"], "answer": 1, "explain": "Selekce vybere ~1/10⁴ buněk s integrací."},
     {"q": "Transientní exprese trvá typicky:", "options": ["24–72 hodin", "Několik týdnů", "Trvale", "1 hodinu"], "answer": 0, "explain": "Plasmid se postupně ztrácí dělením."},
-    {"q": "Kapacitní limit AAV vektoru je cca:", "options": ["4,5 kb", "45 kb", "450 kb", "neomezený"], "answer": 0, "explain": "AAV pojme max. ~4,5 kb."},
-    {"q": "Selekční gen neo/NPT-II dává rezistenci k:", "options": ["Puromycinu", "G418/neomycinu", "Zeocinu", "Hygromycinu"], "answer": 1, "explain": "neo = rezistence ke geneticinu G418."},
-    {"q": "Nejnižší off-target efekt CRISPR dává doručení jako:", "options": ["Plasmid", "RNP komplex", "Stabilní linie", "Adenovirus"], "answer": 1, "explain": "RNP působí rychle a krátce."}
+    {"q": "Selekční gen neo/NPT-II dává rezistenci k:", "options": ["Puromycinu", "G418/neomycinu", "Zeocinu", "Hygromycinu"], "answer": 1, "explain": "neo = rezistence ke geneticinu G418."}
   ],
   "issues": []
 }

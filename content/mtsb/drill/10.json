@@ -13,7 +13,6 @@
     {"q": "🗣 Proč 3D model lépe předpovídá účinnost léčiva než 2D?", "a": "• V 2D jsou buňky rovnoměrně vystaveny látce i kyslíku.\n• Ve 3D jsou difúzní bariéry a gradienty jako v nádoru.\n• Léčivo musí proniknout k jádru sféroidu a působit i na quiescentní buňky.\n• Proto léčivo účinné v 2D může ve 3D/in vivo selhat → 3D je prediktivnější."}
   ],
   "quiz": [
-    {"q": "Buňky ve 3D komunikují s ECM přes:", "options": ["Kadheriny", "Integrinové receptory", "Selektiny", "Trypsin"], "answer": 1, "explain": "Integriny přenášejí mechanické i chemické signály z ECM."},
     {"q": "Nekrotické jádro sféroidu odpovídá mikroprostředí:", "options": ["Zdravé tkáně", "Avaskulárního solidního nádoru", "Krevní plazmy", "Lymfy"], "answer": 1, "explain": "Hypoxie ve středu jako v nevaskularizovaném nádoru."},
     {"q": "Organoidy se vyznačují schopností:", "options": ["Samoorganizace", "Nekonečné difúze", "Růstu bez ECM", "Fotosyntézy"], "answer": 0, "explain": "Self-organization → mini-orgány s architekturou tkáně."},
     {"q": "Pro měření viability 3D sféroidů je vhodná:", "options": ["MTT", "RealTime-Glo (bioluminiscence)", "Trypan blue", "Northern blot"], "answer": 1, "explain": "MTT má v 3D problém s penetrací a solubilizací."},

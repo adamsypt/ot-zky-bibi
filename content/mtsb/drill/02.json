@@ -21,7 +21,6 @@
     {"q": "EMSA (gel shift) se dělá v podmínkách:", "options": ["Denaturujících (SDS)", "Nativních", "Vysoké teploty", "S formaldehydem"], "answer": 1, "explain": "Nativní PAGE zachová komplex protein–DNA."},
     {"q": "Western blot detekuje:", "options": ["DNA sondou", "RNA", "Protein protilátkou", "Lipidy"], "answer": 2, "explain": "Imunodetekce proteinu po SDS-PAGE."},
     {"q": "První rozměr 2D elektroforézy (IEF) separuje podle:", "options": ["Hmotnosti", "Isoelektrického bodu (pI)", "Délky", "Náboje SDS"], "answer": 1, "explain": "IEF = separace podle pI v pH gradientu."},
-    {"q": "Southern blot se týká:", "options": ["DNA", "RNA", "Proteinu", "Lipidů"], "answer": 0, "explain": "Southern = DNA (Northern = RNA, Western = protein)."},
     {"q": "Pro rozlišení rozdílu jediné báze zvolíš:", "options": ["Agarosu", "Polyakrylamid (PAGE)", "2D gel", "IEF"], "answer": 1, "explain": "Jemná síť PAGE dává nejvyšší rozlišení."},
     {"q": "Spoty z 2D gelu se identifikují pomocí:", "options": ["PCR", "Hmotnostní spektrometrie (MALDI-TOF)", "Southern blotu", "EMSA"], "answer": 1, "explain": "Proteomické spoty → MS identifikace."}
   ],

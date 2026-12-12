@@ -15,9 +15,7 @@
   ],
   "quiz": [
     {"q": "Hydrogenosomy generují ATP:", "options": ["Oxidativní fosforylací", "Substrátovou fosforylací (+ H2)", "Fotosyntézou", "Glykolýzou v jádře"], "answer": 1, "explain": "Bez OxFOS; substrátová fosforylace a produkce H2."},
-    {"q": "Mitosomy si zachovaly pouze:", "options": ["Krebsův cyklus", "ISC dráhu (Fe-S centra)", "OxFOS", "Produkci H2"], "answer": 1, "explain": "Nejredukovanější MRO, jen biosyntéza Fe-S center."},
     {"q": "Vlastní genom si většinou zachovala:", "options": ["Klasická mitochondrie", "Mitosomy", "Hydrogenosomy vždy", "Monocercomonoides"], "answer": 0, "explain": "Redukované MRO ho většinou ztratily."},
-    {"q": "I MRO bez genomu potřebují komplexy:", "options": ["TOM/TIM (import proteinů)", "Ribozom 80S", "RISC", "Spliceosom"], "answer": 0, "explain": "Proteiny z jádra se musí importovat přes TOM/TIM."},
     {"q": "Kinetoplast obsahuje:", "options": ["Maxi- a minikroužky", "Nukleomorf", "Apikoplast", "70S jen"], "answer": 0, "explain": "Síť maxikroužků (geny) a minikroužků (gRNA)."},
     {"q": "Monocercomonoides získal SUF dráhu:", "options": ["Z mitochondrie", "Horizontálním přenosem genů", "Z plastidu", "Mutací eRF1"], "answer": 1, "explain": "HGT → cytosolická biosyntéza Fe-S center."},
     {"q": "Fakultativně anaerobní mitochondrie používá akceptor:", "options": ["Kyslík vždy", "Fumarát", "Vodík", "Síru"], "answer": 1, "explain": "Např. fumarát (Ascaris, Euglena)."},

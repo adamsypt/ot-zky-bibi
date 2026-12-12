@@ -21,7 +21,6 @@
     {"q": "V reportérové eseji je intenzita luminiscence úměrná:", "options": ["Počtu mrtvých buněk", "Transkripční aktivaci promotoru", "pH média", "Velikosti buněk"], "answer": 1, "explain": "Luciferáza pod promotorem → signál = aktivita promotoru."},
     {"q": "BRET se od FRET liší tím, že donor je:", "options": ["Kvantová tečka", "Luciferáza (bioluminiscence)", "GFP", "Lanthanoid"], "answer": 1, "explain": "Donor je luciferáza → nevyžaduje osvícení."},
     {"q": "Chemiluminiscenční Western blot využívá enzym:", "options": ["Luciferázu", "HRP (křenová peroxidáza) + luminol", "Taq polymerázu", "Trypsin"], "answer": 1, "explain": "HRP oxiduje luminol → světlo."},
-    {"q": "Hlavní výhoda luminiscence oproti fluorescenci je:", "options": ["Nepotřebuje substrát", "Prakticky nulové pozadí (žádná autofluorescence)", "Vyšší photobleaching", "Potřeba silné excitace"], "answer": 1, "explain": "Bez excitačního světla není autofluorescence."},
     {"q": "RealTime-Glo MT je oproti MTT:", "options": ["Lytický end-point", "Nelytický, kontinuální až 72 h", "Méně citlivý", "Bez enzymu"], "answer": 1, "explain": "Netoxický pro-substrát → sledování stejných buněk v čase."}
   ],
   "issues": ["V podkladu je u IC uvedeno 'IC20 ... 50% inhibice' – nejspíš má být IC50."]

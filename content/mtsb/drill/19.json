@@ -16,9 +16,7 @@
     {"q": "RNP komplex je:", "options": ["Plasmid s Cas9", "Hotový protein Cas9 + sgRNA", "Jen mRNA", "Virus"], "answer": 1, "explain": "Rekombinantní Cas9 + sgRNA smíchané in vitro."},
     {"q": "Pro doručení RNP přímo do cytosolu/jádra je ideální:", "options": ["Elektroporace/nukleofekce", "Southern blot", "PCR", "Trypsinizace"], "answer": 0, "explain": "Elektrické pulzy dopraví RNP do buňky."},
     {"q": "AAV vyžaduje menší Cas9 (SaCas9), protože má:", "options": ["Vysokou toxicitu", "Kapacitu jen ~4,5 kb", "Žádné PAM", "Nízkou účinnost"], "answer": 1, "explain": "Malá kapsida nepojme velký SpCas9 + sgRNA."},
-    {"q": "sgRNA vzniká spojením:", "options": ["Cas9 a PAM", "crRNA a tracrRNA", "HNH a RuvC", "DNA a proteinu"], "answer": 1, "explain": "Chimerická fúze crRNA + tracrRNA."},
     {"q": "Nejnižší off-target dává forma:", "options": ["Plasmid", "RNP komplex", "Stabilní integrace", "Lentivirus"], "answer": 1, "explain": "RNP působí krátce → méně off-target."},
-    {"q": "Naváděcí spacer v crRNA má délku:", "options": ["3 nt", "20 nt", "200 nt", "1 nt"], "answer": 1, "explain": "20 nukleotidů komplementárních k cíli."},
     {"q": "Exozomy a zlaté nanočástice jsou:", "options": ["Molekulární formy Cas9", "Doručovací nosiče", "Reparační dráhy", "Typy PAM"], "answer": 1, "explain": "Pokročilé nosiče pro doručení komponent."}
   ],
   "issues": []

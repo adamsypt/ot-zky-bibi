@@ -20,7 +20,6 @@
   "quiz": [
     {"q": "NC za CRISPR-Cas9 (2020, chemie) získaly:", "options": ["Karikó a Weissman", "Charpentier a Doudna", "Shimomura a Tsien", "Ambros a Ruvkun"], "answer": 1, "explain": "Emmanuelle Charpentier a Jennifer Doudna."},
     {"q": "PAM motiv (NGG u SpCas9) je nutný pro:", "options": ["Translaci mRNA", "Rozpoznání cílového místa Cas9", "Sestřih RNA", "Replikaci"], "answer": 1, "explain": "Bez PAM Cas9 cíl nerozpozná a neštěpí."},
-    {"q": "Oprava NHEJ typicky slouží k:", "options": ["Přesnému knock-in", "Genovému knockoutu (indely)", "Replikaci DNA", "Metylaci"], "answer": 1, "explain": "NHEJ je chybové → frameshift a knockout."},
     {"q": "Katalyticky neaktivní Cas9 se značí:", "options": ["nCas9", "dCas9", "sgRNA", "tracrRNA"], "answer": 1, "explain": "dCas9 (dead) nedělá zlomy, jen cílí."},
     {"q": "Hlavní problém nemodifikované mRNA ve vakcínách byl:", "options": ["Integrace do genomu", "Silná zánětlivá reakce", "Příliš pomalá translace vždy", "Nemožnost syntézy"], "answer": 1, "explain": "Aktivace TLR → zánět; řešeno pseudouridinem."},
     {"q": "Standardní uridin se v mRNA vakcínách nahradil:", "options": ["Thyminem", "Pseudouridinem", "Inosinem", "Cytosinem"], "answer": 1, "explain": "Pseudouridin potlačí zánět a zvýší translaci."},

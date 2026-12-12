@@ -19,7 +19,6 @@
     {"q": "Centrální dogma formuloval:", "options": ["Watson", "Crick", "Sanger", "Mullis"], "answer": 1, "explain": "Francis Crick (1958)."},
     {"q": "Northern blot analyzuje:", "options": ["DNA", "RNA", "Protein", "Lipidy"], "answer": 1, "explain": "Hladina a velikost RNA transkriptu."},
     {"q": "Priony přenášejí informaci:", "options": ["DNA→RNA", "Protein→protein (konformace)", "RNA→DNA", "DNA→protein"], "answer": 1, "explain": "Konformační informace bez NK (Prusiner)."},
-    {"q": "qRT-PCR s TaqMan sondou dává signál díky:", "options": ["Interkalaci do dsDNA", "5'-exonukleáze Taq (odštěpení fluoroforu)", "Denaturaci", "Reverzní transkripci"], "answer": 1, "explain": "TaqMan: odštěpení fluoroforu od zhášeče."},
     {"q": "Systém MS2/MCP umožňuje sledovat:", "options": ["Hmotnost proteinu", "Transkripci jedné molekuly RNA v živé buňce", "pH", "Replikaci DNA"], "answer": 1, "explain": "MCP-GFP na MS2 vlásenkách nascentní RNA."},
     {"q": "Výhoda Northern blotu oproti qRT-PCR je:", "options": ["Vyšší citlivost", "Odhalí velikost a alternativní sestřih", "Rychlost", "Nižší množství RNA"], "answer": 1, "explain": "PCR neukáže velikost ani splicing meziprodukty."},
     {"q": "SYBR Green v qPCR je:", "options": ["Specifická sonda", "Interkalační barvivo do jakékoli dsDNA", "Reverzní transkriptáza", "Reportérový gen"], "answer": 1, "explain": "Nespecifické – fluoreskuje v jakékoli dsDNA."}

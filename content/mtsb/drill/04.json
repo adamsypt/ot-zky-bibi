@@ -17,7 +17,6 @@
   "quiz": [
     {"q": "Pinhole (detekční clona) je klíčová součást:", "options": ["Epifluorescenčního mikroskopu", "Konfokálního mikroskopu (CLSM)", "FACS", "Plate readeru"], "answer": 1, "explain": "Pinhole blokuje rozostřené světlo → optické řezy."},
     {"q": "FSC a SSC jsou parametry měřené na:", "options": ["FISH", "FACS / průtokovém cytometru", "FRAP", "Western blotu"], "answer": 1, "explain": "FSC = velikost, SSC = granularita buňky."},
-    {"q": "FRAP slouží k měření:", "options": ["Interakce dvou molekul", "Mobility/difúze proteinů", "Hmotnosti proteinu", "Sekvence DNA"], "answer": 1, "explain": "Obnova po vybělení udává difúzi a mobilní frakci."},
     {"q": "Dikroické zrcadlo v mikroskopu slouží k:", "options": ["Zvětšení obrazu", "Oddělení excitačního a emisního světla", "Chlazení vzorku", "Třídění buněk"], "answer": 1, "explain": "Odráží excitaci, propouští delší emisi."},
     {"q": "FISH se používá k detekci:", "options": ["Hladiny proteinů", "Chromozomálních aberací (např. trisomie 21)", "Mitochondriálního potenciálu", "ATP"], "answer": 1, "explain": "Fluorescenční sondy lokalizují sekvence na chromozomech."},
     {"q": "Resorufin (produkt resazurinu) vzniká redukcí v:", "options": ["Mrtvých buňkách", "Živých metabolicky aktivních buňkách", "Pufru bez buněk", "Jádru"], "answer": 1, "explain": "Redukce závislá na NADH/NADPH živých buněk."},

@@ -22,8 +22,6 @@
     {"q": "Stokesův posuv znamená, že emise má oproti excitaci:", "options": ["Vyšší energii", "Nižší energii (delší λ)", "Stejnou energii", "Žádnou změnu"], "answer": 1, "explain": "λem ≥ λex → nižší energie emise."},
     {"q": "Fluorescenční značka (tag) se k biomolekule váže:", "options": ["Kovalentně", "Nekovalentně", "Vodíkovými můstky dočasně", "Vůbec"], "answer": 0, "explain": "Tagy kovalentně (−NH2, −SH); sondy nekovalentně."},
     {"q": "Chromofor GFP vzniká ze sekvence:", "options": ["Ser65-Tyr66-Gly67", "Trp-Tyr-Phe", "His-His-His", "Arg-Gly-Asp"], "answer": 0, "explain": "Autokatalytická cyklizace Ser65-Tyr66-Gly67."},
-    {"q": "FRET funguje na vzdálenost přibližně:", "options": ["<10 nm", "<10 µm", "<1 mm", "neomezeně"], "answer": 0, "explain": "Bezradiační přenos vyžaduje <10 nm a překryv spekter."},
-    {"q": "U kvantových teček určuje barvu emise:", "options": ["Teplota", "Fyzická velikost nanočástice", "pH", "Náboj"], "answer": 1, "explain": "Kvantové uvěznění: menší = modré, větší = červené."},
     {"q": "JC-1 při depolarizaci mitochondrie přechází na:", "options": ["Červené J-agregáty", "Zelený monomer", "Nefluorescenční formu", "Modrou emisi"], "answer": 1, "explain": "Depolarizace → monomer (zelená), pokles poměru Č/Z."},
     {"q": "Výhoda bioluminiscence (luciferáza) oproti fluorescenci je:", "options": ["Nepotřebuje substrát", "Žádná autofluorescence a photobleaching", "Vyšší photobleaching", "Potřeba silného osvícení"], "answer": 1, "explain": "Nevyžaduje excitační světlo → nulové pozadí."}
   ],
