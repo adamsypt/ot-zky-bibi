@@ -1,0 +1,28 @@
+{
+  "short": "Mitochondrie, MROs a odchylky kódu",
+  "cards": [
+    {"q": "Z čeho vznikla mitochondrie endosymbiózou?", "a": "Z alfa-proteobakterie; má dvě membrány a geny mtDNA podobné bakteriálním."},
+    {"q": "Kolik genů má lidská mtDNA?", "a": "Kruhová DNA 16 569 bp, 37 genů: 24 ncRNA (2 rRNA, 22 tRNA) a 13 polypeptidů OxFOS."},
+    {"q": "Co jsou MROs a jak jdou za sebou v redukční řadě?", "a": "Mitochondrion-related organelles: kanonická → fakultativně anaerobní → hydrogenosomy → mitosomy → úplná ztráta (Monocercomonoides)."},
+    {"q": "Čím jsou typické hydrogenosomy?", "a": "Bez OxFOS a dýchacího řetězce; ATP ze substrátové fosforylace + produkce H2 hydrogenázou. Zlatý standard Trichomonas vaginalis. Většinou bez genomu."},
+    {"q": "Jaká jediná funkce zůstala mitosomům?", "a": "Biosyntéza Fe-S center (ISC dráha). Příklady: Giardia, Entamoeba. Nemají ATP ani transport elektronů."},
+    {"q": "Čím je unikátní Monocercomonoides sp.?", "a": "Jediný eukaryot, který zcela ztratil mitochondrii i MRO; syntézu Fe-S center přenesl do cytosolu přes SUF dráhu (z HGT)."},
+    {"q": "Jaké jsou hlavní odchylky mitochondriálního genetického kódu?", "a": "ATA = Met (ne Ile), AGA/AGG = STOP (ne Arg), TGA = Trp (ne STOP)."},
+    {"q": "Co je mPACT a protein CYTB-187AA?", "a": "Mitochondrial Proteins Arising from Cytosolic Translation: CYTB mRNA se translatuje v cytosolu podle standardního kódu → 14. mt protein (187 AMK), import zpět; pokles narušuje plodnost."},
+    {"q": "Jak Blastocrithidia nonstop přerazuje stop kodony?", "a": "UAG/UAA = Glu (nové tRNA), UGA = Trp (tRNA se zkráceným antikodonovým stonkem, wobbling); bodová mutace eRF1 nerozpozná UAG/UGA jako STOP."},
+    {"q": "K čemu slouží metoda LOPIT?", "a": "Localization of Organelle Proteins by Isotope Tagging – proteomické mapování složení organel (např. redukované mitochondrie Paratrimastix) hmotnostní spektrometrií."},
+    {"q": "🗣 Popiš evoluční kontinuum MROs s příklady.", "a": "• Reclinomonas: zpomalená evoluce, mtDNA ~100 genů v bakteriálním pořadí.\n• Kanonická mitochondrie: OxFOS, vlastní genom.\n• Hydrogenosomy (Trichomonas): H2, substrátová fosforylace, obvykle bez genomu.\n• Mitosomy (Giardia): jen Fe-S centra.\n• Monocercomonoides: úplná ztráta, SUF dráha v cytosolu."},
+    {"q": "🗣 Proč je flexibilita genetického kódu klinicky zajímavá?", "a": "• Ukazuje, že STOP kodony lze přerazit (Blastocrithidia, mutace eRF1).\n• ~11 % chorob je z předčasného STOP (PTC).\n• Read-through terapie (sup-tRNA, Ataluren) využívá stejný princip.\n• Umožní obnovit plnodélkový protein (cystická fibróza, DMD)."}
+  ],
+  "quiz": [
+    {"q": "Mitochondrie vznikla z:", "options": ["Sinice", "Alfa-proteobakterie", "Archea", "Viru"], "answer": 1, "explain": "Endosymbióza alfa-proteobakterie (2 membrány)."},
+    {"q": "Lidská mtDNA kóduje:", "options": ["37 genů (13 OxFOS)", "100 genů", "487 genů", "žádné"], "answer": 0, "explain": "16 569 bp, 37 genů, 13 polypeptidů OxFOS."},
+    {"q": "Mitosomy si zachovaly pouze:", "options": ["OxFOS", "Biosyntézu Fe-S center (ISC)", "Produkci H2", "Krebsův cyklus"], "answer": 1, "explain": "Nejredukovanější MRO, jen ISC dráha."},
+    {"q": "Hydrogenosomy produkují:", "options": ["Kyslík", "Molekulární vodík H2", "CO2 cyklem", "ATP přes OxFOS"], "answer": 1, "explain": "Substrátová fosforylace + H2 hydrogenázou."},
+    {"q": "V mitochondriálním kódu TGA znamená:", "options": ["STOP", "Tryptofan", "Methionin", "Arginin"], "answer": 1, "explain": "TGA = Trp (jaderně je STOP)."},
+    {"q": "Monocercomonoides je unikátní tím, že:", "options": ["Má největší mtDNA", "Zcela ztratil mitochondrii/MRO", "Má 4 membrány plastidu", "Produkuje nejvíc H2"], "answer": 1, "explain": "Fe-S centra řeší cytosolickou SUF dráhou."},
+    {"q": "Blastocrithidia nonstop přerazuje:", "options": ["Start kodon", "Všechny tři stop kodony", "Pouze AUG", "Jen introny"], "answer": 1, "explain": "UAG/UAA→Glu, UGA→Trp + mutace eRF1."},
+    {"q": "LOPIT je metoda:", "options": ["Editace genomu", "Proteomického mapování organel", "PCR", "Elektroforézy DNA"], "answer": 1, "explain": "Izotopové značení frakcí + MS → lokalizace proteinů."}
+  ],
+  "issues": []
+}

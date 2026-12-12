@@ -1,0 +1,27 @@
+{
+  "short": "Klasická vs. redukovaná mitochondrie",
+  "cards": [
+    {"q": "Jaké je kontinuum MROs podle dostupnosti kyslíku?", "a": "Kanonická mitochondrie → fakultativně anaerobní → hydrogenosomy → mitosomy → úplná ztráta (Monocercomonoides)."},
+    {"q": "Co dělá kanonická (klasická) mitochondrie?", "a": "Aerobní, 2 membrány, kyslík jako akceptor; Krebsův cyklus, beta-oxidace MK a OxFOS pro masivní ATP."},
+    {"q": "Jak hospodaří fakultativně anaerobní mitochondrie?", "a": "V anaerobióze používá jiné akceptory elektronů (fumarát); např. Ascaris lumbricoides, Euglena gracilis."},
+    {"q": "Jak hydrogenosomy tvoří ATP?", "a": "Substrátovou fosforylací: pyruvát/malát → acetyl-CoA (PFO) → acetát + ATP, s uvolněním H2. Bez OxFOS a dýchacího řetězce."},
+    {"q": "Jaká funkce zbyla mitosomům a kde jsou?", "a": "Jen ISC dráha biosyntézy Fe-S center. Giardia, Entamoeba, Nosema. Bez ATP a transportu elektronů."},
+    {"q": "Mají redukované MROs vlastní genom?", "a": "Většina hydrogenosomů a všechny mitosomy ho ztratily (EGT do jádra). Výjimka: nálevník Nyctotherus ovalis má fragmentální genom v hydrogenosomu."},
+    {"q": "Co je kinetoplast u trypanosom?", "a": "Jediná velká mitochondrie se sítí maxikroužků (mt-geny) a minikroužků (gRNA pro RNA editing)."},
+    {"q": "Proč si i redukované MROs musely zachovat TOM/TIM?", "a": "Většina jejich proteinů je kódována v jádře → nutná importní mašinerie pro přijetí proteinů z cytosolu (i bez genomu a dýchacího řetězce)."},
+    {"q": "Jak Monocercomonoides vyřešil ztrátu mitochondrie?", "a": "Horizontálním přenosem genů získal cytosolickou SUF dráhu pro biosyntézu Fe-S center → zbavil se poslední závislosti na organele."},
+    {"q": "🗣 Porovnej klasickou a redukovanou mitochondrii (genom, dráhy, transport).", "a": "• Genom: klasická má mtDNA (člověk 37 genů); redukované většinou bez genomu (EGT).\n• Dráhy: klasická OxFOS/Krebs; hydrogenosom substrátová fosforylace + H2; mitosom jen ISC.\n• Transport: obě potřebují TOM/TIM pro import z cytosolu.\n• Trend: ztráta OxFOS a genomu, zachování importu a Fe-S center až do úplné ztráty."},
+    {"q": "🗣 Jaký je přínos metody LOPIT u MROs bez genomu?", "a": "• U nepěstovatelných organismů s MRO bez vlastního genomu nelze funkci určit klasicky.\n• LOPIT značí izotopy frakce a hmotnostní spektrometrií lokalizuje proteiny.\n• U Paratrimastix odhalila provázanost s cytosolickým methioninovým cyklem.\n• Umožní rekonstruovat metabolické dráhy organely."}
+  ],
+  "quiz": [
+    {"q": "Hydrogenosomy generují ATP:", "options": ["Oxidativní fosforylací", "Substrátovou fosforylací (+ H2)", "Fotosyntézou", "Glykolýzou v jádře"], "answer": 1, "explain": "Bez OxFOS; substrátová fosforylace a produkce H2."},
+    {"q": "Mitosomy si zachovaly pouze:", "options": ["Krebsův cyklus", "ISC dráhu (Fe-S centra)", "OxFOS", "Produkci H2"], "answer": 1, "explain": "Nejredukovanější MRO, jen biosyntéza Fe-S center."},
+    {"q": "Vlastní genom si většinou zachovala:", "options": ["Klasická mitochondrie", "Mitosomy", "Hydrogenosomy vždy", "Monocercomonoides"], "answer": 0, "explain": "Redukované MRO ho většinou ztratily."},
+    {"q": "I MRO bez genomu potřebují komplexy:", "options": ["TOM/TIM (import proteinů)", "Ribozom 80S", "RISC", "Spliceosom"], "answer": 0, "explain": "Proteiny z jádra se musí importovat přes TOM/TIM."},
+    {"q": "Kinetoplast obsahuje:", "options": ["Maxi- a minikroužky", "Nukleomorf", "Apikoplast", "70S jen"], "answer": 0, "explain": "Síť maxikroužků (geny) a minikroužků (gRNA)."},
+    {"q": "Monocercomonoides získal SUF dráhu:", "options": ["Z mitochondrie", "Horizontálním přenosem genů", "Z plastidu", "Mutací eRF1"], "answer": 1, "explain": "HGT → cytosolická biosyntéza Fe-S center."},
+    {"q": "Fakultativně anaerobní mitochondrie používá akceptor:", "options": ["Kyslík vždy", "Fumarát", "Vodík", "Síru"], "answer": 1, "explain": "Např. fumarát (Ascaris, Euglena)."},
+    {"q": "LOPIT se použila ke studiu organely u:", "options": ["Člověka", "Paratrimastix pyriformis", "E. coli", "Kvasinky"], "answer": 1, "explain": "Mapování MRO bez OxFOS proteomicky."}
+  ],
+  "issues": []
+}

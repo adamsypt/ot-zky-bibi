@@ -23,9 +23,17 @@
     let out = "", list = null, para = [];
     const flushP = () => { if (para.length) { out += `<p>${inline(para.join(" "))}</p>`; para = []; } };
     const flushL = () => { if (list) { out += `</${list}>`; list = null; } };
+    const nextNonBlankIsListItem = (from) => {
+      for (let j = from; j < lines.length; j++) {
+        if (!lines[j].trim()) continue;
+        return /^\s*([-*]|\d+[.)])\s+/.test(lines[j]);
+      }
+      return false;
+    };
     for (let i = 0; i < lines.length; i++) {
       let l = lines[i].replace(/\s+$/, ""); let m;
-      if (!l.trim()) { flushP(); flushL(); continue; }
+      // prázdný řádek uvnitř seznamu (loose list) seznam neuzavře
+      if (!l.trim()) { flushP(); if (!(list && nextNonBlankIsListItem(i + 1))) flushL(); continue; }
       if ((m = l.match(/^!\[[^\]]*\]\(([^)]+)\)/))) { flushP(); flushL(); out += `<p><img loading="lazy" src="${IMG_BASE + m[1].split("/").pop()}" alt=""></p>`; continue; }
       if ((m = l.match(/^(#{1,6})\s+(.*)/))) { flushP(); flushL(); const n = Math.min(4, Math.max(2, m[1].length)); out += `<h${n}>${inline(m[2])}</h${n}>`; continue; }
       if (l.trimStart().startsWith("|")) {

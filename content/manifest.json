@@ -155,30 +155,30 @@
         {
           "num": "22",
           "title": "Sledování translace (v expresních systémech, v živé buňce, ….volné téma napříč všemi přednáškami)",
-          "short": "Sledování translace (v expresních systémech, v živé buňce, ….volné téma napříč všemi přednáškami)",
+          "short": "Sledování translace",
           "file": "content/mtsb/kapitoly/22-sledovani-translace-v-expresnich-systemech-v-zive-.md",
-          "drill": null
+          "drill": "content/mtsb/drill/22.json"
         },
         {
           "num": "23",
           "title": "Eukaryotická mitochondrie+ její modifikace (organely), genetický kód/ nestandartní – translace odchylky translace",
-          "short": "Eukaryotická mitochondrie+ její modifikace (organely), genetický kód/ nestandartní – translace odchylky translace",
+          "short": "Mitochondrie, MROs a odchylky kódu",
           "file": "content/mtsb/kapitoly/23-eukaryoticka-mitochondrie-jeji-modifikace-organely.md",
-          "drill": null
+          "drill": "content/mtsb/drill/23.json"
         },
         {
           "num": "24",
           "title": "Endosymbióza, typy organel, důsledky pro genom, typy DNA/ nukleomorf/ ribozómy, syntéza proteinů a jejich transport",
-          "short": "Endosymbióza, typy organel, důsledky pro genom, typy DNA/ nukleomorf/ ribozómy, syntéza proteinů a jejich transport",
+          "short": "Endosymbióza, nukleomorf, transport",
           "file": "content/mtsb/kapitoly/24-endosymbioza-typy-organel-dusledky-pro-genom-typy-.md",
-          "drill": null
+          "drill": "content/mtsb/drill/24.json"
         },
         {
           "num": "25",
           "title": "Klasická vs. Redukovaná mitochondrie. (typy, genom, proteinové dráhy, proteinový transport)",
-          "short": "Klasická vs. Redukovaná mitochondrie. (typy, genom, proteinové dráhy, proteinový transport)",
+          "short": "Klasická vs. redukovaná mitochondrie",
           "file": "content/mtsb/kapitoly/25-klasicka-vs-redukovana-mitochondrie-typy-genom-pro.md",
-          "drill": null
+          "drill": "content/mtsb/drill/25.json"
         }
       ],
       "downloads": {

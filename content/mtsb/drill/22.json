@@ -1,0 +1,26 @@
+{
+  "short": "Sledování translace",
+  "cards": [
+    {"q": "Proč Western blot nestačí ke sledování translace v reálném čase?", "a": "Dává jen statický snímek celkového množství proteinu, ne dynamiku jedné molekuly mRNA."},
+    {"q": "Jak funguje systém SunTag?", "a": "Na N-konec proteinu se vloží pole opakovaných epitopů (24× GCN4); scFv-GFP protilátky se na ně váží → masivní zesílení signálu v místě translace jednotlivé mRNA."},
+    {"q": "Co je MoonTag?", "a": "Obdoba SunTagu s nanobodies (nbGFP) a jinými peptidovými tagy pro paralelní sledování translace různých proteinů."},
+    {"q": "Co je FAST tag a jeho výhoda?", "a": "Malý tag (~14 kDa z PYP), který po vazbě na netoxický membránově permeabilní fluorogen (HBR) silně fluoreskuje. Funguje i anaerobně (na rozdíl od GFP)."},
+    {"q": "Jak se značí samotná mRNA při sledování translace?", "a": "Systémy MS2/MCP nebo PP7 (fágové RNA vlásenky vázající fluorescenční obalové proteiny) – kombinuje se se SunTag/MoonTag."},
+    {"q": "Co je fágový displej a k čemu slouží?", "a": "Cizí gen vnořen do genu pro obalový protein fága → fág 'vystavuje' protein na povrchu (G. P. Smith, NC). Selekce humánních monoklonálních protilátek (Adalimumab)."},
+    {"q": "Co je read-through terapie u PTC?", "a": "~11 % genetických chorob je z nonsense mutace (předčasný STOP). Suppressorové tRNA nebo Ataluren ovlivní uvolňovací faktory → 'přeskočení' PTC a syntéza plnodélkového proteinu."},
+    {"q": "Co je mPACT (CYTB-187AA)?", "a": "Transkript mitochondriálního CYTB je exportován a translatován cytosolickými ribozomy podle standardního kódu; protein se importuje zpět; jeho pokles narušuje samičí plodnost."},
+    {"q": "🗣 Jak bys sledoval translaci jedné mRNA v živé buňce?", "a": "• Protein označím SunTag (pole epitopů GCN4) + exprimuji scFv-GFP → zesílený signál v místě translace.\n• mRNA označím MS2/MCP nebo PP7 (jiná barva).\n• Kolokalizace ukáže, kde a kdy daná mRNA translatuje.\n• Alternativa FAST tag pro anaerobní podmínky a menší stérický vliv."},
+    {"q": "🗣 Jmenuj metody studia translace od jedné molekuly po proteom.", "a": "• Jedna molekula živě: SunTag/MoonTag + MS2/PP7, FAST tag.\n• Reportérové eseje: luciferáza, GFP, β-gal (EC50/IC50).\n• Selekce/evoluce: fágový displej (protilátky).\n• Identifikace proteinů: Western blot, MALDI-TOF MS, proteomika."}
+  ],
+  "quiz": [
+    {"q": "SunTag zesiluje signál pomocí:", "options": ["Pole epitopů + scFv-GFP", "PCR", "Reverzní transkripce", "SDS-PAGE"], "answer": 0, "explain": "Mnoho scFv-GFP na opakovaných epitopech = silný signál."},
+    {"q": "FAST tag funguje i v prostředí:", "options": ["Anaerobním", "Pouze aerobním", "Pouze při 95 °C", "Bez fluorogenu"], "answer": 0, "explain": "Na rozdíl od GFP nepotřebuje O2."},
+    {"q": "Samotnou mRNA značí systém:", "options": ["SunTag", "MS2/MCP nebo PP7", "Western blot", "MALDI"], "answer": 1, "explain": "Fágové RNA vlásenky + fluorescenční obalový protein."},
+    {"q": "Fágový displej slouží k:", "options": ["Sledování mitochondrie", "Selekci protilátek (vystavení na povrchu fága)", "Měření pH", "Replikaci DNA"], "answer": 1, "explain": "Protein se vystaví na fágu → selekce (Adalimumab)."},
+    {"q": "Read-through terapie (Ataluren) řeší:", "options": ["Předčasný STOP kodon (PTC)", "Příliš dlouhý protein", "Chybějící promotor", "Nadbytek mRNA"], "answer": 0, "explain": "Umožní 'přeskočit' PTC a dokončit protein."},
+    {"q": "mPACT protein CYTB-187AA je translatován:", "options": ["Mitochondriálními ribozomy", "Cytosolickými ribozomy (standardní kód)", "V jádře", "Na ER"], "answer": 1, "explain": "Transkript se exportuje a translatuje v cytosolu."},
+    {"q": "Kolik % genetických chorob je z nonsense mutace (PTC)?", "options": ["~1 %", "~11 %", "~50 %", "~90 %"], "answer": 1, "explain": "Přibližně 11 % (cílí je read-through terapie)."},
+    {"q": "MoonTag využívá:", "options": ["Nanobodies (nbGFP)", "Radioaktivitu", "Trypsin", "FokI"], "answer": 0, "explain": "Nanobodies a peptidové tagy, obdoba SunTagu."}
+  ],
+  "issues": []
+}

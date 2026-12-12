@@ -1,0 +1,28 @@
+{
+  "short": "Endosymbióza, nukleomorf, transport",
+  "cards": [
+    {"q": "Kdo formulovala endosymbiotickou teorii?", "a": "Lynn Margulis (1966) – vznik semiautonomních organel pohlcením prokaryot."},
+    {"q": "Co vzniká primární endosymbiózou a kolik má membrán?", "a": "Mitochondrie (alfa-proteobakterie) a primární plastid (cyanobakterie/sinice) – obě 2 membrány. Plastidy u Archaeplastida (Glaucophyta, Rhodophyta, Chloroplastida)."},
+    {"q": "Co vzniká sekundární endosymbiózou?", "a": "Pohlcení eukaryotické řasy (červené/zelené) → komplexní plastidy se 3–4 membránami (Euglenozoa, Chlorarachniophyta, Cryptophyta, apikoplast Plasmodia)."},
+    {"q": "Co je endosymbiotický transfer genů (EGT)?", "a": "Většina genů symbionta byla přenesena do jaderného genomu hostitele; v organele zbyl jen zlomek → proteiny se musí importovat zpět."},
+    {"q": "Co je nukleomorf a kde je?", "a": "Zakrnělé redukované jádro pohlcené řasy v periplastidovém prostoru; jen u Cryptophyta a Chlorarachniophyta. Má 3 malé lineární chromozomy a vlastní jadérko."},
+    {"q": "Jaké jsou typy organelové DNA?", "a": "mtDNA (kruhová, u člověka 37 genů; u kinetoplastid maxi- a minikroužky), ptDNA (120–160 kb, 50–150 genů)."},
+    {"q": "Jaké ribozomy jsou v organelách vs. cytosolu?", "a": "V matrici/stromatu prokaryotické 70S (16S + 23S rRNA, citlivé na chloramfenikol); v cytosolu a PPC eukaryotické 80S."},
+    {"q": "Jak se proteiny transportují přes 2 membrány mitochondrie?", "a": "N-terminální targetovací sekvence (amfipatický helix); komplexy TOM (vnější) a TIM (vnitřní), SAM pro beta-barely, sTim/MIA v meziprostoru."},
+    {"q": "Jak se transportují proteiny do primárního plastidu?", "a": "N-terminální tranzitní peptid; komplexy TOC (vnější) a TIC (vnitřní)."},
+    {"q": "Jak se protein dostane přes 3–4 membrány sekundárního plastidu?", "a": "Bipartitní signál (signální peptid pro ER + tranzitní peptid). SEC61 do ER, SELMA (derivát ERAD) přes periplastidovou membránu, pak TOC/TIC."},
+    {"q": "🗣 Proč si nefotosyntetizující paraziti zachovali plastid (apikoplast)?", "a": "• Apikoplast u Plasmodium/Toxoplasma ztratil fotosyntézu.\n• Probíhá v něm esenciální biosyntéza isoprenoidů (DOXP), mastných kyselin (FAS II) a hemu.\n• Buňka ho proto nemůže ztratit.\n• Je to ideální cíl antiparazitik (doxycyklin)."},
+    {"q": "🗣 Vysvětli důsledky endosymbiózy pro genom organely.", "a": "• EGT přesunul většinu genů do jádra.\n• Organelový genom se dramaticky zmenšil (jen klíčové OxFOS/fotosyntézní geny + tRNA/rRNA).\n• >95 % organelových proteinů je kódováno v jádře.\n• Proto je nutná importní mašinerie (TOM/TIM, TOC/TIC) pro zpětný transport."}
+  ],
+  "quiz": [
+    {"q": "Endosymbiotickou teorii formulovala:", "options": ["Lynn Margulis", "Rosalind Franklin", "Jennifer Doudna", "Barbara McClintock"], "answer": 0, "explain": "Lynn Margulis (1966)."},
+    {"q": "Primární plastid vznikl pohlcením:", "options": ["Alfa-proteobakterie", "Cyanobakterie (sinice)", "Eukaryotické řasy", "Viru"], "answer": 1, "explain": "Sinice → plastid se 2 membránami."},
+    {"q": "Nukleomorf se vyskytuje u:", "options": ["Všech rostlin", "Cryptophyta a Chlorarachniophyta", "Mitosomů", "Bakterií"], "answer": 1, "explain": "Relikt jádra pohlcené řasy, jen tyto dvě skupiny."},
+    {"q": "Import proteinů do mitochondrie zajišťují komplexy:", "options": ["TOC/TIC", "TOM/TIM", "SEC61", "RISC"], "answer": 1, "explain": "TOM (vnější) a TIM (vnitřní); TOC/TIC jsou plastidové."},
+    {"q": "Organelové ribozomy jsou typu:", "options": ["80S (eukaryotické)", "70S (prokaryotické)", "60S jen", "Žádné"], "answer": 1, "explain": "70S s 16S+23S rRNA, citlivé na chloramfenikol."},
+    {"q": "EGT znamená:", "options": ["Přenos genů symbionta do jádra", "Editaci genomu", "Export tRNA", "Typ ribozomu"], "answer": 0, "explain": "Endosymbiotic Gene Transfer do jaderného genomu."},
+    {"q": "Mašinerie SELMA pomáhá transportu přes:", "options": ["Vnitřní membránu mitochondrie", "Periplastidovou membránu sekundárního plastidu", "Jaderný obal", "Plazmatickou membránu"], "answer": 1, "explain": "SELMA (derivát ERAD) přes 2. membránu plastidu."},
+    {"q": "Apikoplast je zachován, protože v něm probíhá:", "options": ["Fotosyntéza", "Biosyntéza isoprenoidů, MK a hemu", "Replikace jádra", "Translace cytosolu"], "answer": 1, "explain": "Esenciální dráhy → cíl antiparazitik."}
+  ],
+  "issues": []
+}
